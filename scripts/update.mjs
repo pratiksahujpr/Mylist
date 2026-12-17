@@ -104,9 +104,38 @@ async function cricketHeader() {
   if (cricketCache) return cricketCache;
   const j = await getJson("https://site.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket&region=in&tz=Asia/Calcutta&lang=en");
   const leagues = (j.sports || []).flatMap((s) => s.leagues || []);
-  if (DEBUG) console.log(`[debug] cricket leagues:`, leagues.map((l) => l.name).join(" | "), JSON.stringify(leagues[0]?.events?.[0])?.slice(0, 800));
-  cricketCache = leagues.flatMap((l) => (l.events || []).map((e) => normalize(e, l.name || l.shortName || "")));
+  console.log(`  cricket series on ESPN now: ${leagues.map((l) => `${l.name} [${l.id}]`).join(" | ") || "none"}`);
+  if (DEBUG) console.log(`[debug]`, JSON.stringify(leagues[0]?.events?.[0])?.slice(0, 800));
+  cricketCache = {
+    leagues: leagues.map((l) => ({ id: String(l.id || ""), name: l.name || l.shortName || "" })),
+    matches: leagues.flatMap((l) => (l.events || []).map((e) => normalize(e, l.name || l.shortName || ""))),
+  };
   return cricketCache;
+}
+
+// All matches of one cricket series (ESPN calls a series a "league"; its id is in the ESPN URL,
+// e.g. espn.in/cricket/scores/series/24286 → 24286).
+const seriesCache = {};
+async function cricketSeries(id, name = "") {
+  if (seriesCache[id]) return seriesCache[id];
+  const now = Date.now(), range = `${ymd(new Date(now - DAYS_BACK * dayMs))}-${ymd(new Date(now + DAYS_AHEAD * dayMs))}`;
+  const urls = [
+    `https://site.web.api.espn.com/apis/site/v2/sports/cricket/${id}/scoreboard?lang=en&region=in`,
+    `https://site.api.espn.com/apis/site/v2/sports/cricket/${id}/scoreboard`,
+    `https://site.web.api.espn.com/apis/site/v2/sports/cricket/${id}/scoreboard?lang=en&region=in&dates=${range}`,
+  ];
+  let lastErr;
+  for (const u of urls) {
+    try {
+      const j = await getJson(u);
+      const lname = j.leagues?.[0]?.name || name;
+      const ms = (j.events || []).map((e) => normalize(e, lname));
+      if (DEBUG) console.log(`[debug] series ${id}: ${ms.length} events`, JSON.stringify(j.events?.[0])?.slice(0, 800));
+      if (ms.length) return (seriesCache[id] = ms);
+    } catch (e) { lastErr = e; }
+  }
+  if (lastErr) console.warn(`  ! series ${id}: ${lastErr.message}`);
+  return (seriesCache[id] = []);
 }
 
 let soccerHeaderCache = null;
@@ -118,7 +147,7 @@ async function soccerHeader() {
   return soccerHeaderCache;
 }
 
-const isTeam = (m, team) => m.teams.some((t) => t.name.toLowerCase() === team.toLowerCase());
+const isTeam = (m, team) => m.teams.some((t) => [team, team + " Men"].map((x) => x.toLowerCase()).includes(t.name.toLowerCase()));
 
 async function fetchScores(s) {
   let all = [];
@@ -133,11 +162,19 @@ async function fetchScores(s) {
       all = all.filter((m) => isTeam(m, s.team));
     }
   } else if (s.sport === "cricket") {
-    try {
-      all = await cricketHeader();
-      if (s.series) all = all.filter((m) => m.league.toLowerCase().includes(s.series.toLowerCase()));
-      if (s.team) all = all.filter((m) => isTeam(m, s.team));
-    } catch (e) { errors.push(e.message); }
+    let header = { leagues: [], matches: [] };
+    try { header = await cricketHeader(); } catch (e) { errors.push(e.message); }
+    all = [...header.matches];
+    // Pull every match of the relevant series, not just the few the live header shows:
+    // series listed in topics.json, plus any series on ESPN now whose name fits the topic.
+    const word = (s.series || s.team || "").toLowerCase();
+    const ids = new Map((s.seriesIds || []).map((id) => [String(id), ""]));
+    for (const l of header.leagues) if (l.id && word && l.name.toLowerCase().includes(word)) ids.set(l.id, l.name);
+    for (const [id, name] of ids) all.push(...(await cricketSeries(id, name)));
+    if (s.series) all = all.filter((m) => m.league.toLowerCase().includes(s.series.toLowerCase()) || ids.has(String(m.leagueId)));
+    if (s.team) all = all.filter((m) => isTeam(m, s.team));
+    if (!all.length && errors.length) errors.push("no matches found");
+    else errors.length = 0;
   }
   // a single-league card doesn't need the league name on every match
   if (s.sport === "soccer" && !s.team) all.forEach((m) => { m.title = m.title.split(" · ").filter((x) => x !== m.league).join(" · "); });
