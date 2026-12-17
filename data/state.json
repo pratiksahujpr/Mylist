@@ -61,6 +61,7 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmhtWjVhSG1vVUFIVE9nSkY1WTNJSEZRVDBUVWxPZDBMclVhNlRUZGhlWFAzbC1Icm9qLTd3N2F4cF8zSDVzNEwyTlNhZmc1aVhLU0tURmRvendpdnpuZnJ0VjI1bkVoZWV1OGtwdXJIb0czLWtMLWRHTlYzTFBlY3JCeXNuV0Ftbm1JT3F3TzRPVnhFekdfT3JfV2toamNqS0N3cldyOGpEUG9mSmtRdWk0SVU?oc=5"
   ],
   "marvel": [
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLa0Nlalh3WnJtUFJlbWE1ZjBrSmZKSXc2YV9vUnkteTlyaDhVb0x4RXd1dm43dXFkamdIOTAyb01PdWRTdXRIN3RPMzhUbzdNNWlTeUtTVlprMlZsMUk4OXRQNXQyZVFqYWFaNmJOUlVFeWszNjMwd0pZMVU?oc=5",
    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mZzd5S0M2UzZ4OTQzNXNyZV9vTXBzZEZFaTViY09zbVZPTHd2cmZnSTlYVnI1N2lTRGwxLXNNdEUyTXBLU0ZUNg?oc=5",
    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Odkx5algxQWxOeHVJd3BVTy1RdFIzVTc0ZVcyOERXTDRfVzE3MGN6MjZZQmZ5LWZ5UUlGNElISDBOZ0NwTE9wUkQzZXBKZTM0OGJJSW5CZm8tMmgxc081Yi1qWnpWSGpyalNDcV8xNFVuQlZfS2t1czFwU2R6a1k?oc=5",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmU5Z3hCQTd5Q21XSUpqdFMxSGJFSVFYRUdVdXZfS3lIRWFzUjhJVlJlczEtMVN0SmlEMy03U1IwQTNsN3BIeXRPSkZZUWNzeFB6ZlpvdUhUcmR2Wm1CeHZNRUpLeTN2M0lIMXFvR1FEVFh5cnliVVpUSjlMakxOdllBR2hjQmRrM2NDQ3VR?oc=5",
@@ -76,6 +77,10 @@
   ]
  },
  "pending": [
+  {
+   "topic": "Marvel",
+   "title": "Avengers Gloomsday: How streaming killed the MCU"
+  },
   {
    "topic": "Marvel",
    "title": "How well do you know the Marvel universe? Explore the MCU connections, then take our quiz"
@@ -102,7 +107,7 @@
   }
  ],
  "notify": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "count": 0,
   "lastAt": 0
  },
@@ -115,6 +120,7 @@
   "isl:401925386": "post",
   "isl:401925387": "post",
   "isl:401925383": "pre",
-  "isl:401925382": "pre"
+  "isl:401925382": "pre",
+  "indcricket:1529236": "post"
  }
 }

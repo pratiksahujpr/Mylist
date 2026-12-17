@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797532157799,
+ "updatedAt": 1797532437116,
  "topics": [
   {
    "id": "ipl",
@@ -110,7 +110,32 @@
    "name": "India cricket",
    "color": "#2f6bff",
    "hasScores": true,
-   "matches": [],
+   "matches": [
+    {
+     "id": "1529236",
+     "date": 1797409800000,
+     "state": "post",
+     "status": "Final",
+     "title": "2nd ODI (D/N), Sri Lanka tour of India at Bengaluru, Dec 16 2026 · Sri Lanka tour of India 2026/27",
+     "league": "Sri Lanka tour of India 2026/27",
+     "teams": [
+      {
+       "name": "India",
+       "short": "IND",
+       "score": "397/8",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Sri Lanka",
+       "short": "SL",
+       "score": "301 (39.4/50 ov, target 398)",
+       "winner": false,
+       "home": false
+      }
+     ]
+    }
+   ],
    "items": [
     {
      "title": "Virat Kohli's Only 'Spokesperson' Is His Bat",
@@ -332,6 +357,12 @@
    "matches": [],
    "items": [
     {
+     "title": "Avengers Gloomsday: How streaming killed the MCU",
+     "source": "Pocket-lint",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLa0Nlalh3WnJtUFJlbWE1ZjBrSmZKSXc2YV9vUnkteTlyaDhVb0x4RXd1dm43dXFkamdIOTAyb01PdWRTdXRIN3RPMzhUbzdNNWlTeUtTVlprMlZsMUk4OXRQNXQyZVFqYWFaNmJOUlVFeWszNjMwd0pZMVU?oc=5",
+     "date": 1797532219000
+    },
+    {
      "title": "How well do you know the Marvel universe? Explore the MCU connections, then take our quiz",
      "source": "USA Today",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mZzd5S0M2UzZ4OTQzNXNyZV9vTXBzZEZFaTViY09zbVZPTHd2cmZnSTlYVnI1N2lTRGwxLXNNdEUyTXBLU0ZUNg?oc=5",
@@ -348,12 +379,6 @@
      "source": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmU5Z3hCQTd5Q21XSUpqdFMxSGJFSVFYRUdVdXZfS3lIRWFzUjhJVlJlczEtMVN0SmlEMy03U1IwQTNsN3BIeXRPSkZZUWNzeFB6ZlpvdUhUcmR2Wm1CeHZNRUpLeTN2M0lIMXFvR1FEVFh5cnliVVpUSjlMakxOdllBR2hjQmRrM2NDQ3VR?oc=5",
      "date": 1797530093000
-    },
-    {
-     "title": "Avengers: Doomsday guide – 10 essential MCU facts to know so you don't get lost in the movie",
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk9WTzl1S2pLQmdwVmItajhoWTktMWg4NjM2TWNzOUJUWW9Fcm9wckVmWVRuTXU2ZVdnRGgtamhJZkRQTmxEN09xNk5SQzN4YTQ3eUQ3QnhSMGNYSUNfQ3RCemlyVkdUaFpZeU8xenAyT0hkVVgyVndQSnB0WTZ4UkhleWhZRlFWaWxFclJtQ24?oc=5",
-     "date": 1797529447000
     }
    ],
    "error": ""
