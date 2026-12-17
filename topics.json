@@ -1,0 +1,9 @@
+[
+  { "id": "ipl", "name": "IPL", "color": "#ff5a4e", "query": "IPL" },
+  { "id": "epl", "name": "Premier League", "color": "#b04dff", "query": "\"Premier League\" result OR score" },
+  { "id": "indcricket", "name": "India cricket", "color": "#2f6bff", "query": "\"Team India\" OR \"India vs\" cricket" },
+  { "id": "indfootball", "name": "India football", "color": "#0aa37f", "query": "\"Indian football team\" OR \"Blue Tigers\"" },
+  { "id": "isl", "name": "ISL", "color": "#ff8a1f", "query": "\"Indian Super League\" OR ISL football" },
+  { "id": "netflix", "name": "Netflix new series", "color": "#e6407a", "query": "Netflix new series India" },
+  { "id": "marvel", "name": "Marvel", "color": "#e0a100", "query": "\"Marvel Studios\" OR MCU" }
+]

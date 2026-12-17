@@ -1,0 +1,14 @@
+{
+  "title": "My feed",
+  "timezone": "Asia/Kolkata",
+  "itemsPerTopic": 8,
+  "newsFromLastDays": 3,
+  "vapidPublicKey": "",
+  "notify": {
+    "enabled": true,
+    "quietHoursStart": 23,
+    "quietHoursEnd": 7,
+    "maxPerDay": 10,
+    "minMinutesBetween": 60
+  }
+}

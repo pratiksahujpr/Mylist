@@ -1,0 +1,7 @@
+{
+  "name": "my-feed",
+  "private": true,
+  "type": "module",
+  "scripts": { "update": "node scripts/update.mjs" },
+  "dependencies": { "web-push": "^3.6.7" }
+}

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14121f">
+<title>My feed</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14121f;--card:#1e1b2e;--ink:#f3f1ff;--mute:#a9a3c4;--line:#2e2a44;--acc:#ff5a4e;--sup:#7aa2ff}
+@media (prefers-color-scheme:light){:root{color-scheme:light;--bg:#f4f2fb;--card:#fff;--ink:#17142a;--mute:#5d5873;--line:#e3dff0;--sup:#2f6bff}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,textarea{font:inherit;font-size:16px}
+button{cursor:pointer;border:0;border-radius:10px;min-height:44px;padding:0 16px;font-weight:600;background:var(--line);color:var(--ink)}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--sup);outline-offset:2px}
+.acc{background:var(--acc);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{background:#14121f;color:#f3f1ff;padding:calc(18px + env(safe-area-inset-top)) 16px 16px;position:relative;overflow:hidden}
+header .in{max-width:1240px;margin:0 auto;display:flex;gap:12px;align-items:center;position:relative}
+header h1{font-size:clamp(30px,8vw,44px);font-weight:900;letter-spacing:-.02em;flex:1}
+header .sub{font-size:13px;color:#b9b3d6;margin-top:4px;font-family:Inter,sans-serif;font-weight:500;letter-spacing:0}
+header button{background:rgb(255 255 255/.1);color:#fff;min-width:44px;padding:0 12px;font-size:20px}
+header svg{position:absolute;right:-60px;top:-40px;opacity:.2;width:320px;pointer-events:none}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{max-width:1240px;margin:0 auto;display:flex;gap:8px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:var(--card);border:1px solid var(--line);border-radius:999px;min-height:38px;font-size:15px;display:flex;align-items:center;gap:8px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav i{width:10px;height:10px;border-radius:50%}
+
+main{max-width:1240px;margin:0 auto;padding:16px 16px 40px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;overflow:hidden}
+.card .top{display:flex;align-items:center;gap:12px;padding:14px 16px 8px}
+.badge{width:38px;height:38px;flex:none;border-radius:10px;background:var(--c);color:#fff;display:grid;place-items:center;font:800 15px Archivo,sans-serif}
+.card h2{font-size:20px;font-weight:800;flex:1}
+.items{list-style:none;margin:0;padding:0 16px 10px}
+.items li{border-top:1px solid var(--line)}
+.items li:first-child{border-top:0}
+.items a{display:block;padding:11px 0;text-decoration:none}
+.items .h{font-weight:600;line-height:1.35}
+.items .m{font-size:13px;color:var(--mute);margin-top:3px}
+.more{display:block;width:calc(100% - 32px);margin:0 16px 14px;min-height:40px;font-size:14px}
+.note{color:var(--mute);font-size:15px;padding:4px 16px 16px;margin:0}
+.err{color:var(--acc);font-size:14px;padding:0 16px 8px;margin:0}
+#banner{display:none;max-width:1240px;margin:12px auto 0;padding:0 16px}
+#banner p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+
+#setup{display:none;max-width:720px;margin:0 auto;padding:16px 16px 48px}
+#setup h2{font-size:30px;margin:8px 0 6px}
+#setup h3{font-size:20px;margin:28px 0 8px}
+#setup p,#setup li{color:var(--mute)}
+#setup ol{padding-left:22px}
+textarea{width:100%;min-height:96px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px;font:13px/1.4 ui-monospace,monospace}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.ok{color:#0aa37f;font-weight:600}
+label.tog{display:flex;align-items:center;gap:10px;padding:8px 0;color:var(--ink)}
+label.tog input{width:22px;height:22px}
+body.setup #app{display:none}body.setup #setup{display:block}
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 400 260" aria-hidden="true"><circle cx="300" cy="120" r="110" fill="none" stroke="#ff5a4e" stroke-width="18"/><circle cx="300" cy="120" r="62" fill="none" stroke="#7aa2ff" stroke-width="10"/><path d="M60 230 L200 60 L240 120 L320 20" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>
+  <div class="in">
+    <h1>My feed<div class="sub" id="updated">Loading…</div></h1>
+    <button id="refresh" aria-label="Refresh" title="Refresh">&#x21bb;</button>
+    <button id="settingsBtn" aria-label="Settings" title="Settings">&#x2699;</button>
+  </div>
+</header>
+
+<div id="app">
+  <nav><div id="chips"></div></nav>
+  <div id="banner"><p id="bannerText"></p></div>
+  <main><div id="grid"></div></main>
+</div>
+
+<section id="setup">
+  <button id="back">&larr; Back to feed</button>
+  <h2>Settings</h2>
+
+  <h3>Notifications</h3>
+  <p id="pushState">Checking…</p>
+  <div class="row"><button class="acc" id="enablePush">Turn on notifications</button></div>
+  <div id="subBox" hidden>
+    <p>Copy this code and save it in GitHub as the secret <b>PUSH_SUBSCRIPTIONS</b> (step 4 in the setup guide).</p>
+    <textarea id="subOut" readonly></textarea>
+    <div class="row"><button id="copySub">Copy code</button></div>
+  </div>
+
+  <h3>Topics shown</h3>
+  <p>Hide topics you don't want to see on this phone.</p>
+  <div id="toggles"></div>
+  <p>To add or change topics, edit <b>topics.json</b> in your GitHub repository<span id="editLinkWrap"> (<a id="editLink" target="_blank" rel="noopener">open it</a>)</span>. New topics appear within about 30 minutes.</p>
+
+  <h3>One-time: notification keys</h3>
+  <p>Only needed once, during setup. This makes a key pair on this phone; nothing is sent anywhere.</p>
+  <div class="row"><button id="genKeys">Make keys</button></div>
+  <div id="keysBox" hidden>
+    <p><b>Public key</b>: save as GitHub secret <b>VAPID_PUBLIC_KEY</b> and also paste into <b>config.json</b> → <code>vapidPublicKey</code>.</p>
+    <textarea id="pubOut" readonly></textarea>
+    <div class="row"><button data-copy="pubOut">Copy public key</button></div>
+    <p><b>Private key</b>: save as GitHub secret <b>VAPID_PRIVATE_KEY</b>. Never put it in a file.</p>
+    <textarea id="privOut" readonly></textarea>
+    <div class="row"><button data-copy="privOut">Copy private key</button></div>
+  </div>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let feed=null,config={},filter='all',hidden=new Set(store.get('hidden',[])),expanded=new Set();
+
+const rel=t=>{if(!t)return'';const m=Math.round((Date.now()-t)/60000);if(m<1)return'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+' h ago';const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'};
+const initials=n=>{const w=String(n).split(/\s+/).filter(Boolean);return(w.length===1&&w[0].length<=4?w[0]:w.slice(0,2).map(x=>x[0]).join('')).toUpperCase()};
+
+function render(){
+  if(!feed)return;
+  const ts=feed.topics.filter(t=>!hidden.has(t.id));
+  $('chips').innerHTML=[`<button data-f="all" aria-pressed="${filter==='all'}">All</button>`,
+    ...ts.map(t=>`<button data-f="${esc(t.id)}" aria-pressed="${filter===t.id}"><i style="background:${esc(t.color)}"></i>${esc(t.name)}</button>`),
+    `<button data-f="cal" aria-pressed="${filter==='cal'}"><i style="background:var(--mute)"></i>Calendar</button>`].join('');
+  const shown=filter==='all'?ts:ts.filter(t=>t.id===filter);
+  $('grid').innerHTML=shown.map(card).join('')+(filter==='all'||filter==='cal'?calCard():'');
+  $('updated').textContent='Checked '+rel(feed.updatedAt);
+  const stale=Date.now()-feed.updatedAt>3*3600e3;
+  $('banner').style.display=stale?'block':'none';
+  $('bannerText').textContent=stale?'Updates are older than usual. If this lasts, check the Actions tab of your GitHub repository.':'';
+}
+function card(t){
+  const all=t.items||[],open=expanded.has(t.id)||filter===t.id,items=open?all:all.slice(0,4);
+  const list=items.length?`<ul class="items">${items.map(i=>{
+    const u=/^https:\/\//.test(i.url)?i.url:'';
+    return `<li><a ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}><div class="h">${esc(i.title)}</div><div class="m">${esc(i.source)}${i.date?' · '+esc(rel(i.date)):''}</div></a></li>`}).join('')}</ul>`
+    :`<p class="note">No stories in the last few days.</p>`;
+  const more=all.length>4&&filter!==t.id?`<button class="more" data-more="${esc(t.id)}">${open?'Show less':'Show '+(all.length-4)+' more'}</button>`:'';
+  return `<article class="card" style="--c:${esc(t.color)}"><div class="top"><div class="badge">${esc(initials(t.name))}</div><h2>${esc(t.name)}</h2></div>${t.error?`<p class="err">${esc(t.error)} Showing the last stories found.</p>`:''}${list}${more}</article>`;
+}
+function calCard(){
+  return `<article class="card" style="--c:#7a7396"><div class="top"><div class="badge">CA</div><h2>Calendar</h2></div>
+  <p class="note">Your calendar stays private, so it opens in Google Calendar.</p>
+  <a class="more" style="display:grid;place-items:center;text-decoration:none;border-radius:10px;background:var(--line);font-weight:600" href="https://calendar.google.com/calendar/r/agenda" target="_blank" rel="noopener">Open Google Calendar</a></article>`;
+}
+
+async function load(){
+  $('refresh').disabled=true;
+  try{
+    const [f,c]=await Promise.all([fetch('data/feed.json?'+Date.now(),{cache:'no-store'}),fetch('config.json?'+Date.now(),{cache:'no-store'})]);
+    if(f.ok){feed=await f.json();store.set('feed',feed)}
+    if(c.ok)config=await c.json();
+  }catch(e){feed=feed||store.get('feed',null);if(feed)$('updated').textContent='Offline · checked '+rel(feed.updatedAt)}
+  if(!feed){$('updated').textContent='No updates yet';$('grid').innerHTML='<p class="note">The first update hasn\'t run yet. In GitHub, open Actions → Update feed → Run workflow, then come back in a minute.</p>'}
+  render();$('refresh').disabled=false;
+}
+
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;render();scrollTo({top:0})});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;const id=b.dataset.more;expanded.has(id)?expanded.delete(id):expanded.add(id);render()});
+$('refresh').addEventListener('click',load);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&feed&&Date.now()-(window._last||0)>60000){window._last=Date.now();load()}});
+
+// ---------- settings ----------
+function route(){document.body.classList.toggle('setup',location.hash==='#settings');scrollTo({top:0});if(location.hash==='#settings')setupView()}
+addEventListener('hashchange',route);
+$('settingsBtn').addEventListener('click',()=>{location.hash=location.hash==='#settings'?'':'settings'});
+$('back').addEventListener('click',()=>{location.hash=''});
+
+function setupView(){
+  const ts=(feed&&feed.topics)||[];
+  $('toggles').innerHTML=ts.map(t=>`<label class="tog"><input type="checkbox" data-t="${esc(t.id)}" ${hidden.has(t.id)?'':'checked'}> ${esc(t.name)}</label>`).join('')||'<p>Topics appear after the first update.</p>';
+  const m=location.hostname.match(/^([^.]+)\.github\.io$/),repo=location.pathname.split('/').filter(Boolean)[0];
+  if(m&&repo)$('editLink').href=`https://github.com/${m[1]}/${repo}/edit/main/topics.json`;else $('editLinkWrap').hidden=true;
+  pushStatus();
+}
+$('toggles').addEventListener('change',e=>{const id=e.target.dataset.t;if(!id)return;e.target.checked?hidden.delete(id):hidden.add(id);store.set('hidden',[...hidden]);if(filter===id)filter='all';render()});
+
+const b64u=buf=>btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const fromB64u=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');s+='='.repeat((4-s.length%4)%4);return Uint8Array.from(atob(s),c=>c.charCodeAt(0))};
+
+async function pushStatus(){
+  const st=$('pushState');
+  if(!('serviceWorker' in navigator)||!('PushManager' in window)){st.textContent='This browser can\'t receive notifications. Open the app in Chrome.';$('enablePush').hidden=true;return}
+  if(!config.vapidPublicKey){st.textContent='Finish the one-time key setup below first (setup guide steps 2–3).';return}
+  const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();
+  if(sub&&Notification.permission==='granted'){st.innerHTML='<span class="ok">Notifications are on for this phone.</span>';$('enablePush').textContent='Show my code again';}
+  else if(Notification.permission==='denied'){st.textContent='Notifications are blocked. Allow them for this app in Android Settings → Apps, then try again.'}
+  else st.textContent='Notifications are off.';
+}
+$('enablePush').addEventListener('click',async()=>{
+  try{
+    if(!config.vapidPublicKey){pushStatus();return}
+    if(await Notification.requestPermission()!=='granted'){pushStatus();return}
+    const reg=await navigator.serviceWorker.ready;
+    let sub=await reg.pushManager.getSubscription();
+    if(sub&&b64u(sub.options.applicationServerKey)!==config.vapidPublicKey){await sub.unsubscribe();sub=null}
+    sub=sub||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:fromB64u(config.vapidPublicKey)});
+    $('subOut').value=JSON.stringify(sub);$('subBox').hidden=false;pushStatus();
+  }catch(e){$('pushState').textContent='Could not turn on notifications: '+e.message}
+});
+$('copySub').addEventListener('click',()=>copy('subOut'));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b)copy(b.dataset.copy,b)});
+async function copy(id,btn){const el=$(id);try{await navigator.clipboard.writeText(el.value)}catch{el.select();document.execCommand('copy')}const b=btn||$('copySub'),t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1500)}
+
+$('genKeys').addEventListener('click',async()=>{
+  const k=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);
+  $('pubOut').value=b64u(await crypto.subtle.exportKey('raw',k.publicKey));
+  $('privOut').value=(await crypto.subtle.exportKey('jwk',k.privateKey)).d;
+  $('keysBox').hidden=false;
+});
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+feed=store.get('feed',null);if(feed)render();
+route();load();
+}
+</script>
+</body>
+</html>
