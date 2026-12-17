@@ -17,7 +17,7 @@
   {
     "id": "indfootball", "name": "India football", "color": "#0aa37f",
     "scores": { "sport": "soccer", "team": "India", "leagues": ["fifa.friendly", "afc.asian.cup", "afc.cupq", "fifa.worldq.afc", "saff.championship"] },
-    "news": { "query": "\"Indian football team\" OR \"Blue Tigers\"", "max": 2 }
+    "news": { "query": "\"Indian football team\" OR \"India national football team\" OR (\"Blue Tigers\" India AIFF)", "max": 2, "mustInclude": "India|Indian|AIFF|Chhetri" }
   },
   {
     "id": "isl", "name": "ISL", "color": "#ff8a1f",
