@@ -1,9 +1,35 @@
 [
-  { "id": "ipl", "name": "IPL", "color": "#ff5a4e", "query": "IPL" },
-  { "id": "epl", "name": "Premier League", "color": "#b04dff", "query": "\"Premier League\" result OR score" },
-  { "id": "indcricket", "name": "India cricket", "color": "#2f6bff", "query": "\"Team India\" OR \"India vs\" cricket" },
-  { "id": "indfootball", "name": "India football", "color": "#0aa37f", "query": "\"Indian football team\" OR \"Blue Tigers\"" },
-  { "id": "isl", "name": "ISL", "color": "#ff8a1f", "query": "\"Indian Super League\" OR ISL football" },
-  { "id": "netflix", "name": "Netflix new series", "color": "#e6407a", "query": "Netflix new series India" },
-  { "id": "marvel", "name": "Marvel", "color": "#e0a100", "query": "\"Marvel Studios\" OR MCU" }
+  {
+    "id": "ipl", "name": "IPL", "color": "#ff5a4e",
+    "scores": { "sport": "cricket", "series": "Indian Premier League" },
+    "news": { "query": "IPL", "max": 2 }
+  },
+  {
+    "id": "epl", "name": "Premier League", "color": "#b04dff",
+    "scores": { "sport": "soccer", "leagues": ["eng.1"] },
+    "news": { "query": "\"Premier League\"", "max": 0 }
+  },
+  {
+    "id": "indcricket", "name": "India cricket", "color": "#2f6bff",
+    "scores": { "sport": "cricket", "team": "India" },
+    "news": { "query": "\"Team India\" cricket", "max": 2 }
+  },
+  {
+    "id": "indfootball", "name": "India football", "color": "#0aa37f",
+    "scores": { "sport": "soccer", "team": "India", "leagues": ["fifa.friendly", "afc.asian.cup", "afc.cupq", "fifa.worldq.afc", "saff.championship"] },
+    "news": { "query": "\"Indian football team\" OR \"Blue Tigers\"", "max": 2 }
+  },
+  {
+    "id": "isl", "name": "ISL", "color": "#ff8a1f",
+    "scores": { "sport": "soccer", "leagues": ["ind.1"] },
+    "news": { "query": "\"Indian Super League\"", "max": 0 }
+  },
+  {
+    "id": "netflix", "name": "Netflix new series", "color": "#e6407a",
+    "news": { "query": "Netflix new series India release", "max": 4 }
+  },
+  {
+    "id": "marvel", "name": "Marvel", "color": "#e0a100",
+    "news": { "query": "\"Marvel Studios\" OR MCU", "max": 4 }
+  }
 ]
