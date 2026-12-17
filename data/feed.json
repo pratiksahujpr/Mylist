@@ -1,58 +1,24 @@
 {
- "updatedAt": 1797531299581,
+ "updatedAt": 1797531838572,
  "topics": [
   {
    "id": "ipl",
    "name": "IPL",
    "color": "#ff5a4e",
+   "hasScores": true,
+   "matches": [],
    "items": [
     {
-     "title": "Swastik Chikara Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50VUVSRXlmb1oyQ2o5Z1NncER3dlhac3MwdUtFZGJaejZjNFBqM3pUTEpwZjZNVHdFcExvLW95QUh3Q0Z6VWhXbzEzQkJzQnZCakVuNlp4RnhGQXk0VFRGODVKMWJUR3NPcnhCdTB6Vm1tbkdNR18wbllR?oc=5",
-     "date": 1797530426000
+     "title": "IPL Auction: Himateja's burgeoning career takes a 'Royal' turn",
+     "source": "The New Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHBta01nWFhIUnlzV1FYYVpNVGFrX2sycnFaTWZuUUtkTUh1UHpnME84ZzNSRFREclZjZ19Gb2U2Y2themltb29yVVVMMjZaVDNqN21vM2k3bHROd2F4ZWJJbFM1VWVBRmItM3ZkWXhReFFtdmN5MFdNZjdJLW0tWVhwaTNFSHNmbWFVR0ZjUUNvc1ltQTRQN2EwQm02V2hhYkNCTmtCd3g5VEcwMFRHQmItRkpfT2Jp0gHGAUFVX3lxTE9Wc3JScWxYeUJxMG9HdXFvN2I0V2UxclBsN1NzY2VPb2ZhMWdMV2t6NFZNYUxPMTA0VnBXc2tqM2owZkhqSURVcldzUGZhaVNYT2NqYjFnSXpfWmpSeV9JQkJEQUlOMmJTQzF0QmhGUXk5UDRWUjdfcnVyeXQxUVpkQ1dEZVd4bVNLYlJpZmFuZlAwLU9sUGF1NmlmRDdWN0xzN3hwNXRCcFQ3THZDcVJtbUxyYS16eFF1ZDYyMlRiNUw0SWpzdw?oc=5",
+     "date": 1797531371000
     },
     {
-     "title": "Navdeep Saini Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93X212aV9USTdMS21wdEt3RE5falA4dlVHNFRVemEwdkhnMENSaHJuMjhGZnRRWklaUXo1NmN5R0JqN09rWGIwYS1TNGk1RERGc2JyNGwzdkRmMWkzRWRWNEtNdFUtSkxPZVFFRWVjQlpyWHFaMlJnYw?oc=5",
-     "date": 1797530426000
-    },
-    {
-     "title": "Ankit Dabas Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1dUhJYTFneUdNRlN0ZW9PdzU5VW5RTERvM3FhQV9XV2JzZjZwS2RUSnh6T2JGb0g3X3NPTVZzSkVKZE5pVWtBVi16ZUhsOG9uc2YwVkxob016NlhyYkJUaUthWUNrVG56dVhlUmJtUjRfbDZGbjFzdk1R?oc=5",
-     "date": 1797530425000
-    },
-    {
-     "title": "Ajay Yadav Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ka2k0MjdUWk5XOTRBSXpQbTJYTXB0WmFjNUFibDBEdUlTbUtCbzU5aVJHd3hKdDdmWVMtWTVVN3pkRUlqOU54ampCVmRqdXM4WlFZZXlkZldTOU5HN3RsX05LTllFal9PbnZIWFVxREVwS2ptbnJ1VEVJV2g?oc=5",
-     "date": 1797530425000
-    },
-    {
-     "title": "Ganesh Suthar Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QUU01Nl9sVTY3MlBkTW4xbWNvblRCYTk0cXB1SWlwSlhEMlVwZm5XOXliaHJ1cF9EdWtJV2hVZHpILTFCMTdMMEdsa251RXFsZXJYRDZ2RHQyME9uUlV1ME55Tl9OWlNDRWhUbjVXX1A4UWxaSmZKRHRZb00?oc=5",
-     "date": 1797530425000
-    },
-    {
-     "title": "Irfan ul Haq Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YT1h0NmljRnVpaF92V2Mxc2ZtMVpTVndYLXZoY3dCQU1IbmZpM1J3a21DVmZiQ2ltU3ZLX21Xc3BYa2dtTFQtazNWcW12anh4ZmI0MWVYYkhsV1ZYMXpjdW9mVVB5QXVlTXlUUEdDVEtUM0E1SGd3b0hR?oc=5",
-     "date": 1797530425000
-    },
-    {
-     "title": "Ajay Kookna Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rZ3B0NXFCUjhQYWMweHpXRWUxWjF3dUNUV0wtSVRGNjBENTdleVQ4ZmNZODBmYm83Q2NhSWx3S1dOanhtZ0N0b0RhVG1MVlBMNGU4ckJNbmZaWUJ3NkJ0T0MtczJsSkZya3QwZFA1TnlaOW0zTXBxUXN3?oc=5",
-     "date": 1797530424000
-    },
-    {
-     "title": "Abhinav Tejrana Auction Price & Team - IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5saTEyUEh3d0VEZmpvZEpSTnhxVzJnRmRCMGxLdzBwVGNsTE0xT0hKbFNDQVhUalByRWhPMmoxdEpLcFRid2xENGMwbFY5TGRobzBwNHRnU3oyemU3eGI3OXdzVUFvdU1QdkJoVUhVekRJX283bGdhSUxOR1E?oc=5",
-     "date": 1797530424000
+     "title": "Liam Livingstone confirms IPL retirement",
+     "source": "MillenniumPost",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3lSa3h0dW9zM2NPNmE2UmpGb3J6cFBBMGV5YXhINUdKbzlqQVRwb01vT19HWUxRczBNZi1ud1AtOXdlYll5cU1PekczaGFpUE5LdmRiR0JRRTV1RVRURjFaTGp3YmxRMUFab0I4YkdlV0tHQk9oR1V2UDVreDVHZDFJWEUzRzFZWHZ6bNIBkgFBVV95cUxNNmFZNkczUDZfRXVrVmpCdnRUTFR1dU9GTUUwSlVnZzczbWZ4WFU0clpGSnpROU1vT1Ywd0t4Ty1aUzN5Tnoydkl0QkNIbmVld3FaQ2sxVTdlUEVWeGVNQkhvNTRjeXlhSGUtMkJScUpoRDI5aUZoSmE5MEYzZ25lODNwQjl0aU1MNDYzV1RBUmNRQQ?oc=5",
+     "date": 1797530240000
     }
    ],
    "error": ""
@@ -61,110 +27,29 @@
    "id": "epl",
    "name": "Premier League",
    "color": "#b04dff",
-   "items": [
-    {
-     "title": "Liverpool vs Tottenham Prediction & Tips: Can Florian Wirtz Score?",
-     "source": "BoyleSports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmpubXhiMlg0eGVVMFRyVE9OYVdHWm55WG8td1Y0UjYtRmF0RWZBQ2wxUXVCVTU0OWR5NEJOdkN5bC1kTlJqWkVvRFlmbmZkZGFSNzdvUkdZajBVUk81TDY2ZzRkek9INDZuMk5yc2g4OC1ycloyc0lrS1VLandraGg0b3h0S0lZNDVQZHplT1cxWTdCVVdfYUpTaGtGMW8wbGRsalln?oc=5",
-     "date": 1797527280000
-    },
-    {
-     "title": "Brentford vs Newcastle Prediction & Tips: Can Yoane Wissa Strike?",
-     "source": "BoyleSports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVi1EaVUtNHdSb1BNeHpuQldidlRQWWlvTjl3ZlByNnloV3oySjZSZVpmQW8xazlabEJxRVlQMGRXM0x2Z3pMaEExeEs0dFFxa1ZZN1RUZDhkSC1ZMGR4OFQwdWU4cVp0eFBsRWlhZjZheFBFYXNMMjgyMFFhS05Xa2dWdHR5M01Ndm5tLVZnMnFxbXFhNVdsTW9JdHlQc1dfaWZRQnpR?oc=5",
-     "date": 1797526980000
-    },
-    {
-     "title": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-     "source": "Sky Sports",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSW1jMFAtdGV2SlVKZFNRSkgzRklHQnZmZVVnMnBoT0VqM2M0SzdQdmxQQ2hzS0JqWmRFbTFWRFUtNl9DbGc1UTF0NWRDNGU4YnZocmJ3dHlJb2tQMk9jTFQ4T3BUMm9mQkd3eVNaMHJURVZIY1NmWE5FMGxibW9oLWpLX1dzQm0zNk92ZTJadjM4ZUQ3U1MyR2dQRUVGa3pibEcwdW9fdnlPM1dXaGotWDMzXzEzSHdUdUltRjFUVWhlMTg0Y0c3RVd4aE5GamxWelc2RXl3emctbEdUd0hzbHZQZWpsVm9iQnZwMXVmbEY4bXVk?oc=5",
-     "date": 1797526346000
-    },
-    {
-     "title": "The UPL office in Kyiv sustained significant damage as a result of Russian shelling",
-     "source": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJFYi1DRVlNZTB2ZDBidFhIUmkyVktQSk5qT1VkX0JfUEZfbWRPTUdrWW91UDdFdkRBQ3VMb2txWDU0WUlOdlRQNy1QRnZkTzdJdmZGYWpvMXVvOHJMaEZzLXBsSDJXOVVfSU1RczlhMk1XUWt5cVU4ZVZsZVdaOHpPQlI0UWdqRnBZNWE4b1MySlByZVozblR2SFljaWFhWmhUb09HeUFCd9IBqAFBVV95cUxQM3RvTmYtbGsxZ1hiN1hncUpSMzhFVmhWcGpNanlVSjllLVdTUDJidDdzNUpUdFNDZUttckF5cmtidmJUMFVhMWFhQmV6ZHQwWDFTemZlUk1BZUs0c1RBVHhncEJTeERoT3I4ZDhJam9Da2lWZmNEWl9LcF8tQlBoYy11Sm03RXBhb3ZWRDJkMDJBNV9ielZLc2V5MEwyUktLMW4tdko3ckk?oc=5",
-     "date": 1797515160000
-    },
-    {
-     "title": "Burnley U21 vs Middlesbrough U21: Premier League 2 stats & head-to-head",
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qdHRBRndpZmk0eXNHOUZ3d012NDZQZ056Y1BFUHU4UF9acEU5YjVEYmYwT0lKdTlLVHZqclYxbFdXMHR5c1RzQ3dJTWEycmM0OVdVWm9IUDZEZXJVS2RYdTlYbw?oc=5",
-     "date": 1797510405000
-    },
-    {
-     "title": "South Africa vs England, first Test, Johannesburg, day one",
-     "source": "Sky Sports",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVlBVTWZlYzduSlBnWmRIak1qVTBlb0s2MVpVWTJHRVRRRHZLbndSMUlUV2dlMnpIS1U4MU5yelBUbHZVdlpFeVduYjMwT25heHFZT056YjZtWUZqWjFxWm11SThzTllQTWs4UUl6MFZUUXU3REpQRDE1RXZaOUxJM2RIclhsZlh6QTBzYk1ESkQ3alpCV1VGcGFNVk41S3lOZVNaemFoWTNlSG1BbkNZZFZQNEczTmxNNnNzNGdMVE9XUlQxLU1vX1VJeVJOZEw0MXRVT19rdVpLNmRaZkt3cnhuYmlkMXFCUExiVzExOWZtLVJsUEJ5WHBkcjFpSWNJaE5xNUdhY3BLcWtmNGJUU0V5dG0zaXJM?oc=5",
-     "date": 1797490634000
-    },
-    {
-     "title": "FC Porto coach confirms Premier League chance for Zaidu Sanusi",
-     "source": "Score Nigeria",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzR1dlBaSmxDazBGalpsNFZBTXNxTnBzRTRmQXlkOHRtWFYxcFh3NWNfSk5wV1RfQ0NseHB4Y05MR1NUeXJlNnJubWp5MVU5NzN6SW9MTDJtQ2JnVmxPLWRXdm1QTDRKWW9tVDM2NEVpUXdTTjl6ZFNOejNuM083Qldhd3pZMmM5Z1FqWEhCOXdrdWpaX2c?oc=5",
-     "date": 1797490166000
-    },
-    {
-     "title": "Premier League Gameweek 16: Predictions, best bets, and odds",
-     "source": "Flash Scores",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazhXX3FrQ25mOC13QWpqdFFEZGJvUUxSREJZbzBTVHg1TXEtdW5JLVA1Y25NT3dabEhrOGJSaU1QTk8wdG5yQ2VWT3B3OWI5aVRNNkNSNlBjR1FMakJWMDVtUkZqWEdqSzhTSk1EVWQ0N1VLRV80eUdhck14Y1JOZzZDT3RwTjQ3RWV4VnBUcU1lR1BON2ozOEMtS0NQZXhKZFhSMWhYS3Y2cnZId0FrZ3BUd3lDQmFLakZPaEdranJhSFE?oc=5",
-     "date": 1797483600000
-    }
-   ],
-   "error": ""
+   "hasScores": true,
+   "matches": [],
+   "items": [],
+   "error": "Scores couldn't be fetched just now."
   },
   {
    "id": "indcricket",
    "name": "India cricket",
    "color": "#2f6bff",
+   "hasScores": true,
+   "matches": [],
    "items": [
     {
-     "title": "India vs Bangladesh LIVE streaming info: Where to watch Women’s U-19 Asia Cup 2026 semifinal?",
-     "source": "Sportstar",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMmhtRWpfYVVsSmlxNEtzY192YTU0c3VPRVg3cjF5WHhpenBsa193THN2eTNOblNpR0VCUEJwUTlFcXp3anJzV2ozRDhIZEktODlsQVVKTkVIQ2VjSEFKMXNKLUVwQmdYRzNwb21FSjJJZU1NS3JDZWY4MHowSW1leEw0bTJPTW9oMmVMTWpEYjhuMWFfYUkwVDd0ajMxZHpzOWMtWi12NTlncllMMmYtODRWR2RJZDR2OHQzS04wOVdzY2NoU2F5ZWVCbmU1ak96TlI1anFoQUFXQmQ4SUtJTmxTNW1JdHo0SjctS0dkY3otNUZacmJQb9IB_wFBVV95cUxOUUZIdF9xeE1KSXJfMU9scUdWRTBJeVMybXk4aVo2ZU9FZUxKTFJiQnMxd2RmejYzY2xhc282bDIwOUhSaHE3TU9KYVNGbTBXdjVBY2ZLakNiaU9FYnNhSlFlTWNTOUhkTGxaUlhHOUdvUmo2T3dpVjBFT2l2TG9pYWZvRHBJQTJtc1p1d1I0N0J0NE9UUXFHUE1qb2hxc2o5d1F6eGZUSlExa2hFcUM5NTBTalR4NTFtQS1iZEtQVkM2Nl9NNVFZcU92Wm9fMjlWbWFiNk02eWl5YjVLdmxXcjY2dm5PYXExcVRPT09PaWJoa01UbE5GczZpQWxob3c?oc=5",
-     "date": 1797526700000
-    },
-    {
-     "title": "India vs Bangladesh Women's U19 Asia Cup Semifinal Live Streaming: Timing & Broadcast Details",
-     "source": "Sportsdunia",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT05Kc0hoRFZySDQ3R0JxdnFydUhxOVhrcTJvYVhPaS1qX2Y5eHp2cHBGZlBPMGFMWlYyWEFVckdLOFlzbFYzcHZMSExTZUJxQUZDQmZmbDVjNVZoNkhaUmtPLWF6VDFfVnlCbFZXTHFCMjUyOEpmV08xU3J2cl90V3VxTXFpZ1pTcV9qZmdBLWpKVmpJZWEwejZDTUwwTTFORGhwLXV3TFc5WkJWRkE?oc=5",
-     "date": 1797521400000
+     "title": "Virat Kohli's Only 'Spokesperson' Is His Bat",
+     "source": "NDTV Sports",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckY3NTAyNnRyY0Y0WHVTM0tKckRGZDQyZnVKNlgyT3RydzJDTlFfcVFCa0w5bjdoZEJzVHlqNlNGall6MXJYUlFHeDEwRkZCVzFtUldLQTlndGZ1UlJYcTZhd2Z6Qk5mTHZGU3k2bVpzX2NDS1ppazhaR2hOSDdtY3M3ckVpcGQ4S0M3dDN0aWdwSWR1d2lhb2Q5UjgwdTlYbTRyVGdfLUJTMk1rX1ltOFVR?oc=5",
+     "date": 1797524620000
     },
     {
      "title": "Bad news for Team India, Hardik Pandya ruled out of Vijay Hazare Trophy",
-     "source": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWUxQYVlydEd2Y3pJMkF6VFQwMWpkWENZc1JEWnM4OFB1MWN1RzBHbDYyZ09nRGRsbkNGYTFfelM3RWFYRGJwdlE2SnA5WEZZNFpFbHFHSkU4aFh0NmpyTDFMNUN1WGgyUVZFWFhGNXc3WU5zYllkYktNTGg2OHdmOXU2OS1qclJjLWVISElwYmFqUVVGNnRFSl9DenI5V1I1Mk9NVFZNOHpIbDZnWU9FcDd1eHZCdHZwdUxhY2g3eTBkRXpBWEVFZ0ZjQ2dsSEZYbndCUTlyQW43ODZjT0JNVGZ6UFk2Z1A4a1Zobl9pbEZXZ3BHQ21yX2xQMzN6VTlKZkk4VQ?oc=5",
-     "date": 1797518080000
-    },
-    {
-     "title": "Watch: Virat Kohli's playful injury drama with Ishan Kishan goes viral after IND vs SL 2nd ODI",
-     "source": "Cricket Winner",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdi1lQ2E1aWItTXBsY0hLazRLNkllVnRvUURqc19xLWNvTTdtMXRsRVNRZkUtckxURnBYUXZUOXFJaXBmQjhmQzdfRlNhYnZFOVlXWHdMbVBfdk13WUd6REJ3UWVYcm1VYmtFVG11OHhqQ1prY0VDTzIzNHM3dkhqb0c4eHZ4b3QtMng0SXVGdzFReUh4TERjM0RRNlBxZkhwMk12bFZhUVRUNERpeENZbEFn?oc=5",
-     "date": 1797496267000
-    },
-    {
-     "title": "'Desperate to get it': Sunil Gavaskar explains why Rohit Sharma's place in Team India should never be que",
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbXVZMWNVcVRXRnk4WjFvbnM1cEFjTFFmU0ZhZURWYzNGcHdib1ZaUEQ4NFdFN29NWjhOenoxZm9maGtsRG0yV2xwWWtZX3BlWWREMjlLSjRNbUI0RjZ3UGw1eVh0bjhxX25SVVowSHZ1c2NnVml6TDF0Wm14cllWRk5RdXVwRHJmWVNDRzQ0YW1DT0FMd0xlMk1JdlRfd3dHUFU4UkxDZmJ1NXpQOXAyY2ZvbThnRC1iRGsxSjdtN0o3N2tjeUEtZ1JOVU5NUjZTeUVSRWlaNGJqRldadlpRMjZWRGZMNWkyUkxxRVc2alZ0Y28wekxtSXFabWhiNXBSUWxiYnFnZnVWTjBfMzFxUUY3ck96QXZyRGE1OVU0dzhvRUtIeEpMTnhZennSAbICQVVfeXFMTW1TdjdaUHliZjV4RlBEYUYzaTZLQkhLdl9UbktaRE5KVDlfcnpSNFdPOTdpcDhuV09laVJHNEZ1UVNaUGViZVhpSWJVMFF1N1pMT2FveU9meFVMN2lQekNsWWZ2WWRpRFVnR0tmTzRMMGNxU0twQlI4VUh5NmRreDZMZmdEemtidnNwNkI2elBUbjl1M0NQWmxfZ0lWU1hkR0FVNGQxNWYtZEJCLW5wcjFRUS05RTBPMVltbDZ2Qkk4X1RHUGJGV2daOE0wd0VzZmdnTXhHM0pZZGFIc1VrY0lmNGF4dEFKMDJtNms2NW5ZQnJUZ2psU1BBdmp0akZfbHg0aEdsZWM1cE9FS0F5SkVDd2w2RlRQQVRzU0ZWSzlpbWxBTUJPbmFGTF84anZ2NHBB?oc=5",
-     "date": 1797495420000
-    },
-    {
-     "title": "BCCI and Apollo Tyres mark company's 50th anniversary with commemorative Team India jersey branding",
-     "source": "cricexec",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaU5fbzlJSExHR3F2V0VvQzk3c3drVmMwal82ZHhIaHhMSTJwUnFKUWJ2dk9Wd3h4ZjN2NFdxYkp0dlo3S1dDMm9UNUd4M1FRa24zZFpuUDBuVjZJRjZiYXRQQThmbUk0Yy11V2pVd3JxT1pSZ1lQd2szOWVoQmtwRy1xUnIyLTNLVV9sQlR5VVhFaVhyb0tQTlZ4TTc0U1FsTDlROGQwbi1ZTkxTQlJMSFNZalVDSlY4RzRreDNCVkFaWjJVRndPWWVUSHRReDg?oc=5",
-     "date": 1797492965000
-    },
-    {
-     "title": "IND vs SL 3rd ODI 2026 live in India: TV & streaming",
-     "source": "Cricket Winner",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUU9hVWpSVWVNZ2JFYTFMUURYd2twX3FXY3U2MlFROF9TUzVkSU81Nmd1c3l0Y0MxZmZQeF8tQTk4ZjU4UklrMlJjd2w0Y1RUaFdRaTdkZHdKOUU5Zy1tZ2ZrMTYyQnI2Y0o2RWJZTFZzSFBoTmZfaGJOVlQycFE2Wi16RU45SkQ2TVdEODlnVmRnRUlxSXVJR2ZBM0tCWDQ?oc=5",
-     "date": 1797491062000
-    },
-    {
-     "title": "India vs Sri Lanka 2nd ODI: Rohit Sharma's 179 and Key Records from Bengaluru",
-     "source": "Chase Your Sport",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVo3bWdTeVNnSGktWVFBdUltWmhjbkRycTQ0aFlmc0FaSVNPZ0NzQVo3Nlhlek83WUw1emFLM3hfTXl0eFB3WEY2Q1hUR3dpbU5UOTRQdW5YMndycDQ1VWNnQ1pWS3dVZFlyd21qSjFLQnRjaVhqUlNTR0JDcUpwNXhOamJoRjdZbUt1T3VhZjRkTzlhbjVjekVBVVl4VjZrV0Rv?oc=5",
-     "date": 1797490405000
+     "source": "India.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSF80WFQ0LTVEYVRSSTloempobW9MTlBINlkzOVJ2ZnhiWWp4R3RMemhyekdhZTU2c0F6TFh3dVdjU05rbXo1VC1aVjY3ZmlJNDlxVmVXMm1uczl2d3lDOFB5Uk0wSk5kVFpjdDFxY0MteXR3dUt2MUw5TkJpaUUzSXYta090U2p0bjNqZ2swaUR6MjFGejRUOXQzdzM4TWhSRzl2VUpHal90ckxEWlNKTU10YkJtX3PSAbwBQVVfeXFMUGNUZW1UUjNtbkFaWE5ubmxTOHo4OGwyNzlKVjNIM2xqY1hkVG9MWHp2bzdfWE15VkFSbU4yYzI4VW90bkNoRktzTU9EMDU2Z1RUcHZXamR2NmJpbWZ5OFJUN0JrOUhBRDRpWVVkTzlwbm41NzRvaUFfa3JEME1rT29OUkhQZUl6N2pPTHVBU0Fvb2txQk95Z192T05TbDh4SDU0UG9pR3V5aVp2MG1NNHRMT1pjcXJlT3c2bjE?oc=5",
+     "date": 1797517487000
     }
    ],
    "error": ""
@@ -173,6 +58,8 @@
    "id": "indfootball",
    "name": "India football",
    "color": "#0aa37f",
+   "hasScores": true,
+   "matches": [],
    "items": [
     {
      "title": "Lincoln Men's Basketball earns blowout win over William Woods",
@@ -185,30 +72,6 @@
      "source": "Jefferson City News Tribune",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLV9tU1VJenpVcmpWR1FCZHF5WVBnR19LdmNjSFB2alQ2eTlHdm51N2pOMEV5YlhSTXBpWXlyN2dkN1lZRUY4MVZkalFPdlJxS2lvclhab3BWR0lmVG9QbmlETlJRa3d5WDd0NERSYmZPQ3dQdFBKTFR5ZWg3cHpRdkx4bUtjdGdXdE5WNmxhTVBKLWJSQ2JpbllvV2Y0VmhkQUMxSUx3cmVfeV85bDhJ?oc=5",
      "date": 1797401701000
-    },
-    {
-     "title": "Blue Tigers Baku vs Slonopotamy live score, H2H and lineups",
-     "source": "Sofascore",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaE5LdWFHdnE5OHlocnRUZVVYTG9uald0UE00VmNwMEtBc0JSRF9OUEpUdkIxMjEwUWlnSDFBQkNtVlpqTUUwcWxhRXBVdmFTTnoza1RiNFlCLVlkQzhrMmY0RHd2R0JIX0hyWmZLSXB3dTVVT2M5M1JxTmlrWGw5ZUtYQXd0Zw?oc=5",
-     "date": 1797360099000
-    },
-    {
-     "title": "Sterling Rivera",
-     "source": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2JsQm1HSE5MWjgzN01mSUJRcGJuZnU5ZUtYTzA2M1djMl9zYWJHazBRRFFDVWZyeHVGRmQ0eVlVN1BBbEU2d0tKcEdkdDJBVFMxZDdSTHFpWFMzYmNNc1JmVm8xU2NwcF9pdV84US13Y2JxQnp6cGx0VjdmWHBFd0RXa3NMT3ZlMnc?oc=5",
-     "date": 1797335103000
-    },
-    {
-     "title": "Local graduates Williams and Lawson fuel Lincoln to first win of season",
-     "source": "KRCG",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1dnQ3Y0NlhTUG5pX3JmdkdGTDBlbXAzcjhaU0FlRVB4elJ2c05JVmZJd1hWU01wTUxHOVVSSm80V1h5T2RyOTZCa0U5OGl2SlpCbHBGQTBUeEVtekE0RXRfZVVDT1RHX080aUh6VEhmc3MzamZVa3VQMlFqQld2VmY5UjRCMGZOQTlKTjlma1Bla2poa21NMmI3d0hsUkluZTg1QXNwazA?oc=5",
-     "date": 1797320302000
-    },
-    {
-     "title": "Elliott Yorke Jr. 2026-27 Stats per Game - NCAAM",
-     "source": "ESPN Philippines",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWxDc3ZUZW5IYmh1YVhtcExGblpKQWEyYWpfbHZUYzhpVnZnVHpZbWZQZXVSMFM3TkFyTHB6OU9kWVhNcXFfTGM3eVVDeUhuYmE5bk5ISUZfRnpzTllpdkJVVE9sYlFFT3lUUkxSTmxqUlJ1a0tEeVl0ZEpvc2xmR0dzVG1JTnYtaG9wUjVrdnd4QQ?oc=5",
-     "date": 1797294405000
     }
    ],
    "error": ""
@@ -217,62 +80,17 @@
    "id": "isl",
    "name": "ISL",
    "color": "#ff8a1f",
-   "items": [
-    {
-     "title": "ISL 2026/27: Mumbai City And Mohun Bagan Share Spoils In 2-2 Draw",
-     "source": "Cricketnmore",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDNtZjR5WTd3Y0J2R0xYdExWQjBkaFBIVDlNX1E1QnBOOXhSa0g3d2Y2UzJpVnRlVmVzVWQ0a2RoQUF4Rm9ZU0Z6WHZiLUZLSk41aVl2emhyYWw5aDd5dWhYQjROZkJkX0lySEFzXzQtOEppUjVhd3I1MEJTd1RaT3hGWEtncFJDMzgxcjRfZW94U1h3clk2bFhQU2FsbVhUYzI3TzhCMlhpLVM1a1A00gG0AUFVX3lxTE9mT1drSlFRMW1YY2Q0Y0RHV3ItWEdGcFBILVB0bWJROTdEc1V6WEw2STh4ZmF3ck9EUWVWWmNOUVJrNF90TmxxVTg1RWJiZGh5aVpBV2FrU1dmTWxmdGNmS2xLVUJta05ET2RzSE0xQktQZHVIeEJnVWh5VW9FbDAxUXc3QUplMUFMTlZQazlRLXBlTkhOLVIyLWNvRWV1eGtQNFdndVNaYUlERzJMdTFjVGN6dg?oc=5",
-     "date": 1797529981000
-    },
-    {
-     "title": "ISL: Mumbai City end five-match losing run after 2-2 draw with Mohun Bagan",
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb0FGMUtqRDNuODRPMml0a1lKWUFFcjJZTjU1QUp2c093UmI5eHFib3Z5cEV6VmlVNWMxeWMzVGxlLW5na1lGM3NUbG9HLVk5Wlh2dUhPNFE2d3FFdWlQdVI1MUw2ZzJqQXBDLUhWc2VaaVlZeUZKdHBENl9VSV9HdExwYnFHb2ZJa0lrMy11V2VYYjBNUGdzT09DeTRwQ0dGa25sLXJsbnhJX2k2ekhqYUVmcGVLUURxMlVTeDVyVDlITlNLT1NVd0tYVU40c25RSll2R3JXdFNlbkkzYkd3S0pBZ3hhYjNHbzhfWXUxcUgyLThGc1HSAfsBQVVfeXFMUDlYV2J1YnRORjlHRmhWeFVJZXB0djRHMEhDYzhtRkdlbUlHTEVtRllTcmJkd3dwZkd0S0VuU1N5SDhYSVE2aVI3NGZON2tkUExUcEI5RWZ4UUtDRGZtSXkxZi15M1Y3NGZyd2hRdjZveEh6ekh5OVFjdDdVOUhMTU1PUWktREhPR1NxNFZnQ19ac2lSQzhTTVY3aFhYd0dDSkJyV29LWDBQejJTTVNEZkNRQzB3cDFvSnBrY29SMmdKTlhic1hYQm5FWlB0MmY2b2tKeHJ4N2txSVV0c052V3VSWVJIelc1Tlk3TFlrc3dXWVlBTzg1SlNUWG8?oc=5",
-     "date": 1797528840000
-    },
-    {
-     "title": "ISL 2026-27: Updated points table, most goals & most assists after Bengaluru FC vs East Bengal",
-     "source": "Khel Now",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHF2bWc2amhjWWttWTVDd0hkby1kaGhobHZ0dG1nTXhtRERvNGxPS0c2SU83NjQ4Nzd5UTBLaUVUTWVfRFctdkFCM2c2QV9NTjR1cFJFVl9VWm14dkZBZVZMZGQ0ZGF5OUVOX29vZ3VnZU93d0RKTDBPbDdrWEZTbTdMaFBXNnpqZGpJcVVKczdyREZIb0pXNGU5RkhxeVZqNzdUZ09MTlo?oc=5",
-     "date": 1797526320000
-    },
-    {
-     "title": "Odisha FC appoint Bibiano Fernandes as Head Coach till end of ISL 2026-27 season",
-     "source": "Khel Now",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlZBWnVtVzVoSWFpa01xX0Y3cmM1QVQ3X3hGV1VzTWVIb0lPbm9JTlVjTHY5alNqVnZOZWZGRVBvamdHanRZb0xGVktHdkxFWDRJN1VPVjZyYVBUZVk1anNDREdPaGNiV2pXLXBTdkxEMFplMktfSG5ZU3dXbkV4QS1XM2NMbTBpNGt2T3V4NHpXdUgyNXhZSVd5emNRS0hCMEZNUHRhMmRZeFp0SnBj?oc=5",
-     "date": 1797524340000
-    },
-    {
-     "title": "ISL 2026-27: Bengaluru FC held 3-3 by East Bengal; Still goes top of league",
-     "source": "Sportstar",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTklibWRIYmRvWkYxbXNLSXRrRFpaOWxnU1VoQnV6QVpaNVpBM2llczdOUk5CM1Z0bzVKXzRlZllqdmRENHRuQ3AybG95R2FOUVktNGJIYTJfSEtSR21USEdKaXJsLWNmTWpxOURVTlh3VHlKU0Z4UDZnQkF6a09Xb0w5UTV5WmNFek5qa0JFcEJ1WWh2QXNncmZnMmlyRGhjdXp2MVp6bGR0cHgtMmxoa3dlTWllQ1VvbkMwSm13VGlYQmVDVDQ1ckhjVkFjUVA3T3N30gHaAUFVX3lxTFB6VEl0Y2ZkalhSOFZpU1UxX052a1ZUQW9DMWJrQS1YdFg0OXVuMXUwdU1meFR3bGhuWDg2c0VQRnNMZ3BxaEpobWFaRHhVdlA2UWQtRE90UHFYMmJJUEdTc2JNWGhjcS1jMTd6Vy1rTk16SkdYSFVPenVrbzh3UjZ0UWR6N3BpSURXR0xsN2JLQkZDaWVLQWFBY3BMYjUwMDVCWlZtdTV0dXhtT0s3dnhJS2FfQ2NpNzRTczFvajIzTEJDbmN5M1FGclMzSkVQNHEzcUhuRUw1d0tn?oc=5",
-     "date": 1797524140000
-    },
-    {
-     "title": "Mehtab Singh strikes at both ends as Mumbai and Mohun Bagan play out a 2-2 draw",
-     "source": "Mid-Day",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlphbUI0ZTh1WUF0alBlMnpJUnFaQjZFekpGY2RHSnYtUndXYV9ZbFpEM1haOVV5bDNBOWR6QV9ncTlFcVowdEdBZ0hvZndHYjFTb2xRQ2VSeWJVRlZEZ1luelJZUmVwNVlPUGdFX1EtV3dhOFRtMy1UTEtYVU1yQzNUTTJEZHpjcG1ZaHBRQ3A4aTZvSGJic0ZxMFg0cFA3QVdqWnRtRm43ck1BX2Q3VmlvOG1sZjlkemNXamZjRVo1RXVGVUNqbEo0cXlFYzdXenc?oc=5",
-     "date": 1797523140000
-    },
-    {
-     "title": "How Clifford Miranda transformed Chennaiyin FC into Indian Super League play-offs contender",
-     "source": "Sportstar",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVW1xMTM0RGNZQVpjQTNmRGppVEVxbEllaWctN2ZuR0lnR1JxVTU1ZWtUcFI4ZmxRc1VOSlF3dkE4QmNpeFgzWFNOdS1XbHVWZVg2djZXb1AwOUJFOW5MN3pzVkR1YXdDaERyZW1NYmg1ejdEWUNNaWtDRFk5OGJaMXhXSDM3NnRGY0p3NHJ2ZV9JWHpTN0JrQVM5c3NTTnZxcVduMjBjV2k3NEw1Z1JjUUNiT1gxWDBWbzZkendzWGtjMzZKYk1iMGZnbEhMcllqV0ZQOFpXbmlVWXMxa2Q0Q0ZR0gHoAUFVX3lxTFB0ajNTZ01MQXM2a0FRMlc4UzAxQWkyb2hfNU5TU0xTbGx3aGJ0dGs2S0JhZkZVczhyYmNKX3Bnano2UE15dlAwUDB3eURsU0oyY1hDT05QenB1b0ZjU0lITzdfRTBzbDFvODJ0aHZUTjhxeTBvdG1Obkp5T01xZmxnLW5GSUpKeVFnRWk4Q2UzaXlpWnV3MUtnaDdIbnJBM1RFckRBTDl1c0FDNS1XRGJndXd2Mm1PT0xIdXE1OWdkMDlxNHhhbXhYZXpsZF9xNGptbnNXSHJqbGs5cUNHcHNwOGZJN2stdjg?oc=5",
-     "date": 1797522799000
-    },
-    {
-     "title": "Mohun Bagan hold Mumbai City FC to 2-2 draw, move to top of ISL 2026-27 table",
-     "source": "India.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkxYRnY0eDRnVFBFSEdfZjVLdW9kbXFtMFBlbGpkZ244UHlnbkxXR3JYcTFlN1JMdTNOVGNYS1AyX3d4VmRGSm82RDBRUVNyRlZJX09nNHE4RFpMOTBaT1JpdnF6SjRlbG5YeGcwVnRRSngxeks0a3lCSjJaNnpSNFJKVjF4MDhJUXluMWR6bjFpd3Brd2w2c25wY3UwWW1nNWJEY1BCMFh1OUQwNVB5QXRydnFCcjFOdGZJdl9zeFPSAcYBQVVfeXFMT25NTHJuVmpTeHFWdGMyYnJjckpPU2dmV3dEMWMtak0zYUF2NmJ1OFAwUktuTW5oOUFvWmo1Q09IU2MtWUU4NzF5eUMtdnpFMlZOSjlsOW41SnNRRE5CR09iVEpEMzA4N3NmNGJMd2JZNlVJM0lkd1ZRdmxBTGVENVVmZkVpODRQRUN5SVRlYzlkQUxEX25SR0R1WFZ1TVo2RER5VW9kbFU4cl9CQ3oxV0VyOUltLXBRR1hYOHpWZVhBYXMwcy1n?oc=5",
-     "date": 1797521920000
-    }
-   ],
-   "error": ""
+   "hasScores": true,
+   "matches": [],
+   "items": [],
+   "error": "Scores couldn't be fetched just now."
   },
   {
    "id": "netflix",
    "name": "Netflix new series",
    "color": "#e6407a",
+   "hasScores": false,
+   "matches": [],
    "items": [
     {
      "title": "Keerthy Suresh’s ‘Akka’ completes seven weeks in Netflix India Top 10",
@@ -281,46 +99,22 @@
      "date": 1797530224000
     },
     {
-     "title": "EXCLUSIVE: Pakistani Superstar Mahira Khan On Her New Netflix Drama, Which India Just Banned",
-     "source": "Zeteo | Substack",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlWWRkaUZ5OU9Tc21hUkFYUV9uZXF3VlI0OWg0VHhmR0w3TGhQaG5ZV3pMc3dnNm9BRFU5bFY4Q2xZbmVxY0FXNFdWQlFSWk5pYXRsbXR0YzVVdGpK?oc=5",
-     "date": 1797523302000
+     "title": "New OTT Release Movies In Malayalam This Week",
+     "source": "Filmibeat",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
+     "date": 1797522296000
     },
     {
-     "title": "YRF Entertainment’s Akka completes seven weeks in Netflix India’s Top 10",
-     "source": "MediaBrief",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHRUbHBiVFBxYmM5aEpwdnZNT081eGJKWFFZZHBZeFg2VHYyNWhudENhVDE2SXNwSXBFQUdUNXhIQnliWE4xN19kU01sM2lWMm5WeWdTSVdBUDd5XzBiV1BCNEdSbnB6eE1jOTVqRUFMRU5FOFdTR1AyNGhBdHY4bkNiN0tfTzB2c0NNcUpOTnphQ2RMZmU0R2tn?oc=5",
-     "date": 1797520559000
-    },
-    {
-     "title": "Akka series Keerthy Suresh and Radhika Aptes show completes 7 weeks in Netflixs India top 10",
-     "source": "PTC Punjabi",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcDRUTnlBY29lVGN2cDFHLUczR000ZUIzQ1lWT1A0S0NlREZEcTIzaTlwNzlOU1ZOZHhnQ1RSbDVnTUhqR1UweFkwRWgtUEthUEVySTQ4SHhwckNycl9Rc0R3ZDNNZi1Jb3A5bFVuMTU0blQxR3dQMWRtSnpKSWxjV2tlRUdyb2l1ZlhlU1VYUFUtRTVmRHptUEthX2xSUngyTjRPSUtjTE1kQ2Y3Um02b3VIcjhCWjNjR3BjOVZIZjVPR2dFVXk0bDFLQklsR2p0WldaWjduMWl6dVHSAeABQVVfeXFMTUxYc3BkWnJ4MFJKeXUweFAxZmZFWm1Od2gtYm40blNjRjhyZy1EVkxVRFpWaEZqd0Juc210M0RmMHppNmFQdDYtYldsN3ZHUmw3Q2htTWY1djdtaS1sa2gtWFQ2VHBOX0tPTmo4bFFiUVNaVlFqYVV1ODJzbXc5M0lVSGV2TWJrZ3NnRXZXbUhwS1pMY2Z5LTRQMVVOS1p1V0lLM2xMeHVOS2FxYjJnYjJPYU1EbHItNkoyLUFua0c3QVpmTHV1NUVvaDhvbVJ3OVpIRWRfZWhVUUNmRkx5OTk?oc=5",
-     "date": 1797512226000
+     "title": "Nayyi Navelli Becomes Prime Video India’s Most-Viewed Hindi Movie of 2026 in Its Opening Weekend",
+     "source": "Kerala TV",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Qc2JsSlI4aUVZMFRTN0FYTHQtVE8wQXg2dFFBWW9aV1E3d0sxWlNhOG1rM0JrS0JjODBfckh5aVVvazRIdDJQMzFhTkVMc0p0VWFjYjdEYXQtNW14UEhaS21WY3FvT1BZR2piQk9QYklLTUJ4cHlR0gF8QVVfeXFMTXFNRGQ3NDg1MlNZVkhPMHNIUlF4WnVkaFowNkExNnJPaG5DU0VhUFRadUh1WUhUOTZzRHZWakdTZGc2S1NsYWczRV9RaXVFVXlhVXctbEVmTnZuMjFfOFhHMWw5N2MtQUlzMjdQV3VxT2xPX3lqU2Y4ZHQ3TA?oc=5",
+     "date": 1797514018000
     },
     {
      "title": "YRF’s Akka Stays in Netflix India’s Top 10 for Seven Straight Weeks",
      "source": "TechnoSports Media Group",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeEVTcFFNaDdlVnBIZEpoZ05BbV9jRDRsWHFHRjB5eHlBSjdKM0FkWDhldmpIYS1UbTJhZExPbGVneGROUGVndkM2NWppUm81SExuak5TR0g1enFuazBGeFJGdUI?oc=5",
      "date": 1797511704000
-    },
-    {
-     "title": "‘Chor Nikal Ke Bhaga 2’: Netflix India’s Hit Heist Sequel Trades the Skies for the High Seas",
-     "source": "What's on Netflix",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVAtejl0b2V2TnUyTUlWWjJlRUd5b3ZCMXlITFoySllRdHlBRWtpb1VJVEtGMXFfQ203SkdDV0VNamw0N0s1SU10UEp4V1RXcjdzVHNoSDNRUENHTllDREhFZGlmU3pYZXVaVlZLbnVuZU9aYTlOMFRidXBVYTJWOUFGVmR4alc5anpSLXJ3?oc=5",
-     "date": 1797510871000
-    },
-    {
-     "title": "Indian Idol Legends Return Contestants List With Photos",
-     "source": "Readers Fusion",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2pucmVNY2RDNWZrcUZCSXhndEpnUXRVUzQ4YTJORTZTMkluYjFwS3Z5YVZya1JYN0Z0SFQ5VDczdkg2NFhKb0hlYjZSQ08yRHdOc1lwN1ZCQ2tqaXFlOUNma2ZkOF9SMFdtbjE0TEdwNzM5cWM1ZzVaV1FMWm1SN29pclhIR2lfdlhQcldzLXdxbDRwcjYtcUMwbTJYTm0zSHc?oc=5",
-     "date": 1797510854000
-    },
-    {
-     "title": "YRF Entertainment’s Akka maintains a seven-week run in Netflix India’s Top 10",
-     "source": "Passionate In Marketing",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmhtWjVhSG1vVUFIVE9nSkY1WTNJSEZRVDBUVWxPZDBMclVhNlRUZGhlWFAzbC1Icm9qLTd3N2F4cF8zSDVzNEwyTlNhZmc1aVhLU0tURmRvendpdnpuZnJ0VjI1bkVoZWV1OGtwdXJIb0czLWtMLWRHTlYzTFBlY3JCeXNuV0Ftbm1JT3F3TzRPVnhFekdfT3JfV2toamNqS0N3cldyOGpEUG9mSmtRdWk0SVU?oc=5",
-     "date": 1797508005000
     }
    ],
    "error": ""
@@ -329,7 +123,15 @@
    "id": "marvel",
    "name": "Marvel",
    "color": "#e0a100",
+   "hasScores": false,
+   "matches": [],
    "items": [
+    {
+     "title": "Every MCU Project Ranked from Worst to Best (Including Avengers: Doomsday)",
+     "source": "The HoloFiles",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Odkx5algxQWxOeHVJd3BVTy1RdFIzVTc0ZVcyOERXTDRfVzE3MGN6MjZZQmZ5LWZ5UUlGNElISDBOZ0NwTE9wUkQzZXBKZTM0OGJJSW5CZm8tMmgxc081Yi1qWnpWSGpyalNDcV8xNFVuQlZfS2t1czFwU2R6a1k?oc=5",
+     "date": 1797531355000
+    },
     {
      "title": "Avengers: Doomsday guide – 10 essential MCU facts to know so you don't get lost in the movie",
      "source": "CNA",
@@ -343,40 +145,10 @@
      "date": 1797529388000
     },
     {
-     "title": "Why do fans want a refund for Avengers: Doomsday? MCU-low 44% score and exclusive Infinity Vision post-credits scene",
-     "source": "Clarin.com",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMmFKcDg1cTZOUmpQVVdkVHFNdmU0VVprY295X2Y0aEdOeTA1QnJSb2tPVHF2OG96NWVocWg5VHczVDdfTGlxb0E5SE5pSE9PX2psNmVlV0dZeFZMdmV3NlVGTnBMZmo1TlBXc2FJX3hvN0RUV0hrM3VuY1FTbFdZVEJkaXg4VmdNNU9GZ0RmcGNVTmlzVzVFRnlaa1NudnlOT1lLS1RaMEI3aGsxbldDU1BTZXRwQTJhZFBkZFhvTjYyWEpLdjNfNmNBMWxHdmV5SlZZWUlsQUtwakU3Vlg1b28xMGZLWV82S1Rab3NxanR4QdIB9wFBVV95cUxNUjlpTm1kbVdiOGtNakZhUlFGV2FKbms0WnRKT1BRZUtaZi1GblM5QzRwUFVHMDJ5bzYtX2E0amdZWmVpU05xMnZTNmJLcWFlak9fWmVZQ0xXU3FOT2FnSU1SZG5nd2FscEpiQkdhQjFmaUw0UFJjMnBJLXR0OUluU0JvNmxUODZwdHRXeUl0c24wRVhieG1fQVBvSWstdzZBN0xPZFoxRkRpcTVyVTdvNllpR0xTZVZwUW1ybTEwdXBiNlVDWW1rTC13X0RSZnZ6V0xQcDVqWUppQUJLOVY4UHVtTzZzdkxBa3h6dUZGNWttUmR0ZF9F?oc=5",
-     "date": 1797527341000
-    },
-    {
-     "title": "10 MCU Characters With Roots in Real-World Mythology",
-     "source": "Mental Floss",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUtNSjdsMjQzcWtHWHR1cDZWaXd5RWxkMVBqb1ZlMm1rcUJIZUVuODUxZ3lxcEk4cjNKSE1UMVFkVGl5YVM3OHpCSEZGNjZIOWZBQTRXaEs3SVVQbG9qVzRsYXNRcmhJQzFueUlCaUxHTk03bDRiRmxzdXM3NVF1SmFubHdheHRaQnFBN0ZTbTRHbmJs?oc=5",
-     "date": 1797526804000
-    },
-    {
-     "title": "How good is Avengers: Doomsday for lapsed MCU fans? Here's the spoiler-free verdict",
-     "source": "Digital Spy",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVy1EZHNnbC1WQlRmX1VIV2N4bzVlZ3ZhaU53OFpIYU1SeXFpZndoM0h0Z2xsbnN1TTg3N2ktRWR0LWtwX0hhRGE2M2lpR3FCcnVHdGFDMVVoaHBlc1ZlYjYwc2ZPX1JfREw4MzYxV3EyV191dEcwWHRWd051RVE4Q3Q0ME5LcnpVbHNkOQ?oc=5",
-     "date": 1797525440000
-    },
-    {
-     "title": "AVENGERS: DOOMSDAY Is Now the Lowest-Rated MCU Movie on Rotten Tomatoes, and That’s Absolutely Insane",
-     "source": "GeekTyrant",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWG8yYlV3T2FXVmNZMTZpN1hlcFJUcVZZV2FfMVFsQmZFejE3eVYxTGpadURUNXdKZUg3ZHBhWFlhTHhRaGRmb3AtRUptb0Rtd2h2Ti1udk95aWExNlRTYlJYLUNwTnFOVHl6aXFGWENQa0RTRmZKenFYUk0tV3dPVWN2R05iQkk5SklTVHFFQUxtYjVYSjJBakF2aTZxYXlaZ3NFUXhNS0I4TzhtYWRuRzVIemNHVzZIa1RUNUhTU29WMTIy?oc=5",
-     "date": 1797524940000
-    },
-    {
-     "title": "Avengers: Doomsday cast – Everyone who appears in the MCU epic",
-     "source": "Radio Times",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnJ6V2RDcGZxSlZIUDNKaDJoRU5NN0puZ1hzYTZsWFNkSDBCNVczUVlsNjhUY0JTTWFjaUFnLTR3TUEweEt0bWstb2ttT3JabXpabEVoWXBpS1dhY0pyTkRqWkp4bUpoM2dqSmhUUnd2TldEVGtQYno2VWFWSVN1YW9YNA?oc=5",
-     "date": 1797524861000
-    },
-    {
-     "title": "The Lazy MCU Catch-up Guide for Avengers: Doomsday",
-     "source": "Consequence of Sound",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZ2tueFdvSGxoOXUtSzZReG96aFBxS1FNYjZiX1VLR2pQWGtTanNicTctTHJLelRPLUhkNXhLS0dDT01hbmRTa1dVdkZJYzhEcW1iRU9jY2kyVjlacmF1cklfNnFMMjh1VzdRT0FKcURtRmZHMm4tbWFPNVBKSFU?oc=5",
-     "date": 1797523688000
+     "title": "Avengers: Doomsday Stars Joke About Robert Pattinson’s Absence From the MCU Movie",
+     "source": "SuperHeroHype",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0NIbm1LMG9GVXNVRmhTMGY5Q3RkMUhaZnhHamt1c2xQcXR6LU1fTlM3Tm51b2NkM0F2Q3l3SWZfWm0xTXhSS3VaX2wtU19kY18zYjhQM2FUd1ZXZ1poSWY1c1VzcmdYNDJVaE1TbEd0MVBfUDNybkp4eU9mdDlsSVljdDF5MjdOeWJIRjdmZEViUVp6a21oc2FmQ0x3WHp6WF9z0gGoAUFVX3lxTE4tbVdpZmQ3NTJVek1SNXU5ZV9fVGF6RC1lT0MyZlRBajU5UnU1SzhyT1lwWkNLMVBjX0hENm9fQkl0RU5vQ21ZRlVmcDQxV2hOTHNnYnZERWdWaVRiMkNxTm1XYXVJdVVja1cyb1NHT21ucndXcUJWSVBHRHpvNm5YVWxYT0dXLXExeC11TkNPQ2hneHRmOFhPZVNIMFN4NU1TTTNVUXY5WA?oc=5",
+     "date": 1797527773000
     }
    ],
    "error": ""
