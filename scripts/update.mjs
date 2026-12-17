@@ -22,7 +22,10 @@ const MAX_UPCOMING = config.maxUpcoming ?? 2;
 const NEWS_DAYS = config.newsFromLastDays || 3;
 const DEBUG = !!process.env.DEBUG;
 
-const UA = { "User-Agent": "Mozilla/5.0 (my-feed updater)" };
+const UA = {
+  "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36",
+  "Accept": "application/json, text/plain, */*",
+};
 async function getJson(url) {
   const r = await fetch(url, { headers: UA });
   if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
@@ -66,11 +69,34 @@ function normalize(e, leagueName = "") {
 
 async function soccerLeague(slug) {
   const now = Date.now();
-  const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?limit=200&dates=${ymd(new Date(now - DAYS_BACK * dayMs))}-${ymd(new Date(now + DAYS_AHEAD * dayMs))}`;
-  const j = await getJson(url);
-  const name = j.leagues?.[0]?.name || "";
-  if (DEBUG) console.log(`[debug] ${slug}: ${j.events?.length || 0} events`, JSON.stringify(j.events?.[0])?.slice(0, 800));
-  return (j.events || []).map((e) => normalize(e, name));
+  const base = `https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard`;
+  const hosts = [base, base.replace("site.api.espn.com", "site.web.api.espn.com")];
+  const tries = [];
+  // 1) one request for the whole date range
+  for (const h of hosts) tries.push(async () => [await getJson(`${h}?dates=${ymd(new Date(now - DAYS_BACK * dayMs))}-${ymd(new Date(now + DAYS_AHEAD * dayMs))}`)]);
+  // 2) one request per day
+  tries.push(async () => {
+    const out = [];
+    for (let d = -DAYS_BACK; d <= DAYS_AHEAD; d++) {
+      try { out.push(await getJson(`${base}?dates=${ymd(new Date(now + d * dayMs))}`)); } catch {}
+    }
+    if (!out.length) throw new Error("per-day requests all failed");
+    return out;
+  });
+  // 3) plain scoreboard (current matchday)
+  for (const h of hosts) tries.push(async () => [await getJson(h)]);
+
+  let lastErr;
+  for (const t of tries) {
+    try {
+      const js = await t();
+      const name = js.find((j) => j.leagues?.[0]?.name)?.leagues[0].name || "";
+      const events = js.flatMap((j) => j.events || []);
+      if (DEBUG) console.log(`[debug] ${slug}: ${events.length} events`, JSON.stringify(events[0])?.slice(0, 800));
+      return events.map((e) => normalize(e, name));
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr;
 }
 
 let cricketCache = null;
@@ -125,7 +151,8 @@ async function fetchScores(s) {
   // if every league failed, report it; a partial failure (e.g. an unused league code) is fine
   const failed = errors.length && errors.length >= (s.sport === "soccer" ? (s.leagues || []).length + (s.team ? 1 : 0) : 1);
   if (errors.length) console.warn(`  ! ${errors.join("; ")}`);
-  return { matches: [...live, ...done, ...next], failed };
+  const reason = (errors[0] || "").replace(/ for https?:\/\/\S+/, "").slice(0, 60);
+  return { matches: [...live, ...done, ...next], failed, reason };
 }
 
 // ---------- news (Google News RSS) ----------
@@ -157,6 +184,7 @@ async function fetchNews(n) {
     const url = tag(it, "link"), date = Date.parse(tag(it, "pubDate")) || 0;
     const k = title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").slice(0, 6).join(" ");
     if (!title || !/^https:\/\//.test(url) || JUNK.test(title) || keys.has(k)) continue;
+    if (n.mustInclude && !new RegExp(n.mustInclude, "i").test(title)) continue;
     keys.add(k); out.push({ title, source, url, date });
   }
   return out.sort((a, b) => b.date - a.date).slice(0, n.max);
@@ -175,7 +203,7 @@ for (const t of topics) {
   if (t.scores) {
     const r = await fetchScores(t.scores);
     out.matches = r.failed && !r.matches.length ? prev.matches || [] : r.matches;
-    if (r.failed) out.error = "Scores couldn't be fetched just now.";
+    if (r.failed) out.error = `Scores couldn't be fetched just now (${r.reason}).`;
     // notify: a match that just finished
     for (const m of r.matches) {
       const key = `${t.id}:${m.id}`, was = state.matches[key];
