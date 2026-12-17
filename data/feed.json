@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797531838572,
+ "updatedAt": 1797532157799,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
+     "title": "IPL 2027 auction: Matheesha Pathirana among six players taking nearly 52% of ₹223.25 crore as 40 of 68 go at base price",
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQ2JSX241NXp1S3VRMDdPLVJMeFZVVnVNTEs3SlRzdmFNU1NXaXRzZmRPNHU0UERUbmVFUEFOVXBVcE1TQWZvX05mdkU0b1paY3dNU0dwX2hMRDVaZkdvZmlseUZmcW9yd196NmpPLVQzMUY2WHU3Z0YzdkZwcjVDN1B2Wnp3OUluSUNVTmxWUWp2U2g3U1M1b1Y4SmxWbWpHd3RXRTdBcWtxT3dYTUFWTUV4eXNXY3I2eXpqeGw4UGZxUU56anhheEFuc1k5VzA0T1htQVducjJES3pyZ3Nfd21zcnQ4SGJoaDF4bTZjUTJPeGYtU1V1V1B1TW5CVXY5aldBLU40aUtmR2hTVVHSAZMCQVVfeXFMUG83VEFuUW9FUGwxSi1CTFpVYm5VR2piLS1wVjg5TVlPZlZIenRCNzRGc2VrdWVBNVBIb21fNWZvRW1lbjFHMkhPSWJZZkczU1E2WjFxaE9WTTNrV3JDV3FER0YxdEtVZTFBdC1GbFdod0NmdXFveVhuUkpNMmxYd1Y0QXhnd2RFZVM4RzA3am41ZDJubHZ1a2dWamo1aVpSOGdlMW5OWG0zRGtFdjg3ZWEtOTV5WjFkYUx3M29VU2tiWjlBazF6akIzRTI4eEZ0UXFKaWlVby1YYW9CajlQNGhROWd0T1hCZ1JydC1oOHA5YWQ2UklFSUFSWkU5ejM1bGVVNUNLc2FQSWhXMVNTc0hqNkU?oc=5",
+     "date": 1797531751000
+    },
+    {
      "title": "IPL Auction: Himateja's burgeoning career takes a 'Royal' turn",
      "source": "The New Indian Express",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHBta01nWFhIUnlzV1FYYVpNVGFrX2sycnFaTWZuUUtkTUh1UHpnME84ZzNSRFREclZjZ19Gb2U2Y2themltb29yVVVMMjZaVDNqN21vM2k3bHROd2F4ZWJJbFM1VWVBRmItM3ZkWXhReFFtdmN5MFdNZjdJLW0tWVhwaTNFSHNmbWFVR0ZjUUNvc1ltQTRQN2EwQm02V2hhYkNCTmtCd3g5VEcwMFRHQmItRkpfT2Jp0gHGAUFVX3lxTE9Wc3JScWxYeUJxMG9HdXFvN2I0V2UxclBsN1NzY2VPb2ZhMWdMV2t6NFZNYUxPMTA0VnBXc2tqM2owZkhqSURVcldzUGZhaVNYT2NqYjFnSXpfWmpSeV9JQkJEQUlOMmJTQzF0QmhGUXk5UDRWUjdfcnVyeXQxUVpkQ1dEZVd4bVNLYlJpZmFuZlAwLU9sUGF1NmlmRDdWN0xzN3hwNXRCcFQ3THZDcVJtbUxyYS16eFF1ZDYyMlRiNUw0SWpzdw?oc=5",
      "date": 1797531371000
-    },
-    {
-     "title": "Liam Livingstone confirms IPL retirement",
-     "source": "MillenniumPost",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3lSa3h0dW9zM2NPNmE2UmpGb3J6cFBBMGV5YXhINUdKbzlqQVRwb01vT19HWUxRczBNZi1ud1AtOXdlYll5cU1PekczaGFpUE5LdmRiR0JRRTV1RVRURjFaTGp3YmxRMUFab0I4YkdlV0tHQk9oR1V2UDVreDVHZDFJWEUzRzFZWHZ6bNIBkgFBVV95cUxNNmFZNkczUDZfRXVrVmpCdnRUTFR1dU9GTUUwSlVnZzczbWZ4WFU0clpGSnpROU1vT1Ywd0t4Ty1aUzN5Tnoydkl0QkNIbmVld3FaQ2sxVTdlUEVWeGVNQkhvNTRjeXlhSGUtMkJScUpoRDI5aUZoSmE5MEYzZ25lODNwQjl0aU1MNDYzV1RBUmNRQQ?oc=5",
-     "date": 1797530240000
     }
    ],
    "error": ""
@@ -28,9 +28,82 @@
    "name": "Premier League",
    "color": "#b04dff",
    "hasScores": true,
-   "matches": [],
+   "matches": [
+    {
+     "id": "401879205",
+     "date": 1797278400000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Hull City",
+       "short": "HUL",
+       "score": "2",
+       "winner": true,
+       "home": true
+      },
+      {
+       "name": "Tottenham Hotspur",
+       "short": "TOT",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879203",
+     "date": 1797683400000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Brentford",
+       "short": "BRE",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Newcastle United",
+       "short": "NEW",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401878740",
+     "date": 1797692400000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "AFC Bournemouth",
+       "short": "BOU",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Coventry City",
+       "short": "COV",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    }
+   ],
    "items": [],
-   "error": "Scores couldn't be fetched just now."
+   "error": ""
   },
   {
    "id": "indcricket",
@@ -60,20 +133,7 @@
    "color": "#0aa37f",
    "hasScores": true,
    "matches": [],
-   "items": [
-    {
-     "title": "Lincoln Men's Basketball earns blowout win over William Woods",
-     "source": "KRCG",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHRqMVNmT1JFQzNySF93MTJqZzNmaUxWaEFhTkFyVzFJUUpjYmI2cUpKMDNSSHlMMnZzVkl6dUQ5cUZSSXVkNnF0SjlPMzRqSlVXVzF3S19XeG02Sm81OFBPRUVsM0QyaEQtNmt3LVo1bTd3amduSGFTenRqdDdYaFpVdG15WnhDUVVyTThZcmNPRmd1eHNybXdB?oc=5",
-     "date": 1797416029000
-    },
-    {
-     "title": "Lincoln men's basketball romps to 98-63 win against William Woods",
-     "source": "Jefferson City News Tribune",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLV9tU1VJenpVcmpWR1FCZHF5WVBnR19LdmNjSFB2alQ2eTlHdm51N2pOMEV5YlhSTXBpWXlyN2dkN1lZRUY4MVZkalFPdlJxS2lvclhab3BWR0lmVG9QbmlETlJRa3d5WDd0NERSYmZPQ3dQdFBKTFR5ZWg3cHpRdkx4bUtjdGdXdE5WNmxhTVBKLWJSQ2JpbllvV2Y0VmhkQUMxSUx3cmVfeV85bDhJ?oc=5",
-     "date": 1797401701000
-    }
-   ],
+   "items": [],
    "error": ""
   },
   {
@@ -81,9 +141,154 @@
    "name": "ISL",
    "color": "#ff8a1f",
    "hasScores": true,
-   "matches": [],
+   "matches": [
+    {
+     "id": "401925384",
+     "date": 1797516000000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Bengaluru FC",
+       "short": "BFC",
+       "score": "3",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "East Bengal FC",
+       "short": "EBFC",
+       "score": "3",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401925385",
+     "date": 1797507000000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Mumbai City FC",
+       "short": "MCFC",
+       "score": "2",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Mohun Bagan Super Giant",
+       "short": "MBSG",
+       "score": "2",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401925386",
+     "date": 1797429600000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Odisha FC",
+       "short": "OFC",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Sporting Club Delhi",
+       "short": "SCD",
+       "score": "1",
+       "winner": true,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401925387",
+     "date": 1797420600000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Chennaiyin FC",
+       "short": "CFC",
+       "score": "2",
+       "winner": true,
+       "home": true
+      },
+      {
+       "name": "Inter Kashi",
+       "short": "ITKA",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401925383",
+     "date": 1797766200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Sporting Club Delhi",
+       "short": "SCD",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Churchill Brothers",
+       "short": "CHU",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401925382",
+     "date": 1797775200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "Indian Super League",
+     "teams": [
+      {
+       "name": "Odisha FC",
+       "short": "OFC",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Kerala Blasters FC",
+       "short": "KER",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    }
+   ],
    "items": [],
-   "error": "Scores couldn't be fetched just now."
+   "error": ""
   },
   {
    "id": "netflix",
@@ -127,28 +332,28 @@
    "matches": [],
    "items": [
     {
+     "title": "How well do you know the Marvel universe? Explore the MCU connections, then take our quiz",
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mZzd5S0M2UzZ4OTQzNXNyZV9vTXBzZEZFaTViY09zbVZPTHd2cmZnSTlYVnI1N2lTRGwxLXNNdEUyTXBLU0ZUNg?oc=5",
+     "date": 1797532058000
+    },
+    {
      "title": "Every MCU Project Ranked from Worst to Best (Including Avengers: Doomsday)",
      "source": "The HoloFiles",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Odkx5algxQWxOeHVJd3BVTy1RdFIzVTc0ZVcyOERXTDRfVzE3MGN6MjZZQmZ5LWZ5UUlGNElISDBOZ0NwTE9wUkQzZXBKZTM0OGJJSW5CZm8tMmgxc081Yi1qWnpWSGpyalNDcV8xNFVuQlZfS2t1czFwU2R6a1k?oc=5",
      "date": 1797531355000
     },
     {
+     "title": "WWE stars went all out with MCU outfits at Worlds Collide: Doomsday",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmU5Z3hCQTd5Q21XSUpqdFMxSGJFSVFYRUdVdXZfS3lIRWFzUjhJVlJlczEtMVN0SmlEMy03U1IwQTNsN3BIeXRPSkZZUWNzeFB6ZlpvdUhUcmR2Wm1CeHZNRUpLeTN2M0lIMXFvR1FEVFh5cnliVVpUSjlMakxOdllBR2hjQmRrM2NDQ3VR?oc=5",
+     "date": 1797530093000
+    },
+    {
      "title": "Avengers: Doomsday guide – 10 essential MCU facts to know so you don't get lost in the movie",
      "source": "CNA",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk9WTzl1S2pLQmdwVmItajhoWTktMWg4NjM2TWNzOUJUWW9Fcm9wckVmWVRuTXU2ZVdnRGgtamhJZkRQTmxEN09xNk5SQzN4YTQ3eUQ3QnhSMGNYSUNfQ3RCemlyVkdUaFpZeU8xenAyT0hkVVgyVndQSnB0WTZ4UkhleWhZRlFWaWxFclJtQ24?oc=5",
      "date": 1797529447000
-    },
-    {
-     "title": "'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther",
-     "source": "Collider",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXowOUtPdkF0cE1zRndHSzNrdjRveW9KQ2NzSV9LQTBfXzhRRG00Skp4cVFtUER5Qk5MSW9QMDR1eXRLbHVsa3BrWjBSaFlPdkpJUnJhQ0ZHak5zMDl1Y2JBaFpuVUE2RERkVDRlRkphemNUNjRvWnZoSTRyQ2Q3OS1Eclc3OVB1?oc=5",
-     "date": 1797529388000
-    },
-    {
-     "title": "Avengers: Doomsday Stars Joke About Robert Pattinson’s Absence From the MCU Movie",
-     "source": "SuperHeroHype",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0NIbm1LMG9GVXNVRmhTMGY5Q3RkMUhaZnhHamt1c2xQcXR6LU1fTlM3Tm51b2NkM0F2Q3l3SWZfWm0xTXhSS3VaX2wtU19kY18zYjhQM2FUd1ZXZ1poSWY1c1VzcmdYNDJVaE1TbEd0MVBfUDNybkp4eU9mdDlsSVljdDF5MjdOeWJIRjdmZEViUVp6a21oc2FmQ0x3WHp6WF9z0gGoAUFVX3lxTE4tbVdpZmQ3NTJVek1SNXU5ZV9fVGF6RC1lT0MyZlRBajU5UnU1SzhyT1lwWkNLMVBjX0hENm9fQkl0RU5vQ21ZRlVmcDQxV2hOTHNnYnZERWdWaVRiMkNxTm1XYXVJdVVja1cyb1NHT21ucndXcUJWSVBHRHpvNm5YVWxYT0dXLXExeC11TkNPQ2hneHRmOFhPZVNIMFN4NU1TTTNVUXY5WA?oc=5",
-     "date": 1797527773000
     }
    ],
    "error": ""
