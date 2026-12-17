@@ -11,7 +11,7 @@
   },
   {
     "id": "indcricket", "name": "India cricket", "color": "#2f6bff",
-    "scores": { "sport": "cricket", "team": "India" },
+    "scores": { "sport": "cricket", "team": "India", "seriesIds": [24286] },
     "news": { "query": "\"Team India\" cricket", "max": 2 }
   },
   {
