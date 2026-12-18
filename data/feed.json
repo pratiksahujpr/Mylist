@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797546288925,
+ "updatedAt": 1797558074197,
  "topics": [
   {
    "id": "ipl",
@@ -12,13 +12,13 @@
      "title": "Stumped | IPL and PSL battle for overseas talent heats up",
      "source": "BBC",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WZUJDVFBzSkZIb2ZabTZLelRsb1FlaXozYldKSHRGSlRwaGxXd1hBQkt1OHExSVNWbXdQVUVCdUZCMWhIeFgySHVORlBHZVlJ?oc=5",
-     "date": 1797539059000
+     "date": 1797555819000
     },
     {
-     "title": "IPL 2027: RCB back domestic talent at mini auction, Dinesh Karthik backs 'unique' Manvanth Kumar",
-     "source": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQemU2UmNkMm1lbFlzZXptVzNXNnNSUy1zZ1MzdGtjQzZiSGdCVER2aEpnUTcwSjJnSnlsTzlkRzJFQkxkQUlKYUV0aFVfQk8ta0g3LUxKYlpfNEE0RE1uZUpSYzM1MElOTEpwNHFkVURyVE5ETVFYZl84NEpZd1k5ajVSOGJLcHE2T1Nv?oc=5",
-     "date": 1797535500000
+     "title": "‘IPL like a grandfather, has no competition’: Harbhajan Singh on why PSL cannot challenge IPL",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZXJVUVlzbDAxRjBadXZreHBBTE5wLWJvSXlCV3RBQ1pkR2tKS3JZOFZMTW9nclpTRzVPa3dNSjlfMV9Vdk9Cb2l2Z3J1TTJHV0ZTdE1RWjdqV3N6cVpZcDB6NUJBZTlFWFdQa2FPZDJ5WDJmb1Z3YTlUVEZ4M1ptY2FFbHZKSHdfWnZBRmhMUmtsUXhCci1aWFkta3RmcjJ5Q19WZk9vN01uaHR3Z2Z1TGNDWEx1XzBkeGFLUlEzS01hdk9vS21ublNjRTdRTEI2SFJCTVZBN0VIdk84ekJuYVp4YnB4ZDBqOWRhRC1Zajlmai1POGlUYmpHWTJHT2pxU1Q1WkN1cjQtY2c?oc=5",
+     "date": 1797554700000
     }
    ],
    "error": ""
@@ -29,30 +29,6 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
-    {
-     "id": "401879205",
-     "date": 1797278400000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Hull City",
-       "short": "HUL",
-       "score": "2",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Tottenham Hotspur",
-       "short": "TOT",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
     {
      "id": "401879203",
      "date": 1797683400000,
@@ -138,16 +114,16 @@
    ],
    "items": [
     {
+     "title": "Sunil Gavaskar Sends Strong Message To India Team Management After Mohammed Siraj's 3-Wicket Haul",
+     "source": "NDTV Sports",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeUNKT25wdlFKSkdRN2lEQ2dBc3dHMXVpWF9CaGEyWWYxOGRxY3hhc3VfcG1HTmFFRTc0QU1SaDFvN3I2ZURYNjdjSk5sNFJ2eTQ3dUZKb3NFY2d1NkY5YU9ZQ29FX2VIdGZaQjBLYjZDWUlnZkNOdjhUcnFyb1M0MjFYTlRMd01wMU10NjdWSW1Wa1hScWpySmdHV0EtYkZ6dk9xNHVOeFZiYURrZExoUzY4UThSUWptVkxvVU93T0pvWVNUUGpOb29OUVdVU05WUlVyajdfTzBhSFlOdzdvMXpoX21XWjRLcTNDaFlqSlZTV0M5clozbHlWeldWSHhkazA0?oc=5",
+     "date": 1797554340000
+    },
+    {
      "title": "Virat Kohli's Only 'Spokesperson' Is His Bat",
      "source": "NDTV Sports",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckY3NTAyNnRyY0Y0WHVTM0tKckRGZDQyZnVKNlgyT3RydzJDTlFfcVFCa0w5bjdoZEJzVHlqNlNGall6MXJYUlFHeDEwRkZCVzFtUldLQTlndGZ1UlJYcTZhd2Z6Qk5mTHZGU3k2bVpzX2NDS1ppazhaR2hOSDdtY3M3ckVpcGQ4S0M3dDN0aWdwSWR1d2lhb2Q5UjgwdTlYbTRyVGdfLUJTMk1rX1ltOFVR?oc=5",
-     "date": 1797546221000
-    },
-    {
-     "title": "Sunil Gavaskar Sends Strong Message To India Team Management After Mohammed Siraj's Three-Wicket Haul vs Sri Lanka",
-     "source": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeUNKT25wdlFKSkdRN2lEQ2dBc3dHMXVpWF9CaGEyWWYxOGRxY3hhc3VfcG1HTmFFRTc0QU1SaDFvN3I2ZURYNjdjSk5sNFJ2eTQ3dUZKb3NFY2d1NkY5YU9ZQ29FX2VIdGZaQjBLYjZDWUlnZkNOdjhUcnFyb1M0MjFYTlRMd01wMU10NjdWSW1Wa1hScWpySmdHV0EtYkZ6dk9xNHVOeFZiYURrZExoUzY4UThSUWptVkxvVU93T0pvWVNUUGpOb29OUVdVU05WUlVyajdfTzBhSFlOdzdvMXpoX21XWjRLcTNDaFlqSlZTV0M5clozbHlWeldWSHhkazA0?oc=5",
-     "date": 1797533964000
+     "date": 1797547816000
     }
    ],
    "error": ""
@@ -326,7 +302,7 @@
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1797533133000
+     "date": 1797544095000
     },
     {
      "title": "Keerthy Suresh’s ‘Akka’ completes seven weeks in Netflix India Top 10",
@@ -338,7 +314,7 @@
      "title": "Ramayana Part 1 on JioHotstar: Is It Free? ₹199 Rental",
      "source": "Readers Fusion",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFFKeXFGVS1oLWdCU1ppTlV5TjZETTVTUllOYVBKbGJiLVpqMVJ0S3FHdmctWGxaVmJFaWdpN1p5Q0FJNUZIcGd3a250a056ay1vYWxoZ2RKZWNDd3F1MU1wLWJOZi1WTkpPNHREMl9HOVJNQ0drR0Y2RFFTUXh0aFpxcjU3ZjJRZGc3d1ZJRTJuNWFHbEw4blRIUDE2QQ?oc=5",
-     "date": 1797521862000
+     "date": 1797524007000
     },
     {
      "title": "Nayyi Navelli Becomes Prime Video India’s Most-Viewed Hindi Movie of 2026 in Its Opening Weekend",
@@ -360,25 +336,25 @@
      "title": "Avengers: Doomsday guide – 10 essential MCU facts to know so you don't get lost in the movie",
      "source": "CNA",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk9WTzl1S2pLQmdwVmItajhoWTktMWg4NjM2TWNzOUJUWW9Fcm9wckVmWVRuTXU2ZVdnRGgtamhJZkRQTmxEN09xNk5SQzN4YTQ3eUQ3QnhSMGNYSUNfQ3RCemlyVkdUaFpZeU8xenAyT0hkVVgyVndQSnB0WTZ4UkhleWhZRlFWaWxFclJtQ24?oc=5",
-     "date": 1797545647000
+     "date": 1797556447000
     },
     {
-     "title": "Avengers: Doomsday Becomes Worst-Reviewed MCU Movie Ever, Director Responds",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ia2RhMkJvalluNFpLZjM3aUNsdjRaTTFNUzNBWDlwR01KWTRhWncyY1E1TF9fdUN4Rng2Sm0zcGEwOHhmeG1fcUlGTW9ka3RxaXhaalhKa0IwOV9oM0xrRERKZW1qQQ?oc=5",
-     "date": 1797545266000
+     "title": "What to know before 'Avengers: Doomsday' if you're behind on the MCU",
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWUxdWpVZHMxX19nSDdGcGpNOWlOTlZZS0FWd0tleE4zRGIzSGJLMmNZR2MxeXZMZVpGdXdvWUJ6ei1VQlNYaVhDeW8zMmZhWFg2U2hRV3hkNlZJNEh0YndpQng4N0paNzIwSHBhU0hfc1A1OUZuNk1oaUQxWkRjMWZxU25xSDlkVTZmQ19wMUFGUlRSYXRmbjVQMjFSMWFGdUthZ2xzaTltWmQ0R0pjcnR6WHozZ0E2cFlxcndUdw?oc=5",
+     "date": 1797555660000
     },
     {
-     "title": "Avengers: Doomsday’s World Heart Is Based On Marvel’s Galactus Seed And The Beyonders",
-     "source": "The Direct",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDRLaTZkZEl6QzBRQ2pHeDRBMVp5bHVYQ3NLM0NKeHg2UEFJT01kR0JTZ3h6RXFnbFRCNldxTXFWbmFzejExc0ZSQTN6TDFteERLVm12VG1sUHY5bTdtV1E0dFNfaEhIb3ZPeF9CYkRzdnFMVzdoc3plQlFmYUVUUzdSbEExSW9aN0lXalllMlQ1aDN6?oc=5",
-     "date": 1797545016000
+     "title": "Why Avengers: Doomsday Being Called The MCU’s Worst Film Isn’t Surprising",
+     "source": "ED Times",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkEwWXNfekZmMlVhdFBZaE9jblBLVkFQV3VzSFpLSUVpNXVyN1hteWtVUlNUNmZ5Y0ZoYUtQRmZmSVJzV0lqQVR5LVVfbkVIWElsanQ5LUg3LWVPX3VOTTY1dHJpSHdsUmdoZ1FvNXIzU3FSSkJjSWItaVBNUElvRHRXdlA2SmxrYUt4bmdYRmdGbUxh?oc=5",
+     "date": 1797553923000
     },
     {
-     "title": "Florence Pugh Was ‘Very on Edge’ About How Her MCU Character Would Be Perceived: ‘So Intimidated’",
-     "source": "TheWrap",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGVQNjc0UTN3b2JoejFpMkpQWUR6bm1zaTVzeHRyazdKN1dWUFA1aHFwXzVjUlNHNFN0LWJ2NlBuSjloR01DSzlMeUxwMG8wWmQ1Q0IzVnBCdEY5Zy1LLXJQM3NQRUM0bGx2RkNUeWUyTVpQVngwelNCVjRTbWNlcWsxMmRjR0NLWGhPQ1F4OGp2dXFEMklpTlRqRzVNU1V4S2x0eWNGdGpvbEJl?oc=5",
-     "date": 1797543040000
+     "title": "Avengers: Doomsday Directors Tell Fans to “Form Their Own Opinions” After MCU’s Lowest RT Score",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KODBNZVB0Zm9VVU9Ed051ZG5oUjdxSGJPVzhTek1UZTkzdmxiR3V2VEhrRFFEMFZhQ2s5d2Vxd3gwM0RPQ2xfTFplV0RvNFBsX1pIV3A0NUc5WHBVU2xMU2hQU3dLbFZMMWphbjlnMjJrSE1jVmotQkpR?oc=5",
+     "date": 1797551198000
     }
    ],
    "error": ""

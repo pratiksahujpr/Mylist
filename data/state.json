@@ -63,6 +63,9 @@
   ],
   "marvel": [
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk9WTzl1S2pLQmdwVmItajhoWTktMWg4NjM2TWNzOUJUWW9Fcm9wckVmWVRuTXU2ZVdnRGgtamhJZkRQTmxEN09xNk5SQzN4YTQ3eUQ3QnhSMGNYSUNfQ3RCemlyVkdUaFpZeU8xenAyT0hkVVgyVndQSnB0WTZ4UkhleWhZRlFWaWxFclJtQ24?oc=5",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWUxdWpVZHMxX19nSDdGcGpNOWlOTlZZS0FWd0tleE4zRGIzSGJLMmNZR2MxeXZMZVpGdXdvWUJ6ei1VQlNYaVhDeW8zMmZhWFg2U2hRV3hkNlZJNEh0YndpQng4N0paNzIwSHBhU0hfc1A1OUZuNk1oaUQxWkRjMWZxU25xSDlkVTZmQ19wMUFGUlRSYXRmbjVQMjFSMWFGdUthZ2xzaTltWmQ0R0pjcnR6WHozZ0E2cFlxcndUdw?oc=5",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkEwWXNfekZmMlVhdFBZaE9jblBLVkFQV3VzSFpLSUVpNXVyN1hteWtVUlNUNmZ5Y0ZoYUtQRmZmSVJzV0lqQVR5LVVfbkVIWElsanQ5LUg3LWVPX3VOTTY1dHJpSHdsUmdoZ1FvNXIzU3FSSkJjSWItaVBNUElvRHRXdlA2SmxrYUt4bmdYRmdGbUxh?oc=5",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KODBNZVB0Zm9VVU9Ed051ZG5oUjdxSGJPVzhTek1UZTkzdmxiR3V2VEhrRFFEMFZhQ2s5d2Vxd3gwM0RPQ2xfTFplV0RvNFBsX1pIV3A0NUc5WHBVU2xMU2hQU3dLbFZMMWphbjlnMjJrSE1jVmotQkpR?oc=5",
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ia2RhMkJvalluNFpLZjM3aUNsdjRaTTFNUzNBWDlwR01KWTRhWncyY1E1TF9fdUN4Rng2Sm0zcGEwOHhmeG1fcUlGTW9ka3RxaXhaalhKa0IwOV9oM0xrRERKZW1qQQ?oc=5",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDRLaTZkZEl6QzBRQ2pHeDRBMVp5bHVYQ3NLM0NKeHg2UEFJT01kR0JTZ3h6RXFnbFRCNldxTXFWbmFzejExc0ZSQTN6TDFteERLVm12VG1sUHY5bTdtV1E0dFNfaEhIb3ZPeF9CYkRzdnFMVzdoc3plQlFmYUVUUzdSbEExSW9aN0lXalllMlQ1aDN6?oc=5",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGVQNjc0UTN3b2JoejFpMkpQWUR6bm1zaTVzeHRyazdKN1dWUFA1aHFwXzVjUlNHNFN0LWJ2NlBuSjloR01DSzlMeUxwMG8wWmQ1Q0IzVnBCdEY5Zy1LLXJQM3NQRUM0bGx2RkNUeWUyTVpQVngwelNCVjRTbWNlcWsxMmRjR0NLWGhPQ1F4OGp2dXFEMklpTlRqRzVNU1V4S2x0eWNGdGpvbEJl?oc=5",
@@ -81,6 +84,18 @@
   ]
  },
  "pending": [
+  {
+   "topic": "Marvel",
+   "title": "What to know before 'Avengers: Doomsday' if you're behind on the MCU"
+  },
+  {
+   "topic": "Marvel",
+   "title": "Why Avengers: Doomsday Being Called The MCU’s Worst Film Isn’t Surprising"
+  },
+  {
+   "topic": "Marvel",
+   "title": "Avengers: Doomsday Directors Tell Fans to “Form Their Own Opinions” After MCU’s Lowest RT Score"
+  },
   {
    "topic": "Netflix new series",
    "title": "Ramayana Part 1 on JioHotstar: Is It Free? ₹199 Rental"
@@ -132,7 +147,6 @@
   "lastAt": 0
  },
  "matches": {
-  "epl:401879205": "post",
   "epl:401879203": "pre",
   "epl:401878740": "pre",
   "isl:401925384": "post",
