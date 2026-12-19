@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797695261188,
+ "updatedAt": 1797709337380,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Uday Saharan Slams Back To Back Hundreds After Bumper IPL Contract With LSG | Vijay Hazare Trophy 2026-27",
-     "source": "Wisden",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnRIdUxLOS13cmc4TmVnNkdnR0tsNUNnMlhORl9kU1oxamxYak53a0g2cVRxZ3owcmhmZWowWldhSV9ERm5RQldLdmtFUlZvdF9EU1NKWW9EdFo5cEVTM1pRTEVVQ0V6WU9NT3lWTllteWQ1alpRQXJmUmR3MExiU1hBRDBIQllCcmw3eV9FSUJLb2RPWXFBOFNtZDY1NElSYlJnRmJ4NGNKZjRfcnI3T2FfeWRWYVdzMnZiNmVIUnloRWJzNW9GbTI3RE0wN3Z6cmc?oc=5",
-     "date": 1797692259000
+     "title": "The IPL’s Money and Muscle",
+     "source": "MillenniumPost",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEYtTFdXQ2FUZ1hSUzJpUVhIVGFER3ZJUFdhYXl2SXpmVnlyby1WLUVBQUF3SW5IdWdyVU1HNUNFRk9rMF9wdXg1bERndU5UaEdtSWxoMEN1TDAyOEppM1ZVZnRTbWl3MVExckJhRDRwQ01paXFVcjRTaGtWMDZkc09EQS1Xb1dlNXfSAY8BQVVfeXFMTzcyOVZ5YWYxNTV3VjFTei1td1VPdUwzMThrbmxMam53V3ZvVWVWWW54ZjlLekh0VUlSMWx3a3NXYkVRWWwxenBTTXJJWnJ0NXdHTnhPb1BqV19NX1U5a0ZCUTlHd2tlckNKQldpSjk2bE9NeS1Da0d6OGVoeUo3d1BVUmNQYU9xT3ZEWGtCUEU?oc=5",
+     "date": 1797703833000
     },
     {
      "title": "Stumped | IPL and PSL battle for overseas talent heats up",
      "source": "BBC",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WZUJDVFBzSkZIb2ZabTZLelRsb1FlaXozYldKSHRGSlRwaGxXd1hBQkt1OHExSVNWbXdQVUVCdUZCMWhIeFgySHVORlBHZVlJ?oc=5",
-     "date": 1797692050000
+     "date": 1797703499000
     }
    ],
    "error": ""
@@ -30,10 +30,34 @@
    "hasScores": true,
    "matches": [
     {
+     "id": "401879200",
+     "date": 1797701400000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Liverpool",
+       "short": "LIV",
+       "score": "2",
+       "winner": true,
+       "home": true
+      },
+      {
+       "name": "Tottenham Hotspur",
+       "short": "TOT",
+       "score": "1",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
      "id": "401878740",
      "date": 1797692400000,
-     "state": "in",
-     "status": "45'+2'",
+     "state": "post",
+     "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
@@ -47,7 +71,7 @@
       {
        "name": "Coventry City",
        "short": "COV",
-       "score": "0",
+       "score": "1",
        "winner": false,
        "home": false
       }
@@ -56,16 +80,16 @@
     {
      "id": "401879201",
      "date": 1797692400000,
-     "state": "in",
-     "status": "45'+2'",
+     "state": "post",
+     "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
        "name": "Leeds United",
        "short": "LEE",
-       "score": "0",
-       "winner": false,
+       "score": "3",
+       "winner": true,
        "home": true
       },
       {
@@ -80,70 +104,22 @@
     {
      "id": "401879199",
      "date": 1797692400000,
-     "state": "in",
-     "status": "45'+1'",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Manchester City",
-       "short": "MNC",
-       "score": "1",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Hull City",
-       "short": "HUL",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879203",
-     "date": 1797683400000,
      "state": "post",
      "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Brentford",
-       "short": "BRE",
-       "score": "1",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Newcastle United",
-       "short": "NEW",
-       "score": "4",
+       "name": "Manchester City",
+       "short": "MNC",
+       "score": "2",
        "winner": true,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879200",
-     "date": 1797701400000,
-     "state": "pre",
-     "status": "Scheduled",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Liverpool",
-       "short": "LIV",
-       "score": "0",
-       "winner": false,
        "home": true
       },
       {
-       "name": "Tottenham Hotspur",
-       "short": "TOT",
-       "score": "0",
+       "name": "Hull City",
+       "short": "HUL",
+       "score": "1",
        "winner": false,
        "home": false
       }
@@ -172,6 +148,30 @@
        "home": false
       }
      ]
+    },
+    {
+     "id": "401879198",
+     "date": 1797775200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Nottingham Forest",
+       "short": "NFO",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Everton",
+       "short": "EVE",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
     }
    ],
    "items": [],
@@ -186,15 +186,15 @@
     {
      "id": "1529237",
      "date": 1797669000000,
-     "state": "in",
-     "status": "Live",
+     "state": "post",
+     "status": "Final",
      "title": "3rd ODI (D/N), Sri Lanka tour of India at Ahmedabad, Dec 19 2026 · Sri Lanka tour of India 2026/27",
      "league": "Sri Lanka tour of India 2026/27",
      "teams": [
       {
        "name": "India",
        "short": "IND",
-       "score": "297/1 (45.3/50 ov, target 312)",
+       "score": "314/1 (47.2/50 ov, target 312)",
        "winner": false,
        "home": true
       },
@@ -210,16 +210,16 @@
    ],
    "items": [
     {
-     "title": "Ishan Kishan or Tilak Varma likely to lead Team India in ODI series vs Zimbabwe",
-     "source": "News9live",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd1ZoOHpDVWpkZHRuTFBIcEozMjMwUmlkRUxJU1JHcGR4LTJBVmhQRWx3aUF5cGY1VUxzamlhY0tWcmdRVzZEd0FoLW4tQzBOSkVhRFFqOW5nRzZmWm5ZVk9iWkpObFlOWWVMX1FXM3JIbjllRnppV0xwOVpmQW92R2J5ZDN4aDFrNGVCOFU0TWw3bG41bVFfajlTT2FIRGJxbHNHTWJOcXRvZmpNOFNJMDJXZkFlSTBZdGlzeHhtVDZpSFRIZjZsdjd1TVlyRHJaLTBRMk4zMi1NN3J0M2hISHk5YzFwUTVwX1NOdUxn0gHzAUFVX3lxTE1UMElhQ1RsbkJoYnlVWlAtY3AxVG95N1lRaGdRX1FlS3l1cUJ0V2NaemhhRV92VFV4VDNvRXI4bndJNm4yaVZzS0lEZGZiUEJRcXV2b2M3a3hmU0hlay1GU2lNczFVc3BvQm14V0JGdERBcHN5SFdhNFlWZVMzc05NYmNxX3JlLUpqcEtFVHhNY2xZWC15UHZjNkluSHp6d2txbHZ2ZXREdTByM0t1OXhjOVk0SVpnb2c4ei1JUUFhYlJKeEJvUkczTmRSNDQzM1dzZEk4dVhQNGhRdmdOZmpidGREZEh5NVg3ZkRSbWhjSTdYVQ?oc=5",
-     "date": 1797691555000
+     "title": "Who is Kamlesh Jain? Why Did Team India's Physio Lift the ODI Series Trophy?",
+     "source": "Sportsdunia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmN0Qnp0NjgwQjNzSUtmV2ZBWWhhRWdEenIyQTNIVlh2a1BuanFKRExFUGlqdDRVTWY1ZTdHN2JyeVR5UnRiSm1LTTY1bnlvb0J1MjNZRjRxTlFmQXM1N29RdzFTR2FRRmZseC1NZjE0ZUpwc1B5YmRKX182UG1FX1dMUUFzeVJjVFFIbXFPeHF6b0tfNDJnczNOaWRjcm1LRHFOUFdQYzJwd3NC?oc=5",
+     "date": 1797700149000
     },
     {
-     "title": "Rohit Sharma shatters multiple ODI records in 3rd ODI vs Sri Lanka",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamFYd0FqYnFTNDg3RXl0elZtQmdvR01MWm1GSHFmUEtqUC10VTJjRXJ6c09qYUpoVlpBamtuYXVLNXFrTXp5UWV4REpfeWdPU1pDREp0YlVHdWFqbUk2a0JMTGN5emJJT1NOdHByaHRRRThtWGpMV1VYNHNXQUxOM1JvVC05ek5ZWFpNbGZ0YnJBVjJqNksyOXJ2czRxMDV2NGFNNXE1eExKNHJMMXh1MXlTV0JLUQ?oc=5",
-     "date": 1797686758000
+     "title": "India Cricket Team matches, scorecards, news and statistics",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPN1d0clU0YkJDNV8zVS1LQ1prbUpiTEFqTGtVMTJMSVYzRTdQY0ozcHozLUx4QVFtY0g4UklRSmltODVvRzF6WmxVNWlnQ1RBajhhcFhlTmZaaElCYVE?oc=5",
+     "date": 1797699610000
     }
    ],
    "error": ""
@@ -408,28 +408,28 @@
    "matches": [],
    "items": [
     {
+     "title": "'They Draw Borders': Mahira Khan On Netflix Series Ban In India, Netizens Hit Back",
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSVZrNjZXTWktMmVuX0h6WWdFazhKeEZsM3plZVdZZk0yTkJUUWtmaERfdDhPWGdfRy1aV3VSNnBFVXk5ZnE4VWUwbjRRTTJaNVhtd3NZVWEwY3g5QkNwRGdyQkpqZ0l4bDZDdjVmb0lobG85S3NjemJxYU5JRnNzUUtDY2txMkJOT0FSS3BDTnQwRmlkbkw0aWc2VTJOc0hmVEZkNmthZUoyMjFCMmhxd0h3NVdKdXdUdDVvTDlVWElrNS1HSmtoZHZraUVyVUtiejJ3aVhWemV1QmRxTlhZN2tQVUtSVUpYdXVfdmFwQS1xMG9NN3o5Wg?oc=5",
+     "date": 1797698984000
+    },
+    {
      "title": "Mahira Khan Says 'They Draw Borders' Over Netflix Show's Ban In India, Netizens Ask 'What About Dhurandhar?",
      "source": "News18",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYm0zT1laZjJNLVlhdmlwNllDZWkzN3lDYXBSWkFvYVpZWGl2WHl5Q28zUDBfT2UyRmNCYktEdWhoR0RCaWdiS2UwaVR6MDRmNlM5UUVxSVRlNjlFdlJuaUdSdDNVRWRVeFZDRGsxUFpGTHllUWlHUEtfeUhfakM0el9CMjZhYnpxWnIwSDJVaXExUXJ1ZGNGdXZxUDBLZTV0UDh3dEJ1T0loNDBlV0E2dzR1QmpTZUQwQkNyUXAwR3hubzhJWGVCeWNfSUllT0dDbGZxT1NOZXptelVMN1JkbW9UV0NJZnhwOGVKZ0tmNTg4UnRU0gH6AUFVX3lxTE1lMWFXZEphb0J4cHkzc1UtSm1lNjRKdFFoZGNvRERueEZWR0VJNklINmo1emQ4YjR3dU9QeVRpQkswN1FOMC04N0gyM002ZUJRMUZJVl8tV0xWVXRLUjZfVDRwaFhyWVFkNzBXSUd0MUtFWGNhTnVzaWk1SDItNlFkLWxuc3N4cUFkUXB3cF9FN3VsZm02Njg3ZkE1UDhFSVQzLTlfQ2p6bWMtZTYzUWszdmFyTWdwSU11b3RqcFlRS21lUUwtTUQ2MTlCdTRkSXJfZ0tfWkFVaUp4bnN5TWpwMW9IazY2aEZLanFwbXd0YVMzZHY4LTQtdnc?oc=5",
      "date": 1797681688000
     },
     {
-     "title": "The Apothecary Diaries season 3 release schedule: When are new episodes out on Crunchyroll and Netflix?",
-     "source": "Radio Times",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHNWTHc3a2xMOWMwWnFOQjgyZlE0dE5Ed043cENjQ2Z0TGpJdFlfbklOQ2RNVFpuZGg0aEVhckpFdVduN1JjUHF1N1NVZFlpSUNuRVF0VzZ2SllseXEzMHZXVkgwSWVHNmUtR1d3dXV4TG1iNVh2N29FazB4d182NHJGSGN2ZERlUWcxZ3otTVktalVpUEJ6SQ?oc=5",
-     "date": 1797681085000
+     "title": "India-Pakistan Netflix Dispute: Karan Johar on Collaboration",
+     "source": "DESIblitz",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEk2bWk2T29MTVJhdE1vNDRyX0trV0tYUVdxcUYxemxrMHhRSVNYT09xU25oV2F1cEhSOUxaWEhzQTVFTFI2cWdodTVScEdZbks1SnVad0lsWWRfemhnakl5OXFmVXhJOXlSdGlqajFoX2JLbEZQRHk1NFc1YWhFZGx6a2RZc25oTkhRcGpTMjVKMjV4TENXbQ?oc=5",
+     "date": 1797674162000
     },
     {
      "title": "Megastar’s Megaverse debuts with a bang on Netflix India",
      "source": "FlipItMoney",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFlLaWpnaEpwQjR0ZFJkbGk2elFweUl6MDZLLVU1MEFSUy0tQmZ1akVXSUM5VVB4U1piMVZmUWRGWDVRa2FSdEd4MFVmc3d6TjFQblh5WUxVMFUtMjNxbUJjWVFfZG5Ud1dmWGg3emdRR3ZYQ19aNFZMdWZPNF9OS1JXN1ZVdUFzSHc?oc=5",
      "date": 1797670135000
-    },
-    {
-     "title": "OTT Releases This Week Telugu (ఈ వారం తెలుగు OTT విడుదలలు) – (19th Dec to 25th Dec )",
-     "source": "Vi",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iRXd6S3hiek1faW1KZmhwY3RCQnpyMlhQWHRHQnRhVFZkVlFIazI3WXVsQW1sWVd2VUVmaktMaktFNGxRdVhJcGJ1ZE9BYk5WNGYtUFVZWHpvaEcxTl9meTlpWTc?oc=5",
-     "date": 1797669745000
     }
    ],
    "error": ""
@@ -442,28 +442,28 @@
    "matches": [],
    "items": [
     {
-     "title": "How Comic Accurate Is Doctor Doom in Doomsday? The Marvel Villain’s History Is Rich",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFdUS1RVX3hkQVYyb3Bzb3R2MEZUQmlQYVVmVGtTVS1MUGFESTZlWUhySEdPZ2phWjlUcjRjVFYxSWY0NUNZaENocDNLUkQ3UDJlSXRYaTl6YWVOcGJvZXdTQVVhWk5paEhlUjA3TF96WGdNSUo0VWpyY1R3RWNfVTJFNHhqZnczSVpCOXJpaVJSZjBZZ2lzQUhrbkRWZjZ2WDRFaUI1dmxFMVdudHFNT24tYWhxalc5Nl9z?oc=5",
-     "date": 1797694320000
+     "title": "Avengers: Doomsday Easter Eggs: 10 Comic Book References And Links To The Wider MCU — Spoilers",
+     "source": "ComicBookMovie.com",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlR5M3UtUE5wSXlsZjhZTjBTc3dFZ2xCZl9oZU91ZmVNTGdaOEdMZjhrZTIyd1ZxSXdEQkczWnloQUtoTF80cVRuSWJyRGV1VmNnWnluM2U1cXRjSGFJNmUzRjc1T0tjWmRidXI5MnVHbUNOMVZyZnVpS0RsSXJiSzY1VV9mUzZrdjItVTdoc1Nzbm14allLc0x5SFU3bW82Nk5qakx5dTZpRUJZNTMyZ1l0Q3NBSHgxaWFFR3lmclVNSzRNWHJXTnkzWFZqMndpR21BMW8wb1hURWFpT0QyMWU2eUw3YVU?oc=5",
+     "date": 1797707100000
     },
     {
-     "title": "'Avengers: Doomsday' Breaks MCU Record With Metacritic Score",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53RV90SnRseFNSM1FXaGt3aDFqQjNudWVvd1JGSzdSNjV3b0dVWm5uVmgzQXR0NDFjOVl1eHN2Vkw0WjNWLXZ4VmlUdXdlclZVd1BZWFRTUVN0WkZ2dUotMQ?oc=5",
-     "date": 1797690671000
+     "title": "Marvel's Original Avengers 5 Writer Burns Scrapped MCU Movie's Script as Doomsday Opens",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbVNhU2FJT3RrV1M3UFVJTWJEaE1ibHh1al8zSmYxQ0lHQ0pjamxPUFhqMWNjSG1fUWNUelJteWRCUlJsWjd6V2wxX1dDeDNtNUVBMlpfZzl5X2s5ZFM4cDBSY2ZyQW84UXNURXB2NDg5d3lqb2c?oc=5",
+     "date": 1797706681000
     },
     {
-     "title": "The Question Marvel Must Ask Itself Now",
-     "source": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDh0TzVLUzd6eGVLbW8yODhHelg5cFZoM3N4UkVnS3p4S3lfdFRzZl9wUUFNWTg5UVBsTG80cmQtLVZCWFdnOFQ5SWlWSDZFQkF1STAxOFlMemNpTVRIS3NpM2JxUVBPTjFTN3Qya2gyMDFSRDEzVmtVSFVtZTNRaV9QeFlwRG05amV2UGNMMWdvR0tGX2U0QnE2NF9VVml1QjdVem5jeGRUbkE?oc=5",
-     "date": 1797689721000
+     "title": "Muse Reviews: Avengers: Doomsday has me doomposting about the MCU’s future",
+     "source": "themuse.ca",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWxlbnI5d2JNa1FyRENnQjQyeDlleVBray15VGtGNDEyMURvX3BfX1k4T01EMDBaVHAtT0NoMUNqaDhRcjctenVzVC1DaW9WMHA1NnVfSjNBUmxxekFHSlVadzdJSFZxTl8zQmwyRFFkd1hIaWFuZ0drY092TV9xTldxZHhLREwyOHFWaHhObzJYWlVxZEE?oc=5",
+     "date": 1797705084000
     },
     {
-     "title": "Avengers: Doomsday Report Unveils Problematic Filming Methods That Doomed MCU Movie",
-     "source": "ScreenRant",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVk8wcTFZWlh0b2JtamlOUWJhVlpyeV9FZ2RNT2dZb3ctc2RETEJLNGpzeW9icUdmUWFnRHZBXzFhaEdmb1dmbExaSERvOGg1VUY0WDJBdE5sVnpBT0ZtVVk3a0s3ZmMwenNlTE9VeHVGRURsaUtXbjh6bjl3dEIwd1RxdEdrMVFjWVE?oc=5",
-     "date": 1797687415000
+     "title": "The 15 Most Scene-Stealing MCU Performances With the Least Screen Time, Ranked",
+     "source": "TheWrap",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEN2QWprSnBYbzFBYnhRSjhCV0FzeTRoVXJ6ajFYNjJ0RTh1ajh6bDEzRVV2WHR4VTNSZmdFMGxBQ0p3bDYxMjdZcjc2RjBYN3M4cWZBSlVGTEpWSXNaUkV3em5kaElRQmZCZzA0QlhNcnBXVVBnTUs4WTF2bUtjU1owc1NPTVEtNjE2aTh4TWp1VzA?oc=5",
+     "date": 1797703200000
     }
    ],
    "error": ""
