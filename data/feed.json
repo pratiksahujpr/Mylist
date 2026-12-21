@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797816653053,
+ "updatedAt": 1797842588544,
  "topics": [
   {
    "id": "ipl",
@@ -160,24 +160,24 @@
    "hasScores": true,
    "matches": [
     {
-     "id": "1529237",
-     "date": 1797669000000,
-     "state": "post",
-     "status": "Final",
-     "title": "3rd ODI (D/N), Sri Lanka tour of India at Ahmedabad, Dec 19 2026 · Sri Lanka tour of India 2026/27",
+     "id": "1529238",
+     "date": 1797946200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "1st T20I (N), Sri Lanka tour of India at Rajkot, Dec 22 2026 · Sri Lanka tour of India 2026/27",
      "league": "Sri Lanka tour of India 2026/27",
      "teams": [
       {
        "name": "India",
        "short": "IND",
-       "score": "314/1 (47.2/50 ov, target 312)",
+       "score": "",
        "winner": false,
        "home": true
       },
       {
        "name": "Sri Lanka",
        "short": "SL",
-       "score": "311/5",
+       "score": "",
        "winner": false,
        "home": false
       }
