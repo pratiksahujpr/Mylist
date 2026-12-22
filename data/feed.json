@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797878943561,
+ "updatedAt": 1797902213261,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "TVS Motor Enters IPL Business With Rs 500 Cr RCB Investment",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmVLQXE0Z2xJb0VJUUtGLTZNV0R4U1dESk5Bell3OXNGRDFmZG9FeTNSaWFZT0pNQzZJRllCQ2tTTU42WEFjd19TZkZpdWJtcW1wOXRRZGdIR2tVVzJCM19STm00ZzRxWWZGUS1uejRRcjdTN19qT3RhUVZjNHJyWkVObGpVZ0dxSGRCVEtsejdwRjJDb2dtaXJQZldCREdOcFRYdUw3bC1ud2J3VVhIVVVoejZhejA?oc=5",
-     "date": 1797877071000
+     "title": "Ben Stokes appointed Kolkata Knight Riders captain for IPL 2027",
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjR6QU5Xdk1CMnJLbVBhNG5YVXBwVXNRSUp1ZnJtend3UUpiVlRZZ2lZdXc2aklqTjZQVElQVExsRHJOaEVzQTJZbVpnSWsxTmJtUV9yQ2xnN2tXSTR6UFU0WHBVVjZfb1Vxc1ViZ3NGMjJ4dktZTnR4aTBxamR5T0pmV3lZRGxsVUc5VkZGc0FQZlRPSlVkLWlDdEc5NFdFNS1hcEZsSmtnTXRNbFZxZzdIREU4bF9JRDlkczJlRdIBxgFBVV95cUxQSkRDQ2E3N1dTcE4wajZGTXo3bnhSNDV4RjdBamJmOFdVSmVNWVpOTENiWEtieFBlamJhTExGTFZxMlFJeUZGVFUxVW83RVdRMDRCTXNEbm1scUpJX0JJb0hwbE9JYmR0TmZGWFFkeHdyMnlXbHlXaFhvUFRjUkZ1UW9tbm9CN2k0RjdSd3N3T0R3Zy1odF91QjJuWkhWUHNfYmRhTGxQOENtNjVrS2NZWUk5SGpzd1ZLREtSeXhRQi0yOUV0VUE?oc=5",
+     "date": 1797899653000
     },
     {
-     "title": "GT’s Glenn Phillips on choosing IPL over PSL: ‘Still about honouring contracts’",
-     "source": "WION",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0hOR092UkhiUlQ1bWpNSjA2OVZPYjh3WC1IOXJFYjJYeVI5T3pabWx6ekdtM3BYc3RsMjcxSkNHbU9xWjJFVFVPbk43ZW5lZHlkR0U0bEw3OWxPVTlEeUVHcVJzSXlwSTVJbVo0VWFOX3FwdkhaMEdad3VRb3pXT3M4cjNOVTNyMi1LNzl0bDZkVjA4aE5TRlVXTHJOUdIBowFBVV95cUxNaHpXVlU2ME1hZGNIOUhsdEg5RXhuanU0SHVyWDdma09qaFRoWGlMV2xocUUxUWEwZldfQ1VEaGdXUEgzc1BXRHdMck9BNW9DMThobWRuU0RtMU9WVmJPc2duVy03Nng3WGxhTUZGcEEtX216YW80SXlsMGEybGtncl8zcV9MMHdFb25qaGpva2syeUhSVjFlUWUxdC1jOExBSUdF?oc=5",
-     "date": 1797876720000
+     "title": "IPL Is No Longer The Only Destination For Big Money: What PSL's New Signings Tell Us About Franchise Cricket",
+     "source": "NDTV Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc3FLcEx6SG5YSHNGTl9hZFZ6OVM1SkxEbXdmNFNGVkpIUWNiRkNxT2o3MW0xc3ozY0g3LTZqa0ZUS1NOWWE4OFVUTTFVT1E3ejVBa2RrMTc2b2VPdnVOeFVqeW9PLTJNaVFvQ1h2eTJkRG1kREJFak85d1Ffak1HZ3ZmUjVOVHliZFBPMWZHUFZJdkVHdmstTUh2NDNIcGtLVWlLcWU3NFFtdDlBZldtbDFfUUFfTWhMQURXNlJFYm93d0RBZEFndW1BYUQ1Uy1hTTUxU2tzcHZxeFdqUENtRkhB?oc=5",
+     "date": 1797892327000
     }
    ],
    "error": ""
@@ -29,6 +29,30 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401879202",
+     "date": 1797883200000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Chelsea",
+       "short": "CHE",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Aston Villa",
+       "short": "AVL",
+       "score": "2",
+       "winner": true,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401879204",
      "date": 1797784200000,
@@ -102,47 +126,47 @@
      ]
     },
     {
-     "id": "401878738",
-     "date": 1797775200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Sunderland",
-       "short": "SUN",
-       "score": "2",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Crystal Palace",
-       "short": "CRY",
-       "score": "2",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879202",
-     "date": 1797883200000,
+     "id": "401878737",
+     "date": 1798288200000,
      "state": "pre",
      "status": "Scheduled",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Chelsea",
-       "short": "CHE",
+       "name": "Aston Villa",
+       "short": "AVL",
        "score": "0",
        "winner": false,
        "home": true
       },
       {
-       "name": "Aston Villa",
-       "short": "AVL",
+       "name": "Leeds United",
+       "short": "LEE",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879197",
+     "date": 1798297200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Everton",
+       "short": "EVE",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Sunderland",
+       "short": "SUN",
        "score": "0",
        "winner": false,
        "home": false
@@ -186,16 +210,16 @@
    ],
    "items": [
     {
-     "title": "1st T20I",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOUFQzU2VDMVdfQjNWV3N3R1EyOEdkczQtZVJfY0hZWE5heFV3Tm1QLWJRZFpRTldJcXNwTzlfak9BemtuRm9NWUFvZkRNMDhtLU54WXpGRGFrSlFLU1kyWi1FRURnS3dpaGNHdDQwLXVHdlRCSXRsVU1QSk81Si0xQjlmRGxROGg1VmpWMk16QjJ1SVktVGZRWmp1TFhJSkRVZkR2ZVZkSmtLQzFKY2tiTDFDT0dWSVJ5eEJveDM2ZGVrSTYwM254YTNNb1ZTWHNrWFVsRWhjaFV2UVlfUmVDNlY0TzBTWUM3aDRjSzgwel9NbjAyZU96ek84bUpSNXQ2YjBiRVVsT2d0VFVta041b1NHeFhFR0dHcEw0YThOMkdKMWV0dUI5dE5uX3lidU04MFE?oc=5",
-     "date": 1797874895000
+     "title": "Virat Kohli's Only 'Spokesperson' Is His Bat",
+     "source": "NDTV Sports",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckY3NTAyNnRyY0Y0WHVTM0tKckRGZDQyZnVKNlgyT3RydzJDTlFfcVFCa0w5bjdoZEJzVHlqNlNGall6MXJYUlFHeDEwRkZCVzFtUldLQTlndGZ1UlJYcTZhd2Z6Qk5mTHZGU3k2bVpzX2NDS1ppazhaR2hOSDdtY3M3ckVpcGQ4S0M3dDN0aWdwSWR1d2lhb2Q5UjgwdTlYbTRyVGdfLUJTMk1rX1ltOFVR?oc=5",
+     "date": 1797891824000
     },
     {
-     "title": "Mohammed Shami to enter politics: Team India pacer set to join NDA alliance",
-     "source": "Udayavani",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczY5QlpPd0ZKY3NJZG9xajlwVU9fTWlHUGtWN3JlWktXQzhCMXp0MjBhVWVXTm11OHdLeHI5cWM5M1g5aENIZk85VUpEMmpaUUxXWnhGNVpKaE1MQ3RtS2hzT2k0ZFBWZHBOWThONm9nUldaZG84QnEtZWxRcUthMnp0Y1h4OVA4SEtOUk5NaVUyM2FMTVdROGhob0xBZE5NRzNxS0cyRTVDNFR3cFc0a3RsR0ZhbTZSY0xhODZIUDA?oc=5",
-     "date": 1797872817000
+     "title": "We will play four fast bowlers for sure: Gill ahead of Test series against NZ",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeG9QV0xadWdTY2JBWVpObEx0RFVFOTlkRThIODZKZzJtcEoxTzZBV2FtR2NjYzFRTXgySE9MVDNBZHMxbk1oWFlhYWRPNmtOeTNFVUFQZVFCUzFLTmQwNTZGaTNQMjJxbHVuZTFWRW5jWW90SnN1UzkxbC04QmJGQXQtcVhCcktlMF9JTjQ1bC1hRXpXNVVjZ2pRa2ZpQkVYM2xSRw?oc=5",
+     "date": 1797881596000
     }
    ],
    "error": ""
@@ -360,28 +384,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Latest OTT And Theatrical Releases This Week: King, Harry Potter Series, Adhure Hum Adhure Tum And More",
-     "source": "Outlook India",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNHNlXzNwc2Jpem9nU3pMN25JOGItdHZYMkVUeV9sRmhfbUpNVTcwWWJfdDNYWTlGVE11N2I3cjg2M3lBMDk3ckJPTW42SDhENDFwclV5eGExRF9SVndJcEpITWYtOUNwaHhfX0Y3Zzlkb0xJZndZOUY3ZjQ3cHdZdWxLc3VFZ0oxQnlJSTdoU21hdnktekpiYkhyMDItS1ozM3BOa1ZPclhZNjMxSC1pQnJRamdmRkRuVmdlOUhsLWo4WDlMSTNWOW50WDN1V2FMV2UwNU1LZnVYTWd2bnZQdtIB7gFBVV95cUxQZERXOHpCSU1raFhlRXVKLWNUVGFfdnNROFhGYjhISVJoZ3BadU12ZWZHZU5GeDNDREV2dlNHZkJiYXR0QUpSb3hXa3I0QXM2WlRENXBMWDh2aWs5WUFjaWRUa0M4M3F6ZkVaQlhRdm5idDFhQjJtb3RxYUhPd1BPYlhld2ZUQy1XZnFHbmM2a0lwVF94VHRhTV9VUFVaaFJkdDVyZGlRS0IzODA4bkluTVNFc3JaY0RnTkE2dmM3UjNvb3NUQmJ4SHVPcGVuczBfdkxnVXB6U0ktbjBOdG1GaFZDaVNRREFTbGdvSHpR?oc=5",
-     "date": 1797871279000
+     "title": "New OTT Release Movies In Malayalam This Week",
+     "source": "Filmibeat",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
+     "date": 1797891492000
     },
     {
-     "title": "Bigg Boss in All Languages 2026: Hindi, Telugu, Tamil, Kannada, Marathi and Malayalam",
+     "title": "Black Clover season 2 release schedule: When are new episodes out on Crunchyroll?",
+     "source": "Radio Times",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUFJWWpIOHJTRFIyTllEYllJRXl0R2J5WWRaY21GbjZGbTVJdGZScklXLUJRRWlGbG1XdDJaT21WZ05kS0d0d1l1T3JJb09lSzRvX1hoMjd1SlBpR19jdkNhdXFKelRlRXhoYnZkYVhraUVHdmQ4Nnd5eHV4dlU0LVgweXR4ekh4OGc4?oc=5",
+     "date": 1797886073000
+    },
+    {
+     "title": "Netflix Top 10 This Week: Most-Watched Movies and Shows in the US",
      "source": "ReadersFusion",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTR0QnliNW9tb1oyZURWa2JYZHlzS0ljdEdwdTgzTGVkYTNwUVVEdlhGcGYxTTEwQkVRRG8wY3VNNndHcEFodWViVTBtOVdkSzlSWnRBa1ZySnV5dnNLQ3hwR05fV2JxZmZXQ0t2djB5TDRmTDFuei13VUdOd1NBVDNGU18tS0ZKZWNIcktNNHd0MlNYaEFVMXB4d0dSUXV1Ymc5RzJHaDc4Smstc1pKX2RmYlNILVA5cnBVY9IBwgFBVV95cUxNNkZzTU82dnRPT0FyeHdKM2ZkODd6N21pdHBvbkdzR21TVjVJZG41Q2x4bzNQMW5pTFFzT1J5S1M3ZXgzTlYxRnc3UjdTZEMwazN4UU02TTA0UjdpalpSQldRMU96SlZWQUpqSThHRnBfdHBkQTlCdmwzczNJX2FuWVlVc2puTi1WWDZsWDJKQ0N2b241cmFPQjdxTTBXblF3SUlPMERiNkZ4bVN5c3pFMEZBdUtHLXd4enVWNGh3dFVTdw?oc=5",
-     "date": 1797869605000
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM0xFclF1em9jVmg1YjZ2eDNqQllEam9GM1lBaTJkVHZHUFkzM2Exak9JQ3NERkhHSzItZzFVN1RQVmx3N2RreDc2UUJYdnNzTlIxa2M5bVY5eFR5eU9zREtLQl9JZkN1d3YwUWhDTTczaDJLQnJKZktuVUc5SzZzclh6Mk5GUE1tNl9ab0IxUjlvdTDSAZgBQVVfeXFMTk5zaVNPd2hpaGpIVVNMZmR0YnJXRWgzVUhiRnhERjY4Vno2TkVHc3pOWElpbjBuWnNqNVdLb01fb2o5V3BFNzE1QXBDdkMtYjZMU0c1N2F3V3dzWUVNMG92MEtrQkY1LXNvTGxQOUtrTHhvQ2lLbEM4OFhZYl8zYlc2QWszV1k2VzU3b25CakJaQ3FSQUFscUs?oc=5",
+     "date": 1797872733000
     },
     {
-     "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDc4QjNhNTAtN05VOWtVbGpBajYxVWlZR3NadFk0US1HcmlOeWwyQU94aU9aSzNaY1Z4N0xLNi0zbURWcXhiQUZQamxfNkZnbTZhaXNjWEVMY0d5ajVRWFRpejdjb3BqR0RueDQzTTl0LUpyY2VTNTh4SHVQY0tZRmEtc25GQWpUY1ZSMTZOdmpTVDZXNFV1bG9iVHphVlR0dlpEZFJMSUJ4QWszbGE0U0F0TkJTbGxH0gG-AUFVX3lxTE5jTjRMRTJPUVFMWUdYQl8wVWdsVlhsR2NTYm40X1c3VlRjV0xQeDBRSEF6eHNCLXJPWlc3Zk1NY0Zkem4tOVZlMmdfam5lUkxlYjdGOFhrV2FUNFk3aDJlcHFVdlJBb0l1cWRuTDFBUy1RQU4wWHhhRG9XejM4aE1MUmF2Ql8yVHpmc3c0Y3R2N2pFbzVfa2QxNk5hUUR6dzFQMlhGRlJYVkJWSEVHSmRFaFdEZmd4Zi1NOHBxeGc?oc=5",
-     "date": 1797860886000
-    },
-    {
-     "title": "New OTT Releases This Week: Netflix, JioHotstar, Prime Video and ZEE5 Picks (December 18–21, 2026)",
-     "source": "TechnoSports Media Group",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwLXRKZU05ejROZ2g4THVkOGVrVURvdm5DTEd1Q25GWTJiTi1GTXVmNS1vbm40dURxVzloYTlFQVhSNDVGNGNROTFOdWxMREt0QXJhRjFsWW9RTl9yLUdWMjlB?oc=5",
-     "date": 1797859404000
+     "title": "Roadies Rebirth Contestants List: Who Got Selected and Who Was Rejected",
+     "source": "ReadersFusion",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3BvT0FrVUhJWmZlSW4tdEpMNWt1bTJVdFdCTENmaXFLcDNFYlA2YXkxbVBpQXpycElaSE9LVmJzZG91YjlIYWUwZGlrSGFBQkRaTkowSzh6NmtGeFlHUjV3REgwSnVqNUhROHhEWldDOEgtc2RZaUcxRlZxYzdodUdFT056ZzNWUVpldWdXU1lYR0hS0gGaAUFVX3lxTE5uMnp2TDdZV1c1aXd4NEVac3hHNjNtMUpJY1lKR2JseTFtTm14alpxX2Q2WmM1SE5sNEV1YlZJc2ZZOGFJZjZHTlo5X3RCUTVidHJVaVVUR3ctVHh0WGFOcVYwYk5TREM1MW5RcEJCcEVRQWsxTXlEVWp0cC11dVNIR0dMWmU5NHM5NUJMRVh6a0FFcE05Y003aVE?oc=5",
+     "date": 1797871722000
     }
    ],
    "error": ""
@@ -394,28 +418,28 @@
    "matches": [],
    "items": [
     {
-     "title": "'Avengers: Doomsday' Has a Surprising Link to One of the MCU’s Most Overlooked Series",
-     "source": "Polygon.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3dHRTN3eHo1a2pFUE5iMENUTTk0NFU3NlRYYnlZck1BSzZIZU9DS1pPSUd0dk5RbEpCS2RlNldJZm4xRVpXVXRxTFFPYko5enhmcjdBQUFDWmNZd0Fra3NYX1BEM3MtQmdDSG04SFlZS24tMk42N25zVmpvQ3lwOU9vdzkzLUptcnNmQ1NrR0lsX0RyNlFtWEVtZzBLT1k3?oc=5",
-     "date": 1797877820000
+     "title": "Avengers: Doomsday set for a record-breaking Disney Plus release date",
+     "source": "Bam Smack Pow",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmh5NGZZVnV6c3pfVFJGMHRKUGZSWF9hVzBWXzhleDF0QXdQWXBZQVRONTRwOEtDeEg3Rm5nZDFteHVCeV9IMHNkSFROV2lXeHBTQm85OVprdUJYa2pVSGxWbjRZa3pKR1ZVWk8zVFFmdVNUR3ktNWRzMWNhdzBJVGduWlNKMTRQUjNRY1M5R3VRd28teFE?oc=5",
+     "date": 1797900900000
     },
     {
-     "title": "Kevin Feige Says the MCU Can Feel Like Homework",
-     "source": "tbreak.com",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSTBNUWd0Y2wyb3dmWVh3OUhUb3d0c1JTLXVscmZhR08yTGlFUVpDUTV0R19PY0h5eG5weGc2aTRaUzNWUlU1LWhFZ2tiekJiVzVaM29tSFpoekh1RXlv?oc=5",
-     "date": 1797877392000
+     "title": "MCU Instagram accounts transform into 'Battleworld' following 'Avengers: Doomsday' realease, fans demand",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQT2ZLSlk1NEt0LWFYdGc5SzlkREwtbXU1ZDM4aW5aOTFJSWg4YV9xNTl1NlZqYnc0UG9ma01lNEZ1QmdyRWRtdmFsMEY5RHVxd2ItNUxHQ1F5WDJ0TkxjQ1hIb19TYzZYTnI5UGs2VzVLMHEySVRUSFFSWUItWjdFM3FacnVqRzVhZExzWHhRUkthb0hNQ0VjUHJMbEhFSDJselBSYTRvQ1NidDFNV0pkeWNqRUhYN3RUQmtkUmpCbFZvV0RDZ1Nzc0VXZjQ4azlDaXR2ZEFCZjBRdVh5bU9KemRhOVJLdGt1anM4VEdaZ1pTTk00NkZkcldvSXI2OFZhS0Ztc3VCOHdyMlNab2pvMkZzejdnODN2N3NiSXdYLWpLMi1abTRsQWhueEdSSmNxODFhZDI3bXhlU0dK0gHCAkFVX3lxTE5FNGFTNmJiT0FYOTd2ZEwxVlRkaTlRN2JPZXBWVmpCN3JGTzRQX09hS2dkQU44TFNLYVM5TjFsRmlsQ1RuWGpNYUh6dUpCRXhEVTYxdXdsdU51dW9WQmtMMmFPdGo1VHJ4U3lSWmltd1R5bGxnOTNJWk1UbFlUTmhrYWpfalg3U0tFUlgzU2V1T1A2V01YQjhqTV9wY1ZaQUs3LWRBampNd1JmNjdnQjZ0cU11b3BzMm9MNlZPNzBhaUZWSTFrMVVLS29BNlpQd2VOYmZSUnVMa2hSNS0wOWpCZ0EtUHlpOVFaY3h6Qm1xOUo5aVVDdTFPMld2a2ZVbE1BUGhYU0VUMDdmNGVuVUliQlhuN3JrMHhZaGRyZE9DaXVZenBwOTlfSHc2bWV6SmRQYUJka2lWR1hxa3BaQWxMMnc?oc=5",
+     "date": 1797900720000
     },
     {
-     "title": "‘Never Occurred to Me’: Kevin Feige Admits How the MCU Is Cursed After Avengers: Doomsday",
-     "source": "ComingSoon.net",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWJBdzg4UXk4SlVoTE81RE80VFBiNmtIcjFfZHhXSUN2S19JY3lNd0ctc3lGR3I2bFFWejNqZ2JvSlk4OGFyRjFlMEV1UC1GcERfS1FGVmFDOTk5SEVDUEZxR0kzMXREa2c1Q2FZd0ptRUJjSDVYUUJEbEJEZTVNem0wTWhnOFo3WWJmZ3NRQWlRZEEya1I0dFVEazZmQmY2a24ySzlZRV9ZMDVmOXdwM2JsNGrSAboBQVVfeXFMTVpvVm9VdXVZN2pkWU1MZ1lrYjdiSnFVd0Q1RUNDR2pQYUctZ3NGcGlfblJDc1pwZ2h1WWpFTTlIaFhuZ2otak14S25ORHgzbzJNX21oeGpLU2FrMGIzWUg1QjBiYWkzcHVuSktiTTBFLWpYZkdaWV83QUY2Q1JRM2k0NGhsSWRDZnRxcklZaVdfenlYUHdnT1A2N0Q1NTc4Wmtoa2dUV0JGYlJ3b25uMGtzTm40WERBYTJR?oc=5",
-     "date": 1797877032000
+     "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+     "source": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+     "date": 1797900291000
     },
     {
-     "title": "Sponge Cake Theory Explains How the Young Avengers Survive 'Doomsday' Into ‘Secret Wars’",
-     "source": "Murphy's Multiverse",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNam15eGRjekw2ZFI1R0dRWmt3bDVKV05jZ2gyMGR4VnVoOU5wenZEX1I1cWFMb3RHWjJVd2gyTUswcFRBcV85Z2pCWENXNXRBb01FbkxlbE1yVjhnUWhodndHMW9ieGtmNE5iem9fS21uczFoQVdQTTl0QUpVWXJ0eUJtNWV3VDA5cDhxa1M4ZWZuWDhrdkZuNEczTG5PWjlKZzlFQmd4ZHZXVklsWXE1aE1ZenNJdlJodjE0?oc=5",
-     "date": 1797876019000
+     "title": "Samuel L. Jackson hits out at his MCU absence: \"They know how I feel about it\"",
+     "source": "Digital Spy",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ieU5IOUxVWnJMRDA5Z1k4WUs0VzJJWUctV1BnbGEtUnFaR1BBQVgtZ0hqd2FYbDh0c2J5dGdGNmR3QzBVN1B5Q2s5cWhsalppWjJYMVpmZHZCV2pwTGQyQzRUQl9tbDdRUWd2REp5MHNBdWRFVDlPTDY4NGpMUQ?oc=5",
+     "date": 1797895773000
     }
    ],
    "error": ""
