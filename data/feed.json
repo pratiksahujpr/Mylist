@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798061390220,
+ "updatedAt": 1798076971339,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Steve Smith Stays With Multan Sultans For 2027 PSL Season",
-     "source": "Rediff.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2NzR0tJajRhYmVRVW94ZjRGWTQzc2s4eGEwaTJEU3M2bW1mZGZUTkVDdGg2NmR1eGpvd2RSUzJPWEVDMi1FSkVuTEZNdFd5aU5qT2tabXh4dUt3Y2ZrUEhaY2txMERVT19rdTlyQjlDQmt4cFhKNE9udWhaNG16bG41XzRnUUxDZENMaDQ3R2NRQ3Z5ZW1HOXBfQWZaVzY2YU5rRjNuUy1feEo4eEdKQ0lQY9IBtgFBVV95cUxNaG1lZm1hcjlxbU9LQ1NMYThSak14Z2NFYy1FaU5LbmY0VGF5ajhJdHc4SWVOUHhHXzRGaENGdnlIVWI5VVM4UFZLY3A4RWFQaHh2aVdYeGRuQ1F5bXY0dUotVzZLUWFCOXQ5WURCSF9IN2VMZnBMRk1CQkVvQWNERGQtUnJIbVJtVWJfWTVEdFhoeWxKdGJZaG9MZk9HM2lXLTh2MWE2TmF1NVJLQ2dwX053ekU2UQ?oc=5",
-     "date": 1798049904000
+     "title": "\"Lost 60% Of Salary\": Rs 24 Crore IPL Star Sonny Baker Reveals The Massive Mistake He Once Committed",
+     "source": "NDTV Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdEdfUnhwVlFCQTR3aDJCcFlLVWtLYk9QbHBfaEZFeTR0bE81bXI2d0F3RDFiV2xZcy1GeTBLems2Rmg3anF1NVlGelF2a3pURl85bmtqd2F2ZDRxQ19nV2dhLTBxbkhJcGdaaHJqN1I3QVdHYUxtZ1VZQ2t4QzVYazkxRkNrU0tlTTFZQk9ObGRPOFFoXzRPN2VfZjZNRjFGMGFGbzNtUDBEX1Y0X0ptVENVa1FOR3Mta256SkRhTXRGU0dqeVh4SU5KbWlXX2tFeGYyZGtubUN2akpRUFF5T09Bczg2dUdBRVQ4dTR3?oc=5",
+     "date": 1798075222000
     },
     {
      "title": "Obsessed With IPL, Blind To Own Decline: Pakistan Cricket Priorities Are Backwards",
      "source": "NDTV Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVYxc0tyUTdiVGR5THVKY1drMmNpMktJbXdxN1pFdHhtdTRsRU9FZU5lWEVzRE5KNjRCc0xhT0dTUG55R0pwazhRMWZ1bEN1SG5oS3JRS2pKLVlTWjJDem1EbWVVRlpnTEk4Ulg2QXFFRVFEdVFCYnptN0JjLUF2SFFXS1JwSUtvalVjQndfUDZmYzg5LUQtbi1JSWZkUkZod25STGhnVFlNNnVsTkN1b2Nma0VvVnd4aFlMQnNyX0NRbHNqWUFUeVVWS01Gc2c?oc=5",
-     "date": 1798048318000
+     "date": 1798064566000
     }
    ],
    "error": ""
@@ -49,78 +49,6 @@
        "short": "AVL",
        "score": "2",
        "winner": true,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879204",
-     "date": 1797784200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Arsenal",
-       "short": "ARS",
-       "score": "3",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Manchester United",
-       "short": "MAN",
-       "score": "2",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878739",
-     "date": 1797775200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Brighton & Hove Albion",
-       "short": "BHA",
-       "score": "4",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Ipswich Town",
-       "short": "IPS",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879198",
-     "date": 1797775200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Nottingham Forest",
-       "short": "NFO",
-       "score": "2",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Everton",
-       "short": "EVE",
-       "score": "1",
-       "winner": false,
        "home": false
       }
      ]
@@ -210,16 +138,16 @@
    ],
    "items": [
     {
-     "title": "2nd T20I",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTnQzZDN4THJwVlNYY0l2UkxoMDBXeWhyR09mYjNzMVhpaDgtRmpZZjZ4ZVZiQzJTdHJEalV2SzhzSEh1ZDAyMTAxZjVHUG1KU3ppd2tDeUcxVHRmN0xoNjNiM0trUDNmUGd3a1M4YTlROEtTNDhFdi1OUHJtb1NESVFfM0dwZFJvY29MOUkyd1Y3SWJJekpEN3VPVnVQZHM2T3R1Q2JwU0lUTldQOGxBQWR4RUg4MFp5NWdaWmZPUFR2b2d4TkhoYXlJYVFwM3R0OGZVYWFYUjc3Q0pJcGVBYnh3aXFYR0VZeFRPZW1tY1AxQnlMYTJ0aGtBaVh4NDh5ZzFNa29kQkhIb1dNT2ZUcGNEbU5YMVk3ZE1GODUzRlE0ZmJuaGdFY00tVl9mb2VGWlE?oc=5",
-     "date": 1798051488000
+     "title": "We will play four fast bowlers for sure: Gill ahead of Test series against NZ",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeG9QV0xadWdTY2JBWVpObEx0RFVFOTlkRThIODZKZzJtcEoxTzZBV2FtR2NjYzFRTXgySE9MVDNBZHMxbk1oWFlhYWRPNmtOeTNFVUFQZVFCUzFLTmQwNTZGaTNQMjJxbHVuZTFWRW5jWW90SnN1UzkxbC04QmJGQXQtcVhCcktlMF9JTjQ1bC1hRXpXNVVjZ2pRa2ZpQkVYM2xSRw?oc=5",
+     "date": 1798056169000
     },
     {
-     "title": "BCCI Takes Big Action After Gautam Gambhirs Private Video Leaks From Indias Team Bus",
-     "source": "ABP Live English",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNjNWVkUGszR05nVkpKUm1CQWtfd1psSGlKTGZPdlhQZFR0RmtwRy1oMFRHTU9qV2dlU0xaejRnMmoxUGxvUndWcUpVc0JUTjltN1lmTzVENjNpUHdmMllKQkk2RE5FVGFVSkhrWXpqRzVrRlFrRnFyUVphcnlQeUotUnlnX0ZwaGxJY3dsVnJLeFVlSXJUUTk2Uy12VFM4azFjdDNLQVV1RnFGdWJlc9IBtgFBVV95cUxPZTN3VFpIRUVLZEVyZ2JMRzM4MDNTMEx1djh1MVBvbVZtTFlNN0ZxQUxQZGtKekJRYmkyTXB5dXBBVE1xQmd5d2wyMmFRTnRadlpxSHNYWXNibE1kOW5jMUlMNEVPeFhiY0JFbkZvMzMta3RuTkJ1MlBkZGlqcWpFYUVWVVN2Q3pYcGVmVzlMZURCYU9reVg4TDBFSU1WTzAwaFk1SzdRUmVqSFNXS1gtelZoa2pwdw?oc=5",
-     "date": 1798041140000
+     "title": "NZ tracks tend to get better as a Test match progresses: Rachin Ravindra",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVdITmNlWDl1MlR5TFlvU2tWTlJoV05vcE02N0pCbEdpb2RVRi1KS3NVaVFSYlg3VkN2Z0FHWERZOW5jLWRHbVVIb2VjUzJreUxOUVpRampRNjVOSllxbFl6QWRIOXBfMHdiSld5TDg4ODdxdzJSWkpNMVFpQ1l3Njc2Z2xrVTQtTTRkX0VoUE1XQ3cyNl9hdWYyd1ZNZw?oc=5",
+     "date": 1798054431000
     }
    ],
    "error": ""
@@ -323,30 +251,6 @@
        "home": false
       }
      ]
-    },
-    {
-     "id": "401925382",
-     "date": 1797775200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "Indian Super League",
-     "teams": [
-      {
-       "name": "Odisha FC",
-       "short": "OFC",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Kerala Blasters FC",
-       "short": "KER",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
     }
    ],
    "items": [],
@@ -360,28 +264,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Here's what time Emily In Paris season 6 comes out",
-     "source": "Capital UK",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTJMaXAtN3ZLVTlwWEtoY3Zxcnd4RzZuZy1EQnNlZExFTXJydXBPbUJkZmY4bHl0eS1SQmlnUUdGbzBHNmpGdnJyQnB2Y0c2X3ZIeldCYzJQVWVSS2NBOEU1a0R5MFhGZUdKeXhXdzhuVzBoWUYtYXB5N0dMb0RPTnphVU1xZjV1d09OandvV1NVVkE?oc=5",
-     "date": 1798052940000
-    },
-    {
-     "title": "Indian Idol 16: Winner, Top 16 Contestants, Finalists and Eliminations",
-     "source": "Readers Fusion",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnB6NHBRYVVKRUxrR3dwWklPZU1ZaDBUUVpZSl8xeWRucVhxeXZ2MXQ0Zml1Mkhud3hEUE5sM0d4c05OUVJfdTJoandTR2lCVFRSb1ZJNHRyNXNGYVJweDNqeDhtUnNncEQxMnR4SWt4UEFkNnpFZFV4akRPRjV6NDAtazBYNkFER016NXlxSGwtTUJ6TWp3MWlmZWVRTm1mcnNxdHRac1hGSldTMGJnemVR?oc=5",
-     "date": 1798045118000
-    },
-    {
-     "title": "Indian Idol 16 Contestants with Photos, Popular Questions & Key Highlights",
-     "source": "www.readersfusion.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2lIcmJGVi1pRzlCOG5JTzRCNXdrUE45Tmxqc25tay1iRUs1TG9Gcng4dHNJTkN1cGFvcE1pM01KbW9yWVpjYmhNallROHdIUE4wSVhFRldEelhUdHJlQlRWb1JfYmhqVVFwNV9oc0tNUXF6UWUyZEZKeDdTdXRnR2tPci1kQzUtVjRrTjJwU2hxd3FheFBkdTJnaVpfMDA?oc=5",
-     "date": 1798044473000
+     "title": "Lock Upp Season 2: January 16 Date, New Name and Contestants",
+     "source": "EkSukoon",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWm4tOV9YRXppR1ZLQ0hHQ1oxR05LRFQxaktDWnVnMVJRRlVNUVRjd3pWbnVGSzNsdkxQbUI4M2pMUUpjd005T0FHZ3d0eDhfNEh1Z2s1bWt3aTJEZlFNNUszX3BET0Zic3ZoNklLeHhvWnpIYm9zNTFsYWEwd0E5cWtUUUFpYXBQU3c?oc=5",
+     "date": 1798065600000
     },
     {
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798043624000
+     "date": 1798065317000
+    },
+    {
+     "title": "Indian Idol 16: Winner, Top 16 Contestants, Finalists and Eliminations",
+     "source": "Readers Fusion",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnB6NHBRYVVKRUxrR3dwWklPZU1ZaDBUUVpZSl8xeWRucVhxeXZ2MXQ0Zml1Mkhud3hEUE5sM0d4c05OUVJfdTJoandTR2lCVFRSb1ZJNHRyNXNGYVJweDNqeDhtUnNncEQxMnR4SWt4UEFkNnpFZFV4akRPRjV6NDAtazBYNkFER016NXlxSGwtTUJ6TWp3MWlmZWVRTm1mcnNxdHRac1hGSldTMGJnemVR?oc=5",
+     "date": 1798061789000
+    },
+    {
+     "title": "Here's what time Emily In Paris season 6 comes out",
+     "source": "Capital UK",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTJMaXAtN3ZLVTlwWEtoY3Zxcnd4RzZuZy1EQnNlZExFTXJydXBPbUJkZmY4bHl0eS1SQmlnUUdGbzBHNmpGdnJyQnB2Y0c2X3ZIeldCYzJQVWVSS2NBOEU1a0R5MFhGZUdKeXhXdzhuVzBoWUYtYXB5N0dMb0RPTnphVU1xZjV1d09OandvV1NVVkE?oc=5",
+     "date": 1798052940000
     }
    ],
    "error": ""
@@ -394,28 +298,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Kevin Feige Promises An MCU “Reset” And “Streamlined” Storytelling Following ‘Avengers: Secret Wars’",
-     "source": "Punch Drunk Critics",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1Q0Y5eW9MWHpocm1sazhkRXVrTkg3czFGWm81Z0pnbjFKdEFMeWJrc2xnZ3hnemNoZ0toQW5WcW1zR3BYYjRoVUZXWkZ1bXpNRTVuMTFUSEdxMGJKajNn0gFfQVVfeXFMUHVDRjl5b0xYemhybWxrOGRFdWtOSDdzMUZabzVnSmduMUp0QUx5YmtzbGdneGd6Y2hnS2hBblZxbXNHcFhiNGhVRldaRnVtek1FNW4xMVRIR3EwYkpqM2c?oc=5",
-     "date": 1798058420000
+     "title": "The 4 best Marvel 4K UHDs that are worth buying today",
+     "source": "Pocket-lint",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tTkJJNGtQa3ZLM2ptTy1QNXBqV2ZyVF9CQ0g3QnNDMnR3NEFKUnlBMThpT0N0TnV3OHpDOTVJdU9KRlJCNE5EaWdxTVNYdmVXRldNRDVQaXJZQldldWhqcQ?oc=5",
+     "date": 1798074000000
     },
     {
-     "title": "Avengers: Doomsday Directors Reveal Why Andrew Garfield’s Spider-Man Wasn’t in MCU Movie",
-     "source": "SuperHeroHype",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnBRMndGNlBPVU9iSnBsLVFuUlZVczB3emg4YkhsWGthd0tYMmR0VGY5YmJpRjM4MUNZS2lkTzFMRFlremZSZWE2eTA2d0VzWURYMXR5RlBGQnh4V1BuaTdLbjJoZkNsYjd6Mlh6SXEtcks4V0FzWFZNWXlwNjJtSTF1cHE1cEVuY3pLWlg1WHFwOGl1Ml9NQ1VOUVXSAaIBQVVfeXFMUG5WMmZYeW4yQlBTcnF6ZWI3VnB1b3BON2drWXFydzhnNnBFcHM4WE1kbkF1ci1kX0k3ZlFhZzMxclB6MVZlTGhTT3N5NW9sMEFFUHpQbGpTTkYwVTNTTVFmcjFQNmJWbkh2eVB5R1JZTDVxZE5MRFVnOVhtU2VXX29CNHRXVmNmaUEtczdXX012d2UtNjlib3E2M093OExKOWNR?oc=5",
-     "date": 1798058077000
+     "title": "Avengers: Doomsday's Iron Man Retcon Is Already the Biggest Miss in MCU History",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3cFpSbkJULWg2eUhpVUt1QW9rSHc2MVlRNk5MUGZad183eTFiMklxT1hoZEVkTDQ3dlA3UWpEeDhrZEVaeUxlNDVNQWFROF9zT1VWbXJoSFNMbS1jMmdxdmYwTDJBTHdpZ0FjbWhpMzZVclUwUVdZ?oc=5",
+     "date": 1798073288000
     },
     {
-     "title": "Is War Machine Dead in the MCU? James Rhodes' Secret Invasion Twist Completely Changed What Fans Thought They Knew",
-     "source": "www.mcgoo.com.au",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQejl2SlMta25uTkhTS09aaS1fbVdzZEE4OFBfSXFpTGtXNmV4Y05HQmVrUjY0ZUxOZUFLbDIzUjlGd2h1enRyU3lMcnNwdXE0Y1Qta3FPS3NGcmNzTTJYNXdOOG5ZM080SU1fSlNFa3ljbDREc2I5VmZkNk9uNF9BZHc2SHkzVmM1X050ek9fSUZEZHdKVDlPbnNPdUdaMWY5UXdfQlppX0UxTHBCMEFyYkFCLVRTb3ZuT2Zia2lFMzZ4WXZVMzlOZGxmUnpGOTA1ZUdnMw?oc=5",
-     "date": 1798057075000
+     "title": "Wanda Maximoff’s MCU Future Addressed by Avengers: Secret Wars Directors",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGVKTGJPNmhtSlVZMWJRcHg4cDVfOXNEc2hGbDRDYW96RENYckNpNjdlQlZTQ1BwZkx3M3dqN0JpamxlZmZ4RjdvamtjWXRBS2ZicUNCVVkyd2hZaVRFVEozS2RhMDUzZFluY181X0cyeDczVWYtMXFWVS1MQ0RFam90bTF6U1JWUEI4VmNIenNBOG1EczcxVXhOa0F3aGxZUWZNU3IxVnY?oc=5",
+     "date": 1798070136000
     },
     {
-     "title": "Avengers: Doomsday proves just how much Disney missed the mark with Star Wars",
-     "source": "Winter is Coming",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3Jfc183Y1Q2b0phc2ctY0l5QXBQc0o4R3pWVXNXMkU2ZFJ4cXRFTnhESmdXYzNYQkdIWldCTmU1Qjc0aUYzb21yTXJmdXBIek56Szlwd0pQbkl3QjRPcFl5bHEzM2lyMzFMUzNoZ2Q0aDIwcmFMdk9ZU2VjYTRXVGFSTkxkN0U?oc=5",
-     "date": 1798056000000
+     "title": "Joe Russo Says ‘Yes, and?’ to Accusation That the MCU Is Just for Kids",
+     "source": "Vulture",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUkJzZ1cxci1NV0ktRlRKclNyZUxsa0QxekVYcmtVSmlXd2hWVHBRQ3VzbWNqWkR3S3JXMVJCY3JhQTVmYzd5RS1SSDhsX3FwRzlQb29wU0dhU0xCN0dCdHp4SC1Ud1JOajQ5eVZWLXdXejg?oc=5",
+     "date": 1798069562000
     }
    ],
    "error": ""
