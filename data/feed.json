@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798101544046,
+ "updatedAt": 1798129152718,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "KKR Given Big Warning About Ben Stokes' Captaincy Record Ahead Of IPL 2027: \"Has Not Won A Lot\"",
-     "source": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSXlqT29mZUhabUxpQ3VKdHQyZUhqUjVocXVtV0g5WDVLai1FWW5nOEczeF9TNHZGbjVfTVJ5d3E5eldNWjFNelhWSUlSNU5oNi1WN3V2Ti1oSEtJQi1oN2hoV3JyNXdnUVk2QnNGYVh4X1c3QlpEa2RDMWhQWUZhLTc5eGlZVFFiR0g5UnV6T0FlUWZmLVJ6eXhKbWlRWS1hY2NpVlBGcWNDbmdTNWlhLTRlWi1HNlh4bXJNUndyRThNY0Rpck1tSGJaZmlwZw?oc=5",
-     "date": 1798100137000
+     "title": "'From Grooming Kits To Grand Delusions': Venkatesh Prasad Slams PSL's Attempts To Poach IPL Players",
+     "source": "Rediff.com",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHBGWVZzVTBmYlZ4SzJpXzZhdUZST0NPNkh1Rnp2NjlJZVFwUmFlclFuNTZZcjN5YnNSSGNvS3FtT0VvdGY1dk1fb191RDBKXzcyWXVNNGJZM2J5MzRQNFpvWGhEZXltRzNoRENsMFRZOUVhYmQxVEJxWktONE1WRHNsYXpzNFhLNkpuczZZV3ZVTDFMU3lsSEoyNGtVTmx2YmxaRkNvMkhSSl9FdF9SaVdiSnlPVjJkdFMzci1CclJIWjZ2c1hJdm4xMUN0NDdoU0xZY3JmTk9yU09iZ2xv?oc=5",
+     "date": 1798127293000
     },
     {
-     "title": "PSL's big-money battle with IPL sparks revolt among Pakistan players over growing pay gap between foreign",
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdmtCaFZxNWRVRzJvTHl6bUZTWkpnYmJwRnBPNVBjVk5MVEhRRnVqZ2hXRnh5c19DOFVmY2d4SlktQ3Z1NVBncXVHelRDamdVbHFtUGdsenJVMWRNV014RGp4SXdLNWJocFltdFIwUjcyZEZSa1NsTUI3TTdNUENuVjJlRkx0U3RmT1A3cl9EODJ6Nkh2X2tGUWlCN1dVNDc1emw4ZHo0SFgwTWNmNmVMblAwOEZRZEFOQ3dBZ0tuNVBHRG1Yc2RUdGxtVWxOcE5SRU1FOGFoSE5RRV9WUEt2OGVMWFlBS0FZNjRobTY1eGNfN1hmVXVLQi12Y3VURkV4UnkxbFZZV1ZxRGpxcEV5cXIyRlBSYzI3emFQb0VfUVljZ9IBpwJBVV95cUxNbjc4T19rU0hiRF93aEM0VWVrMDRGZC1YQTVNdm1sWTlpck94Yjg2X25DQ0x3MFMxNzNmV1NQSmRHY1BCNzc3aE9QT3pCTTh4eVZTSUtGUGx5Z3RTMVVmZkVCQ0hjYlg4WDZvOXVKSUdxRmp1REJ2MmdRcHg1OG9ibjJfUFBidmo0dzBQZ2NtQUhNbkV5UHBRYkxNYVAzQ2NHOS1CeTE4QWJUUEUwS2NvVkVjc3huMFlydjZfYW5uN3AyNS1neERYdGFKeTZfeUtCd2pPUVV3OVBJeEpPX3VHNHM0by0tZTVRVXNaWDhzN0tzd1NxcVdpTDktVFhzS1lhNkwyX19PcUdYMG02dHNnVFdXNlNjOHMtUGFOUWd4MHM3c2hWZlVN?oc=5",
-     "date": 1798099458000
+     "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
+     "date": 1798125275000
     }
    ],
    "error": ""
@@ -114,22 +114,22 @@
     {
      "id": "1529239",
      "date": 1798119000000,
-     "state": "pre",
-     "status": "Scheduled",
+     "state": "in",
+     "status": "Live",
      "title": "2nd T20I (N), Sri Lanka tour of India at Cuttack, Dec 24 2026 · Sri Lanka tour of India 2026/27",
      "league": "Sri Lanka tour of India 2026/27",
      "teams": [
       {
        "name": "India",
        "short": "IND",
-       "score": "",
+       "score": "191/8",
        "winner": false,
        "home": true
       },
       {
        "name": "Sri Lanka",
        "short": "SL",
-       "score": "",
+       "score": "53/4 (6.1/20 ov, target 192)",
        "winner": false,
        "home": false
       }
@@ -138,16 +138,16 @@
    ],
    "items": [
     {
-     "title": "Sanju Samson reveals his mindset when ignored by Team India selectors and offers powerful advice to youngsters",
-     "source": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbm1uRjNLZEpkOERxb2RLZU5FMFl3U3pXRWNnbW1fYTNyVU1wZkZyMHh0X2dVem16VVJ2ck1xUWxFVXF6cVRuT3RFOXhlNkU1d1hGVUdyZEg5NEt0bVM3czZydjZLWnVzTWlmRTItTzdoSUtnQlk0WmduQW1uTG01MGVrcmpacmlJeXk0clJRa0JCbS1lZnNUOF9FRDJJSE5NRDh0MzFUTzQwTlRLYkZfUXpWYS1iY2FsclRvTURYRmJUQ0RZaEQ3QUlaLU9pWlE3LUtaZlNhbm5nU091a0NLcEtQekczWF9oS3JIbXN30gGAAkFVX3lxTFBHUkZfVW85NWdfSWQ2V1A5UDMwMTRSa0RXcEdiMEw2REU2aTdKaHdlNWM3bU1SRDFtVVloNmNUZXVSYlRVVDdHeGtRVGN4c0wyT1NmRGk3eTQtRHp0Z2IwUWxNS2pmaGkwM2pFT0pKdlVNQUltcFIwZkl4MXRGSGx6QmVqWUxoTmJTMGxBOEREcjlucUNDX1BlU0ZHSXVNb3B1Q3ZiclJmTDhQclVnRTVLeEtQRnlOeW92bTJjRVRsel8xX2R2dTJWTEZOYWYxUWVmM2pxM01rMTMwbkc0V000YXdkM01aQW9MdW1mbkpURmRFZjc1RlZ1T3ZycEdSZVI?oc=5",
-     "date": 1798098190000
+     "title": "India Set Sri Lanka 192-Run Target in 2nd T20I at Barabati",
+     "source": "Pragativadi",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWVGSmFNZGFKS0thWWc4TzRMTmZrSTBVZmhYcVZiM2tGblZnRDc1X3gweS1rbUo4QmdteW1BaGxQblQ4UWI4TklYdWhlNnBrN0x6QS1sR2pYNGJxeFNOWGRfQzBnZUVFNmVvZmNyOGNZMnhvRVowQjRVa1ZsS2FTSDRMeWpPYkt4VkM0?oc=5",
+     "date": 1798126192000
     },
     {
-     "title": "Former Indian Cricketer Parthiv Patel Seeks Lord Jagannath's Blessings Ahead of India-Sri Lanka T20I",
-     "source": "KalingaTV",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDBfOC1zQi1QektkUW9YOVdKQ3hDcHNFOGh0MU8yd2YyRDRKSWpOVUEzd2ZqakpkbGFQbGhBVHdpVDJlZm5oSk1CdTVZem9oTDFyLWlLdl9sYUMwcWM3Vk5qMHdKWHR1OW1DZVROVzd3dXlKOEJQZ2p1MzIyUkRJU2RkRi1IdWNnUHQ1M0N2MGFfSTJQa0VrV1AtTXhacGV0UkxWU1JxWXlNM21xSzVIZjU5cm9Ea01jWWtmTF9kNG5waXBhQ0VMWQ?oc=5",
-     "date": 1798097661000
+     "title": "Ishan Kishan surpasses Mohammad Rizwan's record for most T20I Runs in a calendar year",
+     "source": "Cricket Addictor",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOajZUTzVEekFSZldpaVlTWEFaVUx3dVZmRU16cUtxdU9fQi05M0c2UmJlczFVUGZ2aWlVNnBJV2RFZi1uNHdJbzdyWkc5R2llTkhMblVjZ2owaGNRdUgyT2xFeHhiM3NkaXRRMnJfSkRzWllDVmpyWUQ2Q2dma25qT0hvNlo4WW1PMWQ1N1BWQThzc1g5S2dKRl95NWMxNUtTaGctVmgxMWZ2dWIxT3pBaE1MdzVNWjlrSElzeHE1bFVHNVVKSGRwUHNWR0tNZw?oc=5",
+     "date": 1798125752000
     }
    ],
    "error": ""
@@ -160,16 +160,16 @@
    "matches": [],
    "items": [
     {
-     "title": "AIFF’s unpaid bills mount to ₹51.8 cr; How much the Indian football federation owes to Brazil, Uruguay associations?",
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQclZZWU91eGc5MVg0WGdSaXVDNGhFU0hmanVBQ1dvaTNVMmRfbFVGWnVRWmdCU1Y3dmphckNxOU11NXRXQjFaX19OWmFPX1R1ZWd5UGpVSWFKdWRObFI4d3BfZUZDLVZfeTFObTZfbTFrelhoNDZaa2V0bUU4SFM3LXJnNVREMzJLU296dzh2cFNIRko3T3MwaXg2N1ByREl5c2RKX3p6TF9zZHVBYTE2QURWUnFLdHA3ZlpDcnVxTlprQzlrWWpDWURsQ1NqY3ZJdTNFWEhwSUF6ZzIzSVplVW5NVndMMG12TFlGY0tLYW83aUZBSFJFRlJacDdJNmMzVGNHM2RZRjk0MVU40gGSAkFVX3lxTE9lRVBKMTB3R2ZIS3RiUmprZ25tM2ViRXc4bzJBekFUejE5N1MybTh6NFVsUEdFN2U2Q29sRzllTDA2WG5xNDV5S2EwWFpwaE5MaFA4U1JhWTlQNkpGOFQzUHB4NEl2YnV3Y1N1Q291VFlBSnhQRDVlNWVlZXlVLUFPS3BEbU50bmFhV1RiRjdYUWFvZVdLdWpfT3c0SE5JWXFoVjRxdFlmSW5hLXlEelNET3RVY2Y1LWhaZTZPVkEyOF9aanN3SXJoZVdfTTIzU21pQno5NGFuNGltTGVCMUlWM0dpUXpsN3VTU1hQTFZab3ZrZkdJbUZDYkpVclMwWUVTelBESEVab3doQUdJWV9xVnc?oc=5",
-     "date": 1797947135000
+     "title": "Who is Mal Benning? British born player of Indian Origin",
+     "source": "Khel Now",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tSjZybUJBakl3UkRVRG4tdEFPbzdIQ3o2TXNEMEJ0TUpNbEdxTEoyTGNvNkF5eVBVa0ZUUUNiWnBEOFVsdkRqblowa2xacl9jQXE1TWdvbmNZZTJMRjQ2anZNU0VmYTgtY19FVjJnU1NMb2tVaDdjUnJ3?oc=5",
+     "date": 1798117920000
     },
     {
-     "title": "Praful Patel returns as AIFF president amid ₹51.8 crore financial crisis",
-     "source": "t2ONLINE",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1lfQVNtanpQQ180TzA3UUVnOFVZQWRNZjU1T3dYNEloSWNzZ2RIMkNLVzRYemtfRkdkMkF6SWhGYkpES2x1NmRCbXBBNlAtVGk5Ykx4S05PNGJhbzhGU0xsYWxOT1dLYWJJdWowYTI1RExvR3JoOVdBdEZIanltSGlhLU15bnF4WEloN3ZCOFdPcjhsVGw5c0FyVTZ1dllKSXo2eXIwbm9USzhPbVFWVnp1RURLNjg?oc=5",
-     "date": 1797865980000
+     "title": "AIFF’s unpaid bills mount to ₹51.8 cr; How much the Indian football federation owes to Brazil, Uruguay associations?",
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQclZZWU91eGc5MVg0WGdSaXVDNGhFU0hmanVBQ1dvaTNVMmRfbFVGWnVRWmdCU1Y3dmphckNxOU11NXRXQjFaX19OWmFPX1R1ZWd5UGpVSWFKdWRObFI4d3BfZUZDLVZfeTFObTZfbTFrelhoNDZaa2V0bUU4SFM3LXJnNVREMzJLU296dzh2cFNIRko3T3MwaXg2N1ByREl5c2RKX3p6TF9zZHVBYTE2QURWUnFLdHA3ZlpDcnVxTlprQzlrWWpDWURsQ1NqY3ZJdTNFWEhwSUF6ZzIzSVplVW5NVndMMG12TFlGY0tLYW83aUZBSFJFRlJacDdJNmMzVGNHM2RZRjk0MVU4?oc=5",
+     "date": 1797947135000
     }
    ],
    "error": ""
@@ -267,25 +267,25 @@
      "title": "Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV",
      "source": "Esquire India",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWRPN2k5aDFBbFhZUE1sRUNFR0ZHRXd0T2MzZFg1RFZIN0k5Z1R5M1luQkdJUGEzQTQwcDJGcndPYnRudDRFMXhzMkRlaGtOSzBlc1dMLXhRekJ4UzJ0WlktZmJETUhjNU5sV3BJNWdHN0x3VnlUZHVJb2FhdWE2U19xMnJxeWpLLU1yaWs3TGphODlUbEotVEV2SjBYMjdvVy1wYUo3SXF6TV9HZDFqOHVKN2M5Tk5QcmFWT1ZUNUp6SjJIQUxkR0lkZVhHbDFLeW9zWC1PRjAtUGJhVHR1NXdyQzg2dkNRSzlLMWcwdmdYc1I40gGCAkFVX3lxTE5iSnFmMW5hcm1sX0k2cVNKMTZSbnlMel95cnZtaEx2OFhLcjVOU0FuQjI4UF9CbV9hN05vWFNmWjk2ekxBTUJRS2pDVGNDdjdCdGxWaXBiREQ0Szc3QklHakh3Mms0NFBQNFh5SDlMNUd5NkRFcWNpcnRvYkozNGVuSmRaanJicnVXM2JxNF9PaUNjQ3g3cEZqX3NPVVRlNUVVTElZWkZuQW16aDdOM05GZXFDaFFBQ2t2M0tCZl9oWjEyOUtNYUtpb0N1eURSZ2VYOXFEdk1YY21pWmZVeldBRlRwUkJuYlpIS3d1bGhvNTFiMjc1TlZDRTFnWkk0X0M4QQ?oc=5",
-     "date": 1798100922000
+     "date": 1798126489000
     },
     {
-     "title": "Indian Idol 16: Winner, Top 16 Contestants, Finalists and Eliminations",
-     "source": "Readers Fusion",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnB6NHBRYVVKRUxrR3dwWklPZU1ZaDBUUVpZSl8xeWRucVhxeXZ2MXQ0Zml1Mkhud3hEUE5sM0d4c05OUVJfdTJoandTR2lCVFRSb1ZJNHRyNXNGYVJweDNqeDhtUnNncEQxMnR4SWt4UEFkNnpFZFV4akRPRjV6NDAtazBYNkFER016NXlxSGwtTUJ6TWp3MWlmZWVRTm1mcnNxdHRac1hGSldTMGJnemVR?oc=5",
-     "date": 1798087056000
+     "title": "New releases this week: King, Harry Potter and Emily in Paris",
+     "source": "PRESS Insider",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlJRUVNQcV8wamJpRUI3UjMwdWRFckJXMS1VNlgwdzRTTVhoYVU5NzQzazM1XzJiOWd0Rm4tV2gzU01pb05wU19KRkhvdGhsWThHTzJsbHhnUGRLb05IdncxU0Y2VnBScHViMGRuekx3RXRFa3FlMzBxQTJsM2VSQg?oc=5",
+     "date": 1798107901000
     },
     {
-     "title": "New OTT Release Movies In Malayalam This Week",
-     "source": "Filmibeat",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798086967000
+     "title": "New Friday OTT Releases (December 25, 2026): 5 Movies, Shows To Watch On Netflix, JioHotstar And More",
+     "source": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTkQ4WDkwWU02dzdXVWJ0MDI1MXdBVDYxaGpVNmlMRDF3NGFXeVhMVmpyTG95LWJ4Vm9YT043cW9DUlVuOWVDTktQd0xSakpvd21odUhaVUI3MHV6YnFaVERheFlLakRhVUZxV3E3eV9oN19UTHhqTHEyZkE4X2FVYnJvQ0tJRUlEMmxNeXJMN2NyNnpIUHBCS05va0lLTlQyZndXOFdvaWF6ZTV4T2lrOS05SEV0MW9nQkpYUFUzY0FVdlZwaFhwV1BzYWw2VGN2Z1RPeWU5VXJIUnFqMnV0Rm5za0dzaXBQOEI2Q21PQ1hsUmxpbV84SEhCazFoc25leVHSAYcCQVVfeXFMTUs3eTkydDNVT19MMG02YkFCUlFLRlMxWnczUDhEZTV6dWJHdU90T3pLanI1M2pjTmoxYmlLRE40OHVsMnVjN3VWRzZFVlM2WVR2QXNJUVhoQ3Vob0dGOGpkUXlCZEJqTDNUWmNnMDAzclVDd2N3OFNuZTVVMkhfdTRLNVpZUGtmRXRaeEota2RvbkttdGpNUU5UaldJbmttWEtqNkloWkxFdm1EZFE4Wjg5eFl1dHd2R1FSSEdQVVFkbk04UUFveWpUWHJ6LWxnRmpjNTFibDVBNUNlTWNDZktJTVVCUGRsWDl4R0tpUTIzTExib0JGeTZmeElKaDRsU3dhMEczdXc?oc=5",
+     "date": 1798106652000
     },
     {
-     "title": "Ramayana Coupon Code on JioHotstar: How to Redeem, Price",
-     "source": "Readers Fusion",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFFKeXFGVS1oLWdCU1ppTlV5TjZETTVTUllOYVBKbGJiLVpqMVJ0S3FHdmctWGxaVmJFaWdpN1p5Q0FJNUZIcGd3a250a056ay1vYWxoZ2RKZWNDd3F1MU1wLWJOZi1WTkpPNHREMl9HOVJNQ0drR0Y2RFFTUXh0aFpxcjU3ZjJRZGc3d1ZJRTJuNWFHbEw4blRIUDE2QQ?oc=5",
-     "date": 1798086208000
+     "title": "Meet the new CEOs of 2026: From Kunal Shah to John Ternus, 5 leaders who took charge this year",
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVGVtMTViM2Fab1o2RjV6eXQ5LTFqOTZ6U3Z0M2FWTjV1MUtMS0h1UkJrTm1GMHJJdXpVdHp5a05hMjRpUFk1cUZnS25zcTIwZml2UjVFX3BZbDVIY1B0Mmp3WEVpV0g4dm9pYU02VGswVkRxWWh0VEFMSnpHVkQyQVF6RXZPeVdDN3AwU3k0Z1ZDdHRYa3Rzc1Q4VUJDZkpqTFJaR2lxaEIzUnhxc2s2MjBOTEREY3dzbzYza1F3QVNnX0FRSDROY2VSanVzVjhzYlVweTFHdHp1cEhPUGlVbGF2VlByOENldVlrVkUzc3VnTktIeXozU2xPVEdWYV9KeThyTDJhelRiZ2pVV21EWmwxSlU2Y3Z4LXFRYmxfWURjRzRzWUkwMUZfVlBoNzA?oc=5",
+     "date": 1798106453000
     }
    ],
    "error": ""
@@ -298,28 +298,28 @@
    "matches": [],
    "items": [
     {
-     "title": "MCU lead times stretch out, price pressure persists as AI servers, EVs power 2027 growth",
-     "source": "digitimes",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVzJxOGI5bm45OGZDdFJPMDhteWc5RDVmYUQ3YWhSLTU1bFZMVHBqWTNycmNibDFQbXh0Smw2ZzlHWTJXV09RZjlmZ0xIdTd6aGlpOG04b00tbTJtNmJEX3pkaXJSc2djNDFfWUQyU1Vwa25IdndYVGFoMkdmTEdqZWNLMklXUQ?oc=5",
-     "date": 1798091213000
+     "title": "Avengers: Secret Wars Confirms Major Marvel Hero Absence As Filming Begins",
+     "source": "ScreenRant",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0dQSGxXWHF4VHE3SFVPcWs4QVQ5Ui01ZW91MzNfUEpGV2l3N0k2Ylc0SjFTWGJpcHJMT1ZhbW1fWmF5SkQ1STFBc0dvb2hqeDlIWmJVazk2SVdLNEhYUWFIcE1SaVdGckQ4OGxvQndGMG5tTHJOd0FveWhmd05ZVDhHYnplOHJYQUtleUJRRTVPeEwxN3A0?oc=5",
+     "date": 1798126218000
     },
     {
-     "title": "Marvel seemingly confirms full Avengers: Secret Wars cast (but do those Doomsday deaths stick?)",
-     "source": "Bam Smack Pow",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUJGUUFOXzhPYldwakJDZFJEUXlybjFsMVAtZFYyOGdvRE9QblJYVTJNNWw5UmNLS2hWbXQwTDNrUW1SYUhuV1AwWnBWaUNuaEhVYTJheXV5SUVnMlJnWEc3Wm1SWnAzNnlPZTRXdnQtMkdZQ3ZEUVppdWd4RzNOS2Q2anBUYVVLdGtCSQ?oc=5",
-     "date": 1798088220000
+     "title": "5 Things Avengers: Secret Wars Needs To Get Right After Doomsday",
+     "source": "BGR",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3E0V3ZxbEpDOW45bGRRc0dqczdEOHNrRTZSdnNKLWU2ZWd6NXAxUmo0TjlBQ3dabjZ0NExDM282d05Cei1kRUdFd3hLc1BLX1NBQmZBQ2VKdHhIVi1FZTBieEZrVlgtZFdUNmlmMTBSSU94eXlPaHE0NFJqcVJQcExIdnNkQ2xG?oc=5",
+     "date": 1798125420000
     },
     {
-     "title": "5 Marvel Universes That Avengers: Doomsday Completely Ignores",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVRJXzlONkpIbVctU19IVjRwQmxvWHJvNkhvSkVxcld0bXg1UHFjSTBOZ3BOOXh1U2VfUmdFN0lLbHdYajJlYl9PZWY2MFRkaG5uX0twWThHdGZmbkxQSXU2OVZ4ajhUX1B6bjNIbkswM1B2c3NZbVdvbUpzSVN1QTJXNVYtS3llWm1qbmhsQVN5amd1RmY3UHF6dw?oc=5",
-     "date": 1798086861000
+     "title": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star",
+     "source": "ScreenRant",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbV9BSHpJWlB4eU5jUDkyUlJGNC1Sak9MbjltMjhuU3QyUEh6UnYzajNOMFpKWWZlTGxZUG40TGJXN2R2NEhpdWhSNGdjRkNMVG80bVVvbWZ3SHdqMzFkZzN6blY5eDhvRmZXZkV3ZUhPc0ZUVFJHTUhQaVVWTDlPOGJHTWR3UmM?oc=5",
+     "date": 1798125250000
     },
     {
-     "title": "Avengers: Doomsday director Joe Russo faces backlash for saying MCU appeals to '10-year-old in us'",
-     "source": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaV9DNzc3YmNxNVd6Z2RIQmlsRS11dFJ0NmF3T2xYTHBseFFDMXJUWVBFM0ZIYW12bURoRl9LdzA3bDQxTVRqOTgtbFJ2NHdNYVFtUGpxaHMxT0g4WTFGUDFHaVhkWW5CSFF0TTNad3BWWkNUU2gxSnJzZDJSZm1ucUNLNkxNOUprdE9maExYdGhTaWp4aUw3YjY1NVVEQVhKa1VXM29RWDhYS3dvaVo0aG44Z0UxQVRyQU42TVA0NGF0d2FMNThKLXZ6bG1lbGZoQi1lRk1NbnpZUdIB6gFBVV95cUxPTTRKVjBnWnpHbFluUTh0VktENF8zNnhwTXc3RWFrM0ZkTTFHSnkwOU05SVp6RWtsTXFUTXd2QVRfSHlPMzlLdFEzdk1BeDNXRVNvaWNJN2hjclFDYm5NdmtqSVJ6UWhTZktTQTVxNDhTT2xfdlJ2d1pJY25yckl6X2stZzduaHpYZG1FeFVPVU9ZRS1wQUQ5UE1uNHgtSEFCTTg5dEh0YkFYbzZRUjN0MDlUUGdVM3VVeXlFVnFwLWg3aHhfeFhDWkZKSGozMWhIdnJpTGhBNklZTVJUUXpHc2lSZjRnTGRVN2c?oc=5",
-     "date": 1798086822000
+     "title": "Read this MCU cheat sheet before you watch Avengers: Doomsday",
+     "source": "PCWorld",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUdKREFtd0RMbWNCcTJrZ29pZklXZWRlQ1dPaGo1VGxKa0FPUlZjSEJrTHRldERpSHpsS2V3NUlULTFaV0tZQzdnblZFQ2VwdlhoSHVEQ1FEcUdqQmQyNzVVTDdmQUFjR0gxQ1RxMFBxRk9ON2c3Tk5NY1QzV2lscmRsa0Jqem4wbm5hYVBsSXdyMUpPRGQzRGlLby1ZS3lRbjdnZnVzaEw?oc=5",
+     "date": 1798124473000
     }
    ],
    "error": ""
