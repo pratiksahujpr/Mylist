@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798147543239,
+ "updatedAt": 1798162897245,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "IPL Teams Address Player Exodus to PSL, Consider Salary Structure Review",
-     "source": "Ratopati",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1ZOQjhPcGdtNVpkYzRINHpUOFE0SjhQTHR3SHJzQjNYa3h1am1fTGtCM1RRdUo0bHp5dUdrYzN3aFU1QmxIOUNnNjhtOTJYb2Jrc2REcEhiU2xKMHpQWXpXMWsxNDg1Z05CeGs4cDY3cUpnT0QyYlZjY3hjTEZrWXJSZ3JMbEV4aXkzZmhXSm9rRm03Vmc?oc=5",
-     "date": 1798141125000
+     "title": "Ahmedabad to host IPL 2026 final on May 31; BCCI announces playoffs schedule",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWllLaDFmQkhDbUVXSFp3c2ZlQVNiOHpmLXh6OUgxeDlxd0FSUlR5cjg2MmNXRnhPZnU3SHp5OExzRDdFS1FQTHctVHdlZV9peVhkTWhGNFZiSlpfNDZpV2hUNGxIZUVJWEcxM1hCT1BncUhEM05qWjNGLVQ1WEdlYUI4b3RLQjkycHVCclR3QUVkQkRTVnBkZmdXbXFrcnpQMEdJ?oc=5",
+     "date": 1798140258000
     },
     {
-     "title": "Cheteshwar Pujara stats: Test, ODI and IPL record, and India’s longest Test innings at 525 balls",
-     "source": "SportsAdda",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNDNqbHU4SHhyVDZNUzNIRGI0dmw4dHR6QUJkYjlXS25adEFSUEM2QXVXcTgtRXBCc0Z5cTJZazlBTWcySWdjelFkcVk3SlNHTTQwSjJteVQxdWhSd2dMRU9iVF9NMUxRbE0xcUxXWmEwNGp2b0h5NnQzeWRLOXdqYVBvNHpEUVRlb3B2bWY0TUZJakE?oc=5",
-     "date": 1798139452000
+     "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
+     "date": 1798136685000
     }
    ],
    "error": ""
@@ -29,30 +29,6 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
-    {
-     "id": "401879202",
-     "date": 1797883200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Chelsea",
-       "short": "CHE",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Aston Villa",
-       "short": "AVL",
-       "score": "2",
-       "winner": true,
-       "home": false
-      }
-     ]
-    },
     {
      "id": "401878737",
      "date": 1798288200000,
@@ -138,16 +114,16 @@
    ],
    "items": [
     {
+     "title": "Asian Games 2026: Team India enters men’s cricket semis after Afghanistan match washout",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnRNNHBlNjFFRzZPQzR6WXBSbXZSc3NpTTJnQ3Q3d3Vtc3pqSWFkWnVCTmZiQU4tQTI4bl9aTWpqYVR0emljX2VzQ0lEVWRJXzZCVW9BcTdKQnk1LUJVcy11SFNtbGsyVzV1MDlKUEJSLXJaa1NRREpncGQxajlicTFPTXh3VE9xU1dmbnB5WkZGNTNseU9UeFBzSGJhcDZnWXFGaFR1U01fRTZtX09QSg?oc=5",
+     "date": 1798139598000
+    },
+    {
      "title": "2nd ODI: Harmanpreet, Deepti power India to easy series win against Zimbabwe",
      "source": "DD News",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmREcDIxN0pMWE5WVV9rQVYxQkluOHJXZUJ1b0h3MmhlWDhjVmZUZ2JNcl9reEl3V25rMkF0WW9kN0J6LWVkQ1dMaVZjU1RTd1BVRVNTN2lRZVF2UmJnTEpjODRzOFR2WWpwMEg1NGpuSW8tS0s3WXkwUGFNZjhVY0E4RUViMEVETnRGZ0Jfcms0bWN4UkFlOUo2OGR6NnYteGc?oc=5",
      "date": 1798139295000
-    },
-    {
-     "title": "India Women U19 Cricket Team matches, scorecards, news and statistics",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jZTJxU0dyTHFjeEV3dW45M28zakR0SUdPeFVLTkI5bWlwa19lZXpwWlBvN3Yyc0o3d0VISUtNajFBUXRiSUlNdGlndVBHNFltd3NGUDRZV3BoZW14Q0F0eVNQak93dUozUUFJZXFYWGM3TS01cnJQVjdDRQ?oc=5",
-     "date": 1798135023000
     }
    ],
    "error": ""
@@ -227,30 +203,6 @@
        "home": false
       }
      ]
-    },
-    {
-     "id": "401925381",
-     "date": 1797861600000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "Indian Super League",
-     "teams": [
-      {
-       "name": "Mumbai City FC",
-       "short": "MCFC",
-       "score": "1",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Inter Kashi",
-       "short": "ITKA",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
     }
    ],
    "items": [],
@@ -264,28 +216,28 @@
    "matches": [],
    "items": [
     {
+     "title": "Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV",
+     "source": "Esquire India",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWRPN2k5aDFBbFhZUE1sRUNFR0ZHRXd0T2MzZFg1RFZIN0k5Z1R5M1luQkdJUGEzQTQwcDJGcndPYnRudDRFMXhzMkRlaGtOSzBlc1dMLXhRekJ4UzJ0WlktZmJETUhjNU5sV3BJNWdHN0x3VnlUZHVJb2FhdWE2U19xMnJxeWpLLU1yaWs3TGphODlUbEotVEV2SjBYMjdvVy1wYUo3SXF6TV9HZDFqOHVKN2M5Tk5QcmFWT1ZUNUp6SjJIQUxkR0lkZVhHbDFLeW9zWC1PRjAtUGJhVHR1NXdyQzg2dkNRSzlLMWcwdmdYc1I40gGCAkFVX3lxTE5iSnFmMW5hcm1sX0k2cVNKMTZSbnlMel95cnZtaEx2OFhLcjVOU0FuQjI4UF9CbV9hN05vWFNmWjk2ekxBTUJRS2pDVGNDdjdCdGxWaXBiREQ0Szc3QklHakh3Mms0NFBQNFh5SDlMNUd5NkRFcWNpcnRvYkozNGVuSmRaanJicnVXM2JxNF9PaUNjQ3g3cEZqX3NPVVRlNUVVTElZWkZuQW16aDdOM05GZXFDaFFBQ2t2M0tCZl9oWjEyOUtNYUtpb0N1eURSZ2VYOXFEdk1YY21pWmZVeldBRlRwUkJuYlpIS3d1bGhvNTFiMjc1TlZDRTFnWkk0X0M4QQ?oc=5",
+     "date": 1798159132000
+    },
+    {
+     "title": "Sur Nava Dhyas Nava Season 1 to 6 Winners List – Meet the Winners, Host and Judges",
+     "source": "Readers Fusion",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlZid3B6NVFudzRqdVlIcE03RXpPeEc1SG5PakRpUnMwVnJ5YzZ5ajMwTmxSRnVnTnpZSk5kYmNLdjBfeWctRUpnVU1RTGl4RmhmdURrQmo0LW1OcDFYQ2RxUlJzR3hLcUs3dDF1dlZfdmtVTURLVWxKTlQ1VHRXcExzbWUxT21IblhXdXVsaVlqNWxrQ1FsakdoX1RqM1I4cU14NExndWpwN0pNM0pNUkhKYnpxZEk4U3BVa3F2Zk9Udw?oc=5",
+     "date": 1798140468000
+    },
+    {
+     "title": "Aman Gupta Net Worth, Career, Investments, Education and Family - Know all about the Shark Tank India Judge",
+     "source": "Readers Fusion",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGRoa0EyOGphQU14SE56X0pWeXVSdUlqTV93LWlJemlmX3pRN1RIQVROSlRFSjN1c3V1UHJndG5VekdZWWl6R1lOekwyOWZBZkwzY2UwTkE0SjhQS1JyeWI0b0RDd2paRk5yN0xldkNLZzB4aENWYkxGeS1ab3B6aDZpUUpLNUg0Y0hzenYtMjJJOUxWaGdiUzB4SDVTQVkxbmllYVoxc0Y4b2xrckstaUtMcGVyN2NCV0tWTEF5emxMSGltaUFybQ?oc=5",
+     "date": 1798139158000
+    },
+    {
      "title": "16 New Releases Lighting Up OTT This Christmas Week: Emily In Paris S6, Harry Potter And The Philosopher's Stone & More",
      "source": "The Daily Jagran",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNN3FZcC1sTURmSmVQWC1hR0JlTTlCRXd0UDVFM0g1OTdXZzZ4VjUxVU1lN0w1ZEc2QXM2TEJLX25YYlJnVVlySTktRlNzek9ycjRmT3Y2N0xLQzdnSnhReFY4eUl6QVZuOFJFemUxOEI4MlYweXp5LUd3aTJoNDBmNjdoeEphbkhvNUd6RzZsZVRZZlg5eVhVdGNXR2k4WjJ3Tlp0cmNnLWx1ekpLeHlsSDJyX2piLU5LcnJtWTBqOXdTaWE5cFZLa2RDWUI2dkZUQjV0Y01VOHJCaUFmUE82MGw4am42aFZicGx2WnBXOEJQWmYyZ2Y1UjRyeEg5dk5hd3fSAYgCQVVfeXFMT3Q1eTRxMXUzU0hZRzBqWFVSRGJtd0x0R1dmdHcwWlhJQzZpUjNBNTZWU1ZFTVNybXhNRDF1Q2YyeWxqQ195OFl3Vkl6Zm14b05rd3FraElRWVB4RVRyOVpZWUkwdHJkR2x2a2JXOXQ3RjRqSlo4RXVpNjcxQWl5VHhKWU05anp0YU4zQURwbjQyYWFHVmYxdklwQ3FWSGhQR2hqTzVsT25yejFxUWphbEl2ejNtVlpIVUtjM3pqeGRETzNDODZEV05oT3lHdG1zcDh0WHl4bmVTZ0lBcDI5YlRqdGJ0ZERuY2ZfdG1TYWxhOFV1RDFUYWZtbTJnOE1pY1hFb09NNU9Y?oc=5",
      "date": 1798137740000
-    },
-    {
-     "title": "Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV",
-     "source": "Esquire India",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWRPN2k5aDFBbFhZUE1sRUNFR0ZHRXd0T2MzZFg1RFZIN0k5Z1R5M1luQkdJUGEzQTQwcDJGcndPYnRudDRFMXhzMkRlaGtOSzBlc1dMLXhRekJ4UzJ0WlktZmJETUhjNU5sV3BJNWdHN0x3VnlUZHVJb2FhdWE2U19xMnJxeWpLLU1yaWs3TGphODlUbEotVEV2SjBYMjdvVy1wYUo3SXF6TV9HZDFqOHVKN2M5Tk5QcmFWT1ZUNUp6SjJIQUxkR0lkZVhHbDFLeW9zWC1PRjAtUGJhVHR1NXdyQzg2dkNRSzlLMWcwdmdYc1I40gGCAkFVX3lxTE5iSnFmMW5hcm1sX0k2cVNKMTZSbnlMel95cnZtaEx2OFhLcjVOU0FuQjI4UF9CbV9hN05vWFNmWjk2ekxBTUJRS2pDVGNDdjdCdGxWaXBiREQ0Szc3QklHakh3Mms0NFBQNFh5SDlMNUd5NkRFcWNpcnRvYkozNGVuSmRaanJicnVXM2JxNF9PaUNjQ3g3cEZqX3NPVVRlNUVVTElZWkZuQW16aDdOM05GZXFDaFFBQ2t2M0tCZl9oWjEyOUtNYUtpb0N1eURSZ2VYOXFEdk1YY21pWmZVeldBRlRwUkJuYlpIS3d1bGhvNTFiMjc1TlZDRTFnWkk0X0M4QQ?oc=5",
-     "date": 1798137305000
-    },
-    {
-     "title": "Indian Idol 16: Winner, Top 16 Contestants, Finalists and Eliminations",
-     "source": "Readers Fusion",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnB6NHBRYVVKRUxrR3dwWklPZU1ZaDBUUVpZSl8xeWRucVhxeXZ2MXQ0Zml1Mkhud3hEUE5sM0d4c05OUVJfdTJoandTR2lCVFRSb1ZJNHRyNXNGYVJweDNqeDhtUnNncEQxMnR4SWt4UEFkNnpFZFV4akRPRjV6NDAtazBYNkFER016NXlxSGwtTUJ6TWp3MWlmZWVRTm1mcnNxdHRac1hGSldTMGJnemVR?oc=5",
-     "date": 1798134232000
-    },
-    {
-     "title": "Weekend picks | King hits theaters and Harry Potter comes to JioHotstar",
-     "source": "PRESS Insider",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlJRUVNQcV8wamJpRUI3UjMwdWRFckJXMS1VNlgwdzRTTVhoYVU5NzQzazM1XzJiOWd0Rm4tV2gzU01pb05wU19KRkhvdGhsWThHTzJsbHhnUGRLb05IdncxU0Y2VnBScHViMGRuekx3RXRFa3FlMzBxQTJsM2VSQg?oc=5",
-     "date": 1798124573000
     }
    ],
    "error": ""
@@ -298,28 +250,28 @@
    "matches": [],
    "items": [
     {
-     "title": "The Russo Brothers Reveal It Was a Mutual Decision to Kill Off [Spoiler] in ‘Avengers: Doomsday’",
-     "source": "Yahoo News UK",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN183ZTk1MVJxSjZvSldLMkVfejdtT0g0dGMwbzJHaFAzcHlBd3RWNHFybGo0TTRKU2xyMEs4UHNUS3B3cC01T1ZCY052Wm40dlJZWm5YckE4WVc1dzVTV1JES2xGSGpKTE10Q0xYSjc4M0p4d0puYWZVdnVDbUNuWnBQV1M?oc=5",
-     "date": 1798145866000
+     "title": "Kevin Feige confirms MCU reset after Avengers: Secret Wars",
+     "source": "Bam Smack Pow",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUV6ejJNV1lFVXhLVUQ0RXN5UlNPdTY0YVdHcmJyejk0eDRrVWZpSmwyd18xM2k3UnpMYVM0S2hwdkN1TDBPMEMtZ2RHWlphYVJ6alRzdVAtcngxcTJzdVNJNm1Hd252elUzTU9EZmRkSHYwdFpIU3dhXzN5QVZ5Ym1CaUloVC1XelE?oc=5",
+     "date": 1798158360000
     },
     {
-     "title": "What to stream: Watch these MCU entries to be prepped for 'Avengers: Doomsday'",
-     "source": "STLtoday.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3k2a3pmVFh1V055S3VKY29na29lV1MzazNRSzBRTE1HZ1U5SGRmOUtUUVFBSVVVNmcwaTFPczlCXzIxNWszQms5M0FUVTdQeVJHcVJwcC0yTmRfeGVWakNKdVYzY3lYaVVzTDlka1VYNmR0dHZKdE9mSEc1amw4VzBzQkVaTmM1aEEtN2FOYnBlcmpSNWZ3RzhfZXgwZ21zSDctMlNVaFlwSkdYY2c?oc=5",
-     "date": 1798143960000
+     "title": "Report: Chris Evans, Robert Downey Jr. & Tom Holland Will Lead ‘Avengers: Secret Wars’",
+     "source": "Murphy's Multiverse",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUHNUUW9QU3VmTFY0a2g2aVoxM3duWTVBRXVRZ0RTbHBtb1d5M2EyVkxmLThvVjloVFEzQkZGN0JaN1FLLUNiNlp5R05rV0x1bHgwZkpNQmV6YXpRTldOSU13Nkx6Wk9PSXpTaWRVNTZkSExhMTJBS1k2WVV0X2pFbmpZZG44aXk0QTBqZU1zNVlPZGxrOUh6SUJBcElxMi1XeDJJ?oc=5",
+     "date": 1798157475000
     },
     {
-     "title": "In Just 3 Days, ‘Avengers: Doomsday’ Officially Outgrosses 23 MCU Movies Domestically",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UTXZOdl9qWXpZbm9ZQ3pIS1lnd2psVk5CNzZXY1VBbUQ2cjd6V3gzLWg4ekx3dk1jb2NreS1mbkFocVNGWFl1OVV1b2lEcVFobDlJc3RRT05pRmtGaFI1cDhpVDdfZEU?oc=5",
-     "date": 1798143889000
+     "title": "The 10 Most Powerful Marvel Villains Who Could Replace Doctor Doom After ‘Secret Wars’",
+     "source": "MovieWeb",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jSzF0dThFRnRiYmRPOE01d0EtOEd0VE02ZlFfV2VuV3NBYTFpemdJUGhzV3hQSnV2WGprWGQ4bm1QYW9mNW1YR3RtSlJSX0k5MTA5Y1JWOHNCckZCWmViOFh1RlpBa19m?oc=5",
+     "date": 1798156800000
     },
     {
-     "title": "Avengers: Doomsday Officially Nullifies 9 MCU Post Credits Scenes Ahead of Secret Wars",
-     "source": "FandomWire",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMm8xb3haMlMtWEdZbHZZbTZyc2dneF9NUkFjS0wtal92b1pSR2Z6LWJFdVlsaGFETXQyR2ZDYWlpVkJackNRMVR5d0FPQ3h0MnJkemdrcFUxTVgtQm1fNG13SUFmU2Z5NkdFcEpqYnFZQkJzN1cweC1STlgxYkNoYg?oc=5",
-     "date": 1798141811000
+     "title": "Read this MCU cheat sheet before you watch Avengers: Doomsday",
+     "source": "PCWorld",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUdKREFtd0RMbWNCcTJrZ29pZklXZWRlQ1dPaGo1VGxKa0FPUlZjSEJrTHRldERpSHpsS2V3NUlULTFaV0tZQzdnblZFQ2VwdlhoSHVEQ1FEcUdqQmQyNzVVTDdmQUFjR0gxQ1RxMFBxRk9ON2c3Tk5NY1QzV2lscmRsa0Jqem4wbm5hYVBsSXdyMUpPRGQzRGlLby1ZS3lRbjdnZnVzaEw?oc=5",
+     "date": 1798155115000
     }
    ],
    "error": ""
