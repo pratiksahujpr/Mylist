@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798313906631,
+ "updatedAt": 1798327859835,
  "topics": [
   {
    "id": "ipl",
@@ -12,13 +12,13 @@
      "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
-     "date": 1798308165000
+     "date": 1798312272000
     },
     {
      "title": "Chennai Super Kings Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfWmppNVJubzNzS1hEUDBFQXVkTmE5TDNWTVVtSkkyR1I1QU5oZmI2aldMU2lKaWctVVlWYldIb0E3S1pYdlRtNUpneE5PUURCYXMwTEhEZzltQURrNDhoeEZXUGY2OVkxamNrVTZkbEZ4Tzg?oc=5",
-     "date": 1798306060000
+     "date": 1798310950000
     }
    ],
    "error": ""
@@ -29,6 +29,30 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401878732",
+     "date": 1798315200000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Newcastle United",
+       "short": "NEW",
+       "score": "1",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Manchester City",
+       "short": "MNC",
+       "score": "2",
+       "winner": true,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401878733",
      "date": 1798306200000,
@@ -102,54 +126,6 @@
      ]
     },
     {
-     "id": "401879196",
-     "date": 1798297200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Ipswich Town",
-       "short": "IPS",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Brentford",
-       "short": "BRE",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878732",
-     "date": 1798315200000,
-     "state": "pre",
-     "status": "Scheduled",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Newcastle United",
-       "short": "NEW",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Manchester City",
-       "short": "MNC",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
      "id": "401878736",
      "date": 1798380000000,
      "state": "pre",
@@ -167,6 +143,30 @@
       {
        "name": "Chelsea",
        "short": "CHE",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879195",
+     "date": 1798389000000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Manchester United",
+       "short": "MAN",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Nottingham Forest",
+       "short": "NFO",
        "score": "0",
        "winner": false,
        "home": false
@@ -297,28 +297,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Avengers: Secret Wars Is \"Intended To Be A Mass Inflection Point\"",
-     "source": "Bleeding Cool News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWpZcTdRbGxBMmVXMDVzTWkxVFJRWEVIRm1UbWl0b2JIT1gwUTlrMTE2c1Bkbi1abm1vQXpESmhMWC1JNnYzQS1MYXpkdnNtR3N6dWQ2M2w2dUhlQVFVV0ZlbmxtT2c0NFpWRVVjdmdxSkdXY3RrdkV2OUp3ZDE5VWxOUjVPOWpyOUw4OTFTbFFGalZnWmRYckVMSQ?oc=5",
-     "date": 1798313530000
+     "title": "Marvel Studios Has Finally Revealed Deadpool, Wolverine, & Green Goblin Gliders in New Doomsday Marketing",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOelJja0JSNW9ZTE95eS1VRWFvR2dXWWtDQlE1RFFnMWJrOUJKZFBPRWZleC0xTEdDcnJLNnVTTG5JMGNvY29nRDBKQzZuUzZydGJydmxRNHZmZXM1NEc2UE0xZGhfWkM4N1JwRnNlaDJoUzcteTcxRjlDejNuc3JZQWx1WVNlSlpaVENwbHByeUhXQlFrSlFGdmhaRGd5Y290cUl3LWV0Zk42OWJNSmtnbTJfd01Xb1NBUERzdkxtU2pSRTVEVmpidjQzb3VmdHp4MFE?oc=5",
+     "date": 1798326641000
     },
     {
-     "title": "Avengers: Doomsday's Second Weekend Drop Revealed — Here's What It Means For The MCU Movie's Box Office",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MNm50MEhNOUhTVGNncG55eWtfTG9IWjRFMnVQUzJEOGdpQlZFekIzMmhnb1dJMVY1ZjVVSUFtZzEwWjctRDVJdmV0dm1mNE9ydzNUUXM0YWt1VXZ1MmtRYXNB?oc=5",
-     "date": 1798310201000
+     "title": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRlRmlMZUloeFFNeGFuZDVpa1diTlNNQ2JQaHBpNVV2aG1URHpZQk9QZF9qcms3OGo4VHB1WnY0VzZONUxIRUpmMnNrUVA2S3Etcl9FN1VTMlh1WnY2YlI1ZUVkOGdxUWEtS1d3WWd0VGdROFhnSGUzMkpiRldlV2xtaWI?oc=5",
+     "date": 1798326511000
     },
     {
-     "title": "Spider-Man 2 Star Alfred Molina Addresses MCU Future As Doctor Octopus Following Avengers: Doomsday Nod",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNW1zWUs5UERpOF94YWhESUxvd181MUxiNkxEQng5S01NWnBhMV9VMkd0UUJvOU1RZVltY2JEaEJjWk9pRWZya01XVkgzQXlQUUNfRlAxMlBFcWs5VWN3S3QtM3FCYXM?oc=5",
-     "date": 1798307473000
-    },
-    {
-     "title": "All 12 Live-Action MCU Villains Of 2026, Ranked",
+     "title": "6 X-Men Heroes Who Can Get Their First Live-Action Appearance In The MCU",
      "source": "ScreenRant",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hUUs2eG5rM2ZoYlpSTmZtTi1fVGVUUVkzV1pjb2VBcHJ3a2MwckNwQmhYUktmamd6blBxR0xwOVotTWpieDk3OE00bExmX213QXY4QUVqWkdNd2thU3hnV0dWajRKVTVOa2RB?oc=5",
-     "date": 1798307118000
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdkEzaDJqOTNXNndRMDVrWm1OcVFQdXNQN0w0eFJVRXJfWEo0M3VFb3l0UWNJX1Z4ZHVUT0ozMk5UQVFWbDBRaUdpWGdSVEItUWNlUXg1TjFUMS1qMEYxbzBlSDNHWlBlOWFjeVpkTXNUcW1OS3dJN2Rn?oc=5",
+     "date": 1798318517000
+    },
+    {
+     "title": "5 Most Expensive Marvel Villain Costumes Of All Time - From Green Goblin To Doctor Doom!",
+     "source": "Koimoi",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNFIyQjRBdVBlYUJiUHJiSWpfSWVVRE44dUREUWdGM21DOU44WXhuczlrZF9QemhxTUdtekhNZ0FJSXp2cTN0ekZ5RGFIdGNZUE9vaUxDTkhGZENEVEdRMVVnbTZLSlpBQWpJTjBNQkY5YnE0cXduSEdWeUZEcXdySllleU15Sk9oVFRKUERBQVo4MWxvLVM5MW1VQzJMUXdnUzd5UlBWaWs5Yi04R095dGZ2b1RqWV9ZdGx6cGdsSk16R0xrOVE?oc=5",
+     "date": 1798315890000
     }
    ],
    "error": ""
