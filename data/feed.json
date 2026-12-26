@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798298021023,
+ "updatedAt": 1798313906631,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Bengal’s Karan Lal is confident that his IPL breakthrough is right round the corner",
-     "source": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmtRZDNKdFdGdTZzVDRuZFY3S0RpanY2bjJrQ29pczFzVEVYR3NnU0tVRzEyYXpUVVc1OUIxVkZfUWlPaFZqamljVzA5YUlBYlZJRzM1SU9VdC1kemtTd01Td1UzQkx3WU8wa1BZbVpXODA4NTk4MnRaQWNRXzVHcDZPOFNnYUhPbzllMm8zWGd5VV9wNno0d1VfQkpROEVvQ1BBZnl5M3hzVkdPcjJBWVQ4UWIweG9XaUxXckF0QVBacU9Ccy0zdl91Q0w3dXRxQkhSd3JPOFbSAd8BQVVfeXFMUGg1ODR0WVNMNzlnalFVZG45QkZzaFNNd2ctc1BlY1hRdGN6dk1HRmZ6eUg4ZkU5a2xxMnM5aWNKVmZCR29QWGtiVWxFQk90ZVVEbzRBV1M1WkQ2YnVsNm9iLVRfSnZaa2M5anNGeWVoZDRkblZrNVZKTXNqbDhKSmw1R280blRPb1BlaVNxQ2ctRlFZN3JhUFRjMEZuNlV1MTd3SE9seTdWTEVqZTlsM2t3d3Z2WFcwUFc5d2RBX19VT2lXT3VacXRCX1YtQlR5RENKd091cUFaYlJqR2c1Yw?oc=5",
-     "date": 1798294722000
+     "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
+     "date": 1798308165000
     },
     {
-     "title": "'Highly Unprofessional': Parth Jindal Slams Marsh, Livingstone For Leaving IPL",
-     "source": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU0FxZ2NIeXlCWGI5T1VBQkY2ZUUxQ0MzaDh5VWRLZUVGVXc4amxlSVJjSC1sUjBvUHBXMm8wdlNyT1NYY3Q0d3VETlRqSXdYcXdUWGFYSGx2cXI5RGFWczBPSTktbGdqTjNTSGhUbTc4cDk4X3JSa1Q1OVZwcWlveGw2WTBDbURaa3BoYWJ5SWhYa2JoZ2JWeG1QTk5odFJjR3BGUW5kdVpZTV90aHA2NVNWcDd5RThn?oc=5",
-     "date": 1798290379000
+     "title": "Chennai Super Kings Squad - Auction Tracker IPL 2025",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfWmppNVJubzNzS1hEUDBFQXVkTmE5TDNWTVVtSkkyR1I1QU5oZmI2aldMU2lKaWctVVlWYldIb0E3S1pYdlRtNUpneE5PUURCYXMwTEhEZzltQURrNDhoeEZXUGY2OVkxamNrVTZkbEZ4Tzg?oc=5",
+     "date": 1798306060000
     }
    ],
    "error": ""
@@ -30,10 +30,34 @@
    "hasScores": true,
    "matches": [
     {
+     "id": "401878733",
+     "date": 1798306200000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Hull City",
+       "short": "HUL",
+       "score": "1",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Liverpool",
+       "short": "LIV",
+       "score": "1",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
      "id": "401879197",
      "date": 1798297200000,
-     "state": "in",
-     "status": "14'",
+     "state": "post",
+     "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
@@ -47,8 +71,8 @@
       {
        "name": "Sunderland",
        "short": "SUN",
-       "score": "0",
-       "winner": false,
+       "score": "2",
+       "winner": true,
        "home": false
       }
      ]
@@ -56,8 +80,8 @@
     {
      "id": "401878734",
      "date": 1798297200000,
-     "state": "in",
-     "status": "14'",
+     "state": "post",
+     "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
@@ -71,8 +95,8 @@
       {
        "name": "Brighton & Hove Albion",
        "short": "BHA",
-       "score": "1",
-       "winner": false,
+       "score": "4",
+       "winner": true,
        "home": false
       }
      ]
@@ -80,8 +104,8 @@
     {
      "id": "401879196",
      "date": 1798297200000,
-     "state": "in",
-     "status": "14'",
+     "state": "post",
+     "status": "FT",
      "title": "",
      "league": "English Premier League",
      "teams": [
@@ -95,78 +119,6 @@
       {
        "name": "Brentford",
        "short": "BRE",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878731",
-     "date": 1798297200000,
-     "state": "in",
-     "status": "13'",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Tottenham Hotspur",
-       "short": "TOT",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "AFC Bournemouth",
-       "short": "BOU",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878737",
-     "date": 1798288200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Aston Villa",
-       "short": "AVL",
-       "score": "2",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Leeds United",
-       "short": "LEE",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878733",
-     "date": 1798306200000,
-     "state": "pre",
-     "status": "Scheduled",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Hull City",
-       "short": "HUL",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Liverpool",
-       "short": "LIV",
        "score": "0",
        "winner": false,
        "home": false
@@ -191,6 +143,30 @@
       {
        "name": "Manchester City",
        "short": "MNC",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401878736",
+     "date": 1798380000000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Coventry City",
+       "short": "COV",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Chelsea",
+       "short": "CHE",
        "score": "0",
        "winner": false,
        "home": false
@@ -234,16 +210,16 @@
    ],
    "items": [
     {
-     "title": "India in 2025 vs 2026: how did the team perform across all formats?",
-     "source": "CricTracker",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2t0VDFpSGU5LUdXY3dKY19xQTREUEszcmV1Ym5VOVVTelV6ZV9mSGt4bnpLcjctM1lUZmZsaHByLUNjS2dvSC1reEpjYWpDQ1lvWFpKa09CbWVSb1ZJNVdPd3VxNEN5SDlNVDA5NWFBLW1hRGZ2aUlqeDBpUUtHa0doY0w2X2xEM18wN2Q4RGFLY3JPMWNfSzRlWk1EUEd5QWRFanNkRnRXS1JYU29MZlZ30gG6AUFVX3lxTE9XZFhUOUdzdFFPSHNzZkNhMWRWazVDTWVuU0pkVEFEbUhDM0VxUXUwNmJZN1lLWUl6QlE1VW5jRXFqNGoxYXd1Vm5lVnBOamZ4SFhxQmZiSldBaDFBeDYxZzlEcTd6dElGN2EyWFNYRWdnbUF1Q2dDa1VLVGh6czhUWE1sZ2JzYnc0bkJyUHVhcWhzTzVJZFJ1YThyaWJJNVBqZldVd0JtTU1hbHpfYjROOUVuX1lQUFNHQQ?oc=5",
-     "date": 1798288320000
+     "title": "3rd T20I",
+     "source": "Cricket Addictor",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHJ1VUVaTGJaYWU1NzJvM3Z4SlpIeFBjZE15SUNHQjF1c185LWt5QUlRWUZyOGNFSHllZHJpZjdJNlBaYUE2SUkzdWFmS3ktMDNqeVd1T0x6Z0FRWk1pcDRDbWpPdUpHUFROR1ZkY1lJYWxuck8zRmxNc1RabkRMcy1xbUlwaHR6MjJ2WGNtX2xIdWFRbXpTdHZJVnJEcEdmSXhWbXczajIzS1dFaTA2OXRCMVZzaHRjRUZiVVJDV0cwVnZWSUpucFRWeDNzOUxGcHRVb1JqTE5hZjVJSU1vdVZsNTNGODdveWVLNTNjTDdwNmhHYUZmVjdLTDJqa0phWkpKZkQ1NVNZV2pqYjJQZGlCRktrczNMbHJMQ05WMm1QbXhDczlJR05TRzhnVE50cGc?oc=5",
+     "date": 1798309585000
     },
     {
-     "title": "Kuwait ICC Cricket World Cup Cricket Team",
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEY0YW5UM0MwaHk2cWR1WVIzSTRIMm5jT2Q2VzR3bF9Dc3UxVkZKMG1TRXFnZnlwVGp1M2tBTUFYOEtFNDg5X2JMY1R0Q3BqQUxEYmFFbEVMMlBSZk1JVk8xNGh5NmJtXzIwcVZNZmxsNmZsNkFPUkNuamd1M2VPX19Qa0g?oc=5",
-     "date": 1798286328000
+     "title": "Why Was India Women’s Team Felicitated at India House in Johannesburg?",
+     "source": "Female Cricket",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFBPUXFGUldXZlpOMlMxdTZUM1hxaTlnaVJxekIzQThLbE1McFNWUW0zdVpBU0E1c0xjelNUYVBSWmI5Z2l1YlhpZ2NveTFncjlBUVp6M2c5VGFHZjYwSHozSlhqaGxZdXNKQWNyY2ttZUZqMmQza2hER0MyalNpSkNiR3c1a2xYUkJaX2UtOWRNY0pXWlJRSlJES3hXR1o3M3pTaXlySWgxUG5pSHNPZ3hJOFBLb1JfVlA5YUo1aGRoTEU?oc=5",
+     "date": 1798303892000
     }
    ],
    "error": ""
@@ -290,7 +266,13 @@
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798282180000
+     "date": 1798303808000
+    },
+    {
+     "title": "New Hindi series releasing on OTT from December 28, 2026 to January 3, 2027",
+     "source": "Lifestyle Asia Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWDBoUGhNXzcxbDNIbDYzbUJieHFiRkdpdTl2VjZUaHlUdTl3c3RUaFRIa0pURnp3Rm9vYk41ZWUxOTJQYXVreVRKX1RPdUo5SDN6RDNYQ3VYeDNsbU96SFRScUl1Z2pKZjhubXVkREZ4WUJSS1o2X1lnRGRyWUhZMTNlVFZ1ekFRc054TnYyLXFVdUFWSlV2LVgwUXY1OEJxV294a1RidGNCRFVKWW5ueXU4OTRYZ0s2OGNPVGF0NC1VN0lhQ2pRU0NfalZqNnpUd3RPV3lZbXNNUkJjX1poeERwU1F6N1JiaDFjaHFB0gHzAUFVX3lxTE4zX1lGZFJCb2JRZFdWN2sxSlh5cUJzVlViaThHeEVfUUl1TXVzazZjWGFGWDlKYjItcnVVWVo0b243SURWWURXV05qS0RPczkzck1DNXlHeHVLdm80VmNMREV1MUttRVJLSU5NQWltNEhUMlk4ckdnNzJDWGJJTlhDZFZ1SUoxa2phWkhYc015WlcxcDh1LWpaeXpUWlVaX09CazUwMkJwb1kzTzBzaEJkV0ZLQU44bDJ5SC1MaGpqZ0Z6RXlBZExiU2dRdGwtc0NBeXUxMl9tSnZLdWVSN2JzNG83cTE5d2ZnaXNqU3hBWkg0OA?oc=5",
+     "date": 1798281274000
     },
     {
      "title": "Bridgerton Season 5 Release Date India, OTT: Francesca, Michaela’s Love Story Will Unveil All At Once",
@@ -303,12 +285,6 @@
      "source": "Outlook India",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0QtVi15QVNEdXJOM2hVN1I0VnhNVDJFa2RLNktrd25DQzNRempNeEtQMUpzUUVxc0NhendCVmlEZUtBUV9TLUJraHRzczdubnRzbUZ0dVNaclNPTVI4U0Q2VGt3Ym1nSkhKdXdGeGFuMDZVMzVwVEY5MUo5dnhtMWtFZEU5T1V4dVFySU8tajBCTktNZ0Z6U1dfTjA4YjUwR3ZuRGhuQUtZMXh5Z0RnLVFNelJ3TU0wSDhjTmxJeE1TRFV3RTFPXzhxZ1ZydTVuWEh0MU9KX01wVWpEOTNaSG93dUpBaXoyejVScm5DaUVSZjDSAYACQVVfeXFMTS0xVldXaGxxX01GeHRqSVFhSkxjYXpmTHlvb0I0SXdydWJQelBPLURJSVZvT2RLV1RUZjYyZ1AxRldQbzRCZ0xvdVFvTTJUNDZQU1dFSzVFakpfQW85ZF9vdGVPSHpSZWE3RUhudC1WaVdYQjVvV29Gd2xTRjluYzVlbFl2bEZjRlYwd0NMajF1V3N4MHRMY3dCanVyQjRSa3VHTXpOclJNQlhOQUEzYWZMaXktcGF2X21PX0duQmtUUUNqTzdxb2tHczQwWDZNVXVSTUI3UTh2NG1GTUpjb2VQVmQ0b09JMUN0Vk5YRXh2Q3lMbzZTY2RJUUpwV1BCNg?oc=5",
      "date": 1798269232000
-    },
-    {
-     "title": "9 Best OTT Shows And Movies To Watch Tonight On Netflix, JioHotstar, SonyLIV And More",
-     "source": "Esquire India",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUk9vRXNWNFJUSVc3RGhrem16QWJrdXVRRVZ5TDVWM2dKbl84ZzhfZXVRX2UtUmEwd3BlMms1VmN0M2RrRklZcGFOVWRybm1CUjk4NUk5T3FEU3FVaDh4NFVDcG9sTFBCR0MzN2Z6bnUtdXc4LUVFX3NMU2ZlUVNqclhIWXVtZ3E5Z0R5RjlrMmFud1plNVIxN2dQamZSYlctUnhLMl9QLVROVUUtNXNwdmtZT1RwcWc4U3FMNFE1TDF0aTY1Ry1jWVZLMlFocWNpRmhxV2hselYwRTDSAegBQVVfeXFMUDM0U0R0SzhsRFVoYmNkd200ZFgzeGdONkNaOFhtTHpmV3RmR1djclc1a0xEMjVjY09zdDZadUJCWVpXRWk5VmVtOUJ3V2ZzRVVYaDFhNzItczhyODFsNjV5QTdpeWVlOXB5TUN2SE1jdlFGUzg0WlROemNPeG5Na1o2VjFwTjhORjVXOHItamZ2d0tGNWRsQklheURRWHRxdEhrMGxVcml3cm84TGVtcmgxY016LVVyb215V3RzVFU2REcybmJlLWtEQmdQS2lDdTVCM0MzSld1VU5IbVFicVNIUlFlTlpiOQ?oc=5",
-     "date": 1798268878000
     }
    ],
    "error": ""
@@ -321,28 +297,28 @@
    "matches": [],
    "items": [
     {
-     "title": "4 Movie Franchises That Changed Because of the MCU, And Only 1 Survived",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2xUUW50NDhfMVJ4TTBBZlRpZHAxVEZ1SkViS2ZmdS0yaU40QkNlMk85X2ptRnA0MHBBakx0eWlLWE9DVDltMndqWi1pN2Z2a3BZSGJPZFFVUUtGX1gxWEhJTGRsVVlRWEFpUS15cTE1b1gyUE9ycU1SUmR2WGpEUUFkQ051V1ExT2l5UkhMQ1g3VGtra0wyMEhON2RPclFDMENVMU9FV3E?oc=5",
-     "date": 1798293480000
+     "title": "Avengers: Secret Wars Is \"Intended To Be A Mass Inflection Point\"",
+     "source": "Bleeding Cool News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWpZcTdRbGxBMmVXMDVzTWkxVFJRWEVIRm1UbWl0b2JIT1gwUTlrMTE2c1Bkbi1abm1vQXpESmhMWC1JNnYzQS1MYXpkdnNtR3N6dWQ2M2w2dUhlQVFVV0ZlbmxtT2c0NFpWRVVjdmdxSkdXY3RrdkV2OUp3ZDE5VWxOUjVPOWpyOUw4OTFTbFFGalZnWmRYckVMSQ?oc=5",
+     "date": 1798313530000
     },
     {
-     "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene",
-     "source": "Looper",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGliT0dsUXV0blI0dHpWemg3LTMtU3d3S2p6dXBKWldhOUl6ZHRqZWM1b0QzMVNpbUhmaXJhTkhjcXVpN3lWOUx2WkMwUkExSlU3LXU3UjZwNmItY0R3N3JBcXVUWVRjb1BOS1FJSlpMRFdJTDdoWnJFNWg5Wnd2NGhmZTVHVWR3OWprS1FGbHRvbFk?oc=5",
-     "date": 1798291080000
+     "title": "Avengers: Doomsday's Second Weekend Drop Revealed — Here's What It Means For The MCU Movie's Box Office",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MNm50MEhNOUhTVGNncG55eWtfTG9IWjRFMnVQUzJEOGdpQlZFekIzMmhnb1dJMVY1ZjVVSUFtZzEwWjctRDVJdmV0dm1mNE9ydzNUUXM0YWt1VXZ1MmtRYXNB?oc=5",
+     "date": 1798310201000
     },
     {
-     "title": "Exclusive | Alfred Molina reveals whether he would ever return as Doctor Octopus in the MCU",
-     "source": "Page Six",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmlHM2VMeXFuYTVhTG5hcExMeVlnWG9MNnF1N2Faa0ZFN2hKQkxuZ2kteEFWczZDR0gxaDJtc29JU1lNNC1VWHFxNkZXV2NvOGk5bDByaHQ4ZVprWFlqNWNicktYSmphUFFONkFDUVU5azN1NEN5Y3ViQ3RtWHdWVXlEb2xTMUd0VWlURWdTTUR0d1RPX250b2J2cmFLMjBINjdPbWtRWDBoMEdBOXJzNlI5dU0tRUhTYnRYU2pJWmw4TWM?oc=5",
-     "date": 1798290600000
+     "title": "Spider-Man 2 Star Alfred Molina Addresses MCU Future As Doctor Octopus Following Avengers: Doomsday Nod",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNW1zWUs5UERpOF94YWhESUxvd181MUxiNkxEQng5S01NWnBhMV9VMkd0UUJvOU1RZVltY2JEaEJjWk9pRWZya01XVkgzQXlQUUNfRlAxMlBFcWs5VWN3S3QtM3FCYXM?oc=5",
+     "date": 1798307473000
     },
     {
-     "title": "MCU Is Returning to a Single Universe — So What Happens to America Chavez? Marvel’s Multiverse Hero Could Lose the Power That Defines Her",
-     "source": "玩具人 TOY PEOPLE",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qcGcxdHF4MlVIVjI2SlZrRUdobGh0UVB6VmZJZlRWTGxMRHRQR2Vmejcyd01sWTdlT0MtWG5HaE9Ldzh5WmJBQUpKOHYyX2x6?oc=5",
-     "date": 1798287746000
+     "title": "All 12 Live-Action MCU Villains Of 2026, Ranked",
+     "source": "ScreenRant",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hUUs2eG5rM2ZoYlpSTmZtTi1fVGVUUVkzV1pjb2VBcHJ3a2MwckNwQmhYUktmamd6blBxR0xwOVotTWpieDk3OE00bExmX213QXY4QUVqWkdNd2thU3hnV0dWajRKVTVOa2RB?oc=5",
+     "date": 1798307118000
     }
    ],
    "error": ""
