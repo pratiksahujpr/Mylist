@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798234201309,
+ "updatedAt": 1798249349875,
  "topics": [
   {
    "id": "ipl",
@@ -15,10 +15,10 @@
      "date": 1798201919000
     },
     {
-     "title": "Mumbai Indians Squad - Auction Tracker IPL 2025",
+     "title": "Gujarat Titans Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZWncwU19mNEVlRnFyTzNFMG42Z0FoT2xKcW95MFdIOUd2anhid0dVNUx1em9aTGU1bl9STHVHS3dQOUNwcWdUakF6VkZWZTFtTWVURl9NT2FjOEIzR0U2OS1kd3VUS1JpVk8tdUo4RFZSb00?oc=5",
-     "date": 1798200934000
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6RHNFTkZfNFZ4QmdJS3VsNkpEekhXcU5jRDRFMDNJbFh0c3NDWmhiVDNyQ1ZYRnV2SkR1OUpiRm5KeDJhN2RRaDlQZ2hhSnJMN1VzQ1lpaTR6THJhekZHZWRndDRPX0xYRFNxOXlGVjE2eVpl?oc=5",
+     "date": 1798201046000
     }
    ],
    "error": ""
@@ -155,56 +155,7 @@
    "name": "ISL",
    "color": "#ff8a1f",
    "hasScores": true,
-   "matches": [
-    {
-     "id": "401925378",
-     "date": 1797948000000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "Indian Super League",
-     "teams": [
-      {
-       "name": "FC GOA",
-       "short": "FC Goa",
-       "score": "2",
-       "winner": true,
-       "home": true
-      },
-      {
-       "name": "Mohun Bagan Super Giant",
-       "short": "MBSG",
-       "score": "1",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401925379",
-     "date": 1797939000000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "Indian Super League",
-     "teams": [
-      {
-       "name": "Bengaluru FC",
-       "short": "BFC",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Punjab FC",
-       "short": "PFC",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    }
-   ],
+   "matches": [],
    "items": [],
    "error": ""
   },
@@ -250,28 +201,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Spider-Man: No Way Home is responsible for derailing Marvel’s multiverse",
-     "source": "Bam Smack Pow",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTQ3Q2FOWFZxSW82LXh0Q1lXSjdubkFyNzExUHZRRmVyX0xUalQzR0FOV2VyZDFkMkFvS2FkUXFHbl9aLTlvbUFnV2xGcV9hdUlLdnh1WWxyNUI3SnM4RXFBV09qVTlCNjRZX3FBYngzcWhTY0R0TDdVcUx5LW43QkFyMGhIVHlVaVZFbmRB?oc=5",
-     "date": 1798232400000
-    },
-    {
-     "title": "50 Years Ago, Marvel Ended One of Its Most Iconic Horror Series, But It's Monster Still Found His Way to the MCU",
+     "title": "Marvel’s Most Underrated Avengers Epic Could Be the MCU’s Next Big Thing",
      "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbDVQVEZvWTlpWTZZVWgtTXdqQ21TdjVCVnMxUldRdy16Vm1Id1RSN1VjdXFOR01uRExSeTlqUXRDQU1TS1BlUWlrZ3l4dU5rS3BMaXJpMy1ody1iejN1azJwSEROLVUzd1l2a1FuT2lJamwwcmFGc0JucHd2ODdwWnhuOGRBT0xhVGZBdF9Ydk4wNl8wQlYxRE9wTlZVNHRlY0VGem9YVk5NeDR6OVJQVlFFNHRhdFRKaFRLWVpTeTV4cTZHV0dCVFZ4aElDWkxJQUg4QlZhWFU1dFZnczZCcA?oc=5",
-     "date": 1798230960000
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHJNamk5T3JKQ21UZmR6aUhfVmFxQ0lsLUxBWGxQUjdhempEUk9RRWcwTzNRTzdpbjBOam1ULWIzaVlOdGx2Mlo1NVNCMThkV0Mtc0ZiSXE0VnlPN0FjVzRsYVpLRHZCY01PYllPeWF4U0U3bFlyd3RjSzA0QWJHUGRRSkpQTGY1ZVpYRTJScUl0MHZ2aEQwV3BuenpnbmlLN0tBdmhQT3lGZm5q?oc=5",
+     "date": 1798248058000
     },
     {
-     "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
-     "source": "Polygon.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcC1pXzlBY0Ytb2ZqcFJmWjlpOHhDa3BJMTNiaUtjT2ZsR0JqQ1hEWlZkbnhndmctNFoxd2xrY0VqcDF4a3ZudnZFb21ibFhUVzh3RV83OWFmUTR4YzJMU0djWFJJNktYUmhDQl9LdlVHdzMxNWVHa1pOTVZSdDlTcXNMUW85b28y?oc=5",
-     "date": 1798228817000
+     "title": "Marvel Studios Officially Explains Return of MCU Icon in 'Avengers: Secret Wars' After Cliffhanger",
+     "source": "MovieWeb",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1RlVVNDMzWUppaG5VRzZ1MUwyTzcyOTFJaGVaRXppRml5eWJjdkNqVzhQTUpoSXZqNmtQZERza1ZqU0RhZzhOWmRGaG9ZbENrQzZXY25hbHR0MHlSSjcxYllrSEIyNEhUaWZYMWpyamVKRUk?oc=5",
+     "date": 1798243200000
     },
     {
-     "title": "Marvel’s Secret Wars Tease Makes Live-Action Miles Morales & Spider-Gwen Much More Likely",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWtEUnZkeVR2Y1IxeW5hc2FtSENNc1pxSkRzVFhMa0Q3YTFHUndubTNKVEZMNjRxdmxIc2xvYjVWVnpQYWNaSjQxWFFCcFR1V2dDZS16Z2F2YllMd0FoekNFd0FzaU4xcjN0cVhmdzBvR2FzeFk4SUZ3M29UUWhfLVFyQnozMEQyVWcxd1dYendxODBjU1pyMWhIYlZkenJhZDJIMUJVWUlmU3dwZUpLTmtZb2ZiY09nT0VRaU9B?oc=5",
-     "date": 1798227737000
+     "title": "3 Avengers: Secret Wars' Most Powerful Characters After Doomsday Who Might Take Down Doctor Doom!",
+     "source": "Koimoi",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0YyOWVwTG5zRUdwVXViTmo0OUZMMmFmOGRsRXVUZXZDUnBoWlVjUjZBNVEwZ3V4X1VHUDJEbTlpelBwcDFpUXZ6MXpJSFZkZnQ4NVZjeVBlX2tIb3VJZjlwa3BzelluLVFjZW9uOC1oS1Rwbjd5cHVLMU12Q291ZV9rQUVUbzBHdDRqc0oxS0V5ZG94Vl9TczFzQXZwTVlHRjdjdF9sXzloUTdBaGo5MUplUVZwN0UzV2dZZHFNVUZEWXh1ZlZwV3BTaUVpZw?oc=5",
+     "date": 1798240912000
+    },
+    {
+     "title": "Marvel's Kevin Feige Officially Confirms the MCU’s Next Full “Reset”",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xSE1EYmJLWjBkWmRPempHUFBkME1tNUxCQmp3NHF5YTRtNG9ZUmhRT1RxYXZrSmlBZTM4QTQ3RnZEMlNJSmxCb29XVERvZ093ZU5uUmlpZWxkUXVRZnA5MHJ1dlRjYkU?oc=5",
+     "date": 1798240318000
     }
    ],
    "error": ""
