@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798249349875,
+ "updatedAt": 1798273758997,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2019",
+     "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fVUpFSlR2WTNGYndGQnFncmJqRVN5SW50UlhQV1lhMWxXcUF0VlI1dFI4YTBKYnFKR3hwMHFiSTlJeHJiaEg2QVNxUk5HZWRyVFhKb25feTBndTNKQkFYaW8xdDRIWXVKTzFYSWhRTmNkXzA?oc=5",
-     "date": 1798201919000
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
+     "date": 1798267063000
     },
     {
-     "title": "Gujarat Titans Squad - Auction Tracker IPL 2025",
+     "title": "Chennai Super Kings Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6RHNFTkZfNFZ4QmdJS3VsNkpEekhXcU5jRDRFMDNJbFh0c3NDWmhiVDNyQ1ZYRnV2SkR1OUpiRm5KeDJhN2RRaDlQZ2hhSnJMN1VzQ1lpaTR6THJhekZHZWRndDRPX0xYRFNxOXlGVjE2eVpl?oc=5",
-     "date": 1798201046000
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfWmppNVJubzNzS1hEUDBFQXVkTmE5TDNWTVVtSkkyR1I1QU5oZmI2aldMU2lKaWctVVlWYldIb0E3S1pYdlRtNUpneE5PUURCYXMwTEhEZzltQURrNDhoeEZXUGY2OVkxamNrVTZkbEZ4Tzg?oc=5",
+     "date": 1798266985000
     }
    ],
    "error": ""
@@ -88,24 +88,24 @@
    "hasScores": true,
    "matches": [
     {
-     "id": "1529239",
-     "date": 1798119000000,
-     "state": "post",
-     "status": "Final",
-     "title": "2nd T20I (N), Sri Lanka tour of India at Cuttack, Dec 24 2026 · Sri Lanka tour of India 2026/27",
+     "id": "1529240",
+     "date": 1798378200000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "3rd T20I (N), Sri Lanka tour of India at Pune, Dec 27 2026 · Sri Lanka tour of India 2026/27",
      "league": "Sri Lanka tour of India 2026/27",
      "teams": [
       {
        "name": "India",
        "short": "IND",
-       "score": "191/8",
+       "score": "",
        "winner": false,
        "home": true
       },
       {
        "name": "Sri Lanka",
        "short": "SL",
-       "score": "161/7 (20 ov, target 192)",
+       "score": "",
        "winner": false,
        "home": false
       }
@@ -114,16 +114,16 @@
    ],
    "items": [
     {
-     "title": "India Men Qualify for LA 2028 Olympics Cricket – Blue Brigade Head to Los Angeles",
-     "source": "Pragativadi",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRWEZ4UElvTjdwRHB4MDdkd1k2blpla2NaeENGYldIYkdvNnJmTlBLdXBPOXBucHExRGFGUHpTTVVwZF9zTG9tcUw3SFQ2QmJEZ2RZWTdMOGRkVFU0M1ByQjdiTTlvYUx3MFdnd3pWOVlMaVMyM2xLc1dzUWlfUQ?oc=5",
-     "date": 1798222666000
+     "title": "Virat Kohli dropped! Surprising all-time India Test XI revealed",
+     "source": "Cricket Addictor",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHVoVTZZTGdFb20yQnJkTzBVcnR2RHJMbHhDVWlNVXhUc1lval9uZjE4RlFLdnQ0d1c2TTJlY3RyRkZPQm9EREtTLVB2eUNDSXY5UXFoU3Z0TXZvSVJUbEo1eFV6YV9sdVlpQ0U3NjF3M3kyMDBGREJ4Mjd2RTlEZ1JuT1lrQWg2X2EyRnNlZzFsLVdORG9XaTA1bGtpTkMtUEVnOEQ5c29HcHRzbFo5ZQ?oc=5",
+     "date": 1798272125000
     },
     {
-     "title": "Tamim Iqbal breaks silence on whether India will tour Bangladesh for U-19 Women's T20 World Cup",
+     "title": "Ricky Ponting wants Australia to unleash Cameron Green as opener in India for BGT 2027",
      "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHU0MDgtNDlkYlh2Q2lHUUs4RzlSUUF4eThud09VWW1RYS01WVpiVWFHVGk1ZWZIbWhUOWdMRmFPRjhGR2lSRDl3TUh1TWNHdVYxcjBhSmlHTXFCaFBrd3B2VzZoRkl0c29jODlHd3lWVDdMVlZVV0o1VTB6MUhnNVFXd1BNQ0I1MXpHQWNJNXFmMk5ibEJubGVfazVsSDE3cGRoN3FlX01TazBJNWdXM3VmYjN5eWdQX05GeGNJak1ySlRBRVV0cDMwN0ZLd0c0V0otLThXcVdoM2c?oc=5",
-     "date": 1798221843000
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM1RYeVg5M3FMOG9qbmthYkI0WGJIbGg0YlZHeUJYRTBrSnpZRERKMUhtSE9LZnNNU3dyQUdjNzg5X203YW5aazFPQ3JvM2x6aGJVMGFPb2NBMGhLWnVmaTJHZkYwa25pMG85b3I3OVZEQXhpX2gzYXN6eHU1X0ppczJ2MlFRYTZhS2k3OXRRYU1XOUVkZV93SXM3XzJpTV9Hd2Z3bW9xeUdhMF9NWUJNaG5Ja1pzYUNOaFlXajc4RVdvamhXbmRsNVZqT3hxOEdE?oc=5",
+     "date": 1798270340000
     }
    ],
    "error": ""
@@ -167,28 +167,28 @@
    "matches": [],
    "items": [
     {
-     "title": "After John Stirling's Death, Francesca Finds Love Again; Bridgerton Season 5 Announces Release Date",
-     "source": "The Daily Jagran",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3F1dmN1bm9HbXRDV3o5QTZZY1VhUXpRV2F0M3pjNHM2anMxRXJUYmFBanV4dEZmRXRyTHAxQWwzc3FkUHRQMnotckJGUnppamltZW1sREZyQ3NScXp5ZDNTQ0xUaFhJcFBFU3p6a1RuM3plLW4zLTBxc1RNaThaSlVSZWZpWWk0QlFLWkRsNENHczlKdDlUYjc4MXNqSTdsUjBjRU4tbGJtdmRjWFRZZlAxa3V0ZUJlV1NhV2ZCZkZJS1J5SHl2aGh6T1dHZWlhY3hDYks2THQ3aXVUS0HSAeQBQVVfeXFMTjZoRTRkSnJBR1FZRk9GTEhaWVR6MDFJdmxteHFKSk1NUWlNOHEyN29QOHNwT1ZqME9MQlRxM0lvVjVCZmphTU9qaDNlS3FkbmdfQkVpUEN1T084N2lSWE0zT0pIWjY2SER3UU9qNTd0Tm50VzZxYmdSMUY5SXhLdDF5Y2V0eFRzNXNCeS1rcEVDSDVEcVJLSEpyQl9FOXFNckIwNjF0ZG5JcmJLNDFPNVpqTmg0a3JWX2x0a2FlUTZWZ3N5MzdXSkNtY3c3YTlxdzFlVVdxaVhHbTNOZVRMMUlWbHlO?oc=5",
-     "date": 1798220340000
+     "title": "Bridgerton Season 5: Netflix Announces Release Date As Francesca And Michaela's Romance Takes Centre Stage",
+     "source": "Outlook India",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0QtVi15QVNEdXJOM2hVN1I0VnhNVDJFa2RLNktrd25DQzNRempNeEtQMUpzUUVxc0NhendCVmlEZUtBUV9TLUJraHRzczdubnRzbUZ0dVNaclNPTVI4U0Q2VGt3Ym1nSkhKdXdGeGFuMDZVMzVwVEY5MUo5dnhtMWtFZEU5T1V4dVFySU8tajBCTktNZ0Z6U1dfTjA4YjUwR3ZuRGhuQUtZMXh5Z0RnLVFNelJ3TU0wSDhjTmxJeE1TRFV3RTFPXzhxZ1ZydTVuWEh0MU9KX01wVWpEOTNaSG93dUpBaXoyejVScm5DaUVSZjDSAYACQVVfeXFMTS0xVldXaGxxX01GeHRqSVFhSkxjYXpmTHlvb0I0SXdydWJQelBPLURJSVZvT2RLV1RUZjYyZ1AxRldQbzRCZ0xvdVFvTTJUNDZQU1dFSzVFakpfQW85ZF9vdGVPSHpSZWE3RUhudC1WaVdYQjVvV29Gd2xTRjluYzVlbFl2bEZjRlYwd0NMajF1V3N4MHRMY3dCanVyQjRSa3VHTXpOclJNQlhOQUEzYWZMaXktcGF2X21PX0duQmtUUUNqTzdxb2tHczQwWDZNVXVSTUI3UTh2NG1GTUpjb2VQVmQ0b09JMUN0Vk5YRXh2Q3lMbzZTY2RJUUpwV1BCNg?oc=5",
+     "date": 1798269232000
     },
     {
-     "title": "Bridgerton Season 5 release date out: Francesca-Michaela romance takes centre stage",
-     "source": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEptaUVJZ0tVUHVyNWhDVk8tNld2NktpUjZzbURvUWJNSFpvZzk0cVBXQlJTUmMxNl9fRWdzd0tEMi1qSDRUNjNWeWxHWU00OEJZZVFBMW1ERHg3djc1M29GZlVTUWpFaXBOX3duR19FaTRzeGRicm1EdHNpUUlHak9sQ2NBbkpxbncxVk9LbHp0VktHeV9FVFVPV0xRd2tkZEUyVGRHZ2ROU2Y4aENqeUJRN0pjUXo4OGk4d3h6bnFDWGxZRHlF0gHMAUFVX3lxTE9hT0Q5T09ZVFkxZ2dZckF1bl9JdEplWF9DTHRSRHYxMEdpQmduQUxpdmU2aG53THJDYnlfd3V1NTNuM1dqbUdmR3BLaVFnNE5DWndQMFJ2TnZCQzE2QUFDNHVkNUpmUW5fSktmYjhHY0xIbzdJZWd5a2NrVXU4d2hpVk9SMmg5Ni1oR1BWR2prOFNxcGR6VVd3OFpnenVqMHhFVjI0T0ZZVEI0SUQyZlltVjE4emEzTER3aW0wVFI4VnNvcGo1QURaLTZXMg?oc=5",
-     "date": 1798209759000
+     "title": "9 Best OTT Shows And Movies To Watch Tonight On Netflix, JioHotstar, SonyLIV And More",
+     "source": "Esquire India",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUk9vRXNWNFJUSVc3RGhrem16QWJrdXVRRVZ5TDVWM2dKbl84ZzhfZXVRX2UtUmEwd3BlMms1VmN0M2RrRklZcGFOVWRybm1CUjk4NUk5T3FEU3FVaDh4NFVDcG9sTFBCR0MzN2Z6bnUtdXc4LUVFX3NMU2ZlUVNqclhIWXVtZ3E5Z0R5RjlrMmFud1plNVIxN2dQamZSYlctUnhLMl9QLVROVUUtNXNwdmtZT1RwcWc4U3FMNFE1TDF0aTY1Ry1jWVZLMlFocWNpRmhxV2hselYwRTDSAegBQVVfeXFMUDM0U0R0SzhsRFVoYmNkd200ZFgzeGdONkNaOFhtTHpmV3RmR1djclc1a0xEMjVjY09zdDZadUJCWVpXRWk5VmVtOUJ3V2ZzRVVYaDFhNzItczhyODFsNjV5QTdpeWVlOXB5TUN2SE1jdlFGUzg0WlROemNPeG5Na1o2VjFwTjhORjVXOHItamZ2d0tGNWRsQklheURRWHRxdEhrMGxVcml3cm84TGVtcmgxY016LVVyb215V3RzVFU2REcybmJlLWtEQmdQS2lDdTVCM0MzSld1VU5IbVFicVNIUlFlTlpiOQ?oc=5",
+     "date": 1798268878000
     },
     {
-     "title": "Hail Mary Tops Netflix India Within Hours of OTT Release, Secures No. 1 Position on Christmas Day",
-     "source": "Kerala TV",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JcUUxZ09EcUZ2OW92ZE5TWTFaeHVvNjRhWnhfdVhXejlIaFMxX3ZmbDhWdWhybWpOdEtEQk9LamVEeUF1X094T2FwVGlrT0o2WGhPX1ptODQzblJHMURIUlBZZ05qdTRLSWJnLWR0TdIBdEFVX3lxTE9KMGZyaDUxR080OTZwR08zSlNBcHhJX1lJLWJhRldGYThITlNxN3lCZlFac3UySFBTUENLMXRiUUxiWm5RaU5yZzZUSnJIRUdYTll4Xy1GNzRTbFVNSGJ3S2FVSS1Qc3F6R2cxZVd1SnROQ3Jk?oc=5",
-     "date": 1798205723000
+     "title": "Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV",
+     "source": "Esquire India",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWRPN2k5aDFBbFhZUE1sRUNFR0ZHRXd0T2MzZFg1RFZIN0k5Z1R5M1luQkdJUGEzQTQwcDJGcndPYnRudDRFMXhzMkRlaGtOSzBlc1dMLXhRekJ4UzJ0WlktZmJETUhjNU5sV3BJNWdHN0x3VnlUZHVJb2FhdWE2U19xMnJxeWpLLU1yaWs3TGphODlUbEotVEV2SjBYMjdvVy1wYUo3SXF6TV9HZDFqOHVKN2M5Tk5QcmFWT1ZUNUp6SjJIQUxkR0lkZVhHbDFLeW9zWC1PRjAtUGJhVHR1NXdyQzg2dkNRSzlLMWcwdmdYc1I40gGCAkFVX3lxTE5iSnFmMW5hcm1sX0k2cVNKMTZSbnlMel95cnZtaEx2OFhLcjVOU0FuQjI4UF9CbV9hN05vWFNmWjk2ekxBTUJRS2pDVGNDdjdCdGxWaXBiREQ0Szc3QklHakh3Mms0NFBQNFh5SDlMNUd5NkRFcWNpcnRvYkozNGVuSmRaanJicnVXM2JxNF9PaUNjQ3g3cEZqX3NPVVRlNUVVTElZWkZuQW16aDdOM05GZXFDaFFBQ2t2M0tCZl9oWjEyOUtNYUtpb0N1eURSZ2VYOXFEdk1YY21pWmZVeldBRlRwUkJuYlpIS3d1bGhvNTFiMjc1TlZDRTFnWkk0X0M4QQ?oc=5",
+     "date": 1798264146000
     },
     {
-     "title": "New Kannada OTT Release Movies 2026: Latest Kannada Movies & Web Series Streaming Online",
+     "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1F3TWdqdFI1MGU5YWVrY2lpSWxMcHRkVm0xc1lsNDdoWmc5NVdRUmRmSGtEOThRMWl5N0xla09EUV9UNTY0VVhyRjNpaFJEOWJrVHRnNThEeVRPOUUxd2NLQTRkeGJTZGxEbGVPQTVwZ3k3ajNucmdLTURFTkF1anotdE9TSU5yXzNVNnpVVEJYamVYY2hzYzEzaUd6SkZrR1hZdXZleXpjT01TUjhyZFlpOFZWWjVnMVZuZzJpQWIxeFB3dklTLXFzTHJjZHZ3bWpja2pB?oc=5",
-     "date": 1798204695000
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
+     "date": 1798260419000
     }
    ],
    "error": ""
@@ -201,28 +201,28 @@
    "matches": [],
    "items": [
     {
+     "title": "Chris Hemsworth Thanks MCU Fans After Thor’s Avengers: Doomsday Ending",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ncVVuRkxNeDJGbndINWVobGRtVkZfODA0RzVTSGpOcE5yNlVqd3RfdmhueVF6THZSdkhKVTJSS0UyQUZkeWJ2VVFIaEJFclVtV1JKZF93djZOa1ZqNkJlbzFfX0x4ZVU?oc=5",
+     "date": 1798263668000
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Hits $519.7M Domestic After Stellar $24.7M Christmas Eve",
+     "source": "Murphy's Multiverse",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTREMmF0UGJLWW5KMWZ1QzNpWTRiRHpxSVptZjB1TmxCZVhXcmNGdnpxSFBrdFFlS3JGbUh0SEx3UHJEeE8yMUFWckVwSHVFQTNkNjhQQl85Y25IamQ0UHBhVDFVRmFlcTFQU0RHYW91dkRhbG5TRXRLTUp3VWtVSGhtTExWT2R6OVZhOGpPQzQ2b0R6OUZuRjBPT3BOQWs?oc=5",
+     "date": 1798258050000
+    },
+    {
+     "title": "This Forgotten X-Man Is Perfect for the Team, But the MCU Can Never Adapt Him",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazd0ZHE4QjBmNVotWk0zUzZVWVpjSU5rMFV2MFlxZ3dEb0RSQ014MDhLV2VGeDdhYmxsZ0FYMks3OURtMmt4YUFzb2psSnBFN2pEUjhBV2Jpb2Q4bGxFRmJqTW5aWjFIeVZ0eFFscG1wTTlNOTdPQVpaVUZpdUVXdGRJTXI4X2I0ZGxVbmhKZGJETk93QXpaeUl4ZGN6YmlLMUhCaEYxNVN0b0VIMVFxUU1pOGE?oc=5",
+     "date": 1798254540000
+    },
+    {
      "title": "Marvel’s Most Underrated Avengers Epic Could Be the MCU’s Next Big Thing",
      "source": "ComicBook.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHJNamk5T3JKQ21UZmR6aUhfVmFxQ0lsLUxBWGxQUjdhempEUk9RRWcwTzNRTzdpbjBOam1ULWIzaVlOdGx2Mlo1NVNCMThkV0Mtc0ZiSXE0VnlPN0FjVzRsYVpLRHZCY01PYllPeWF4U0U3bFlyd3RjSzA0QWJHUGRRSkpQTGY1ZVpYRTJScUl0MHZ2aEQwV3BuenpnbmlLN0tBdmhQT3lGZm5q?oc=5",
      "date": 1798248058000
-    },
-    {
-     "title": "Marvel Studios Officially Explains Return of MCU Icon in 'Avengers: Secret Wars' After Cliffhanger",
-     "source": "MovieWeb",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1RlVVNDMzWUppaG5VRzZ1MUwyTzcyOTFJaGVaRXppRml5eWJjdkNqVzhQTUpoSXZqNmtQZERza1ZqU0RhZzhOWmRGaG9ZbENrQzZXY25hbHR0MHlSSjcxYllrSEIyNEhUaWZYMWpyamVKRUk?oc=5",
-     "date": 1798243200000
-    },
-    {
-     "title": "3 Avengers: Secret Wars' Most Powerful Characters After Doomsday Who Might Take Down Doctor Doom!",
-     "source": "Koimoi",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0YyOWVwTG5zRUdwVXViTmo0OUZMMmFmOGRsRXVUZXZDUnBoWlVjUjZBNVEwZ3V4X1VHUDJEbTlpelBwcDFpUXZ6MXpJSFZkZnQ4NVZjeVBlX2tIb3VJZjlwa3BzelluLVFjZW9uOC1oS1Rwbjd5cHVLMU12Q291ZV9rQUVUbzBHdDRqc0oxS0V5ZG94Vl9TczFzQXZwTVlHRjdjdF9sXzloUTdBaGo5MUplUVZwN0UzV2dZZHFNVUZEWXh1ZlZwV3BTaUVpZw?oc=5",
-     "date": 1798240912000
-    },
-    {
-     "title": "Marvel's Kevin Feige Officially Confirms the MCU’s Next Full “Reset”",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xSE1EYmJLWjBkWmRPempHUFBkME1tNUxCQmp3NHF5YTRtNG9ZUmhRT1RxYXZrSmlBZTM4QTQ3RnZEMlNJSmxCb29XVERvZ093ZU5uUmlpZWxkUXVRZnA5MHJ1dlRjYkU?oc=5",
-     "date": 1798240318000
     }
    ],
    "error": ""
