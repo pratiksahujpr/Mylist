@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798327859835,
+ "updatedAt": 1798349096077,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
+     "title": "Should IPL shrink? It needs a football-style reset",
+     "source": "ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00OUpjV3RDNkM2b2M1dmxoRnJKOGxnYjBxQW90M2traEk0NnZ4Q1ZxOUpfNjEyX2x3dlFtTktNZ3IyTWExTFVVSDd0dDFzTEtRNlJQdG5OTlNaM3h5VHFnTWFFcDNwb0phcUpfVW9ORTFyZlJiUVFvctIBfkFVX3lxTE1BZ21vN1hFTUppR2hldkItMUp6N2UyT0liM1o2dE1VSU8tWkx1X2Z2WnVrVDJwN0lEa2ItMnJsbk00X1JBcG83MkF0VzZXdFF6cHRGLXlZNGdoUTN3MzdVdVF6ZzBBMU55OVFubHZjYWhHWU16ZWpMQnB1SzZyUQ?oc=5",
+     "date": 1798345312000
+    },
+    {
      "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2025",
      "source": "Cricbuzz",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Scm5BMVpHeTBuYzJBX3g1SFVHdTEwRmt6UjBkOTlPbDhZUUZYbXpBXzFxTDJmWEc2TENKd2VrV1poeUJ2MHRBM2ZOcUhtcHI2M1RDUGEzaWZLT2w5ZGRxaGI5MEZRZFpIb2RaMHh0OXAzSkE?oc=5",
      "date": 1798312272000
-    },
-    {
-     "title": "Chennai Super Kings Squad - Auction Tracker IPL 2025",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfWmppNVJubzNzS1hEUDBFQXVkTmE5TDNWTVVtSkkyR1I1QU5oZmI2aldMU2lKaWctVVlWYldIb0E3S1pYdlRtNUpneE5PUURCYXMwTEhEZzltQURrNDhoeEZXUGY2OVkxamNrVTZkbEZ4Tzg?oc=5",
-     "date": 1798310950000
     }
    ],
    "error": ""
@@ -210,16 +210,16 @@
    ],
    "items": [
     {
-     "title": "3rd T20I",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHJ1VUVaTGJaYWU1NzJvM3Z4SlpIeFBjZE15SUNHQjF1c185LWt5QUlRWUZyOGNFSHllZHJpZjdJNlBaYUE2SUkzdWFmS3ktMDNqeVd1T0x6Z0FRWk1pcDRDbWpPdUpHUFROR1ZkY1lJYWxuck8zRmxNc1RabkRMcy1xbUlwaHR6MjJ2WGNtX2xIdWFRbXpTdHZJVnJEcEdmSXhWbXczajIzS1dFaTA2OXRCMVZzaHRjRUZiVVJDV0cwVnZWSUpucFRWeDNzOUxGcHRVb1JqTE5hZjVJSU1vdVZsNTNGODdveWVLNTNjTDdwNmhHYUZmVjdLTDJqa0phWkpKZkQ1NVNZV2pqYjJQZGlCRktrczNMbHJMQ05WMm1QbXhDczlJR05TRzhnVE50cGc?oc=5",
-     "date": 1798309585000
+     "title": "'You're going to harm the team': Kapil Dev's blunt warning amid Gautam Gambhir controversy",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPend3NWNmSUJkRVpHNEJ4STAtMWF4bUN6b3pNUFRJaS1Ud0JQRE1GT1FOVUFER2ZpQ19RcXpmYnJWZ2x6OGNORGRGb1dIa1A1MjJZOHZpRl9TMUdLRnQ1eUpqOHcyTVF5QlBJcW90LTNqZmNHSzJvR3Z0d0MzU0ZMR3BscVh2TnhkdDgyQXFsZTlNYnlhQVNyYnhyYXh4MXNaTmtOdW5LVHZ3RUpmcXIxZWFlSV94Tmo4dzZ6b3pTLTJNRXlHeXViRWM4OFV5RXBNcHhOSEtJN0RTWnRhUnh5VXRXMzg4cXVodUlQUlltdmxwSjA5MUprYmxOQdIBgAJBVV95cUxOcnBCcjV2ZV9fNUEyd1Bqc2FlWHhya21jV2JlRFNwVkRoTEVpajlTa004VE5Dcy12NlU5TEJ4VjVFOHdMby1yWlV2R1dmOWt1RkZ6MGJsWFBFUnN0dU5HREhtbVNBOHdZUm5WSkNKRWVHV2o5NjF3RGlJTUxjVEtmSHo1djNpX0hPZlg1eFlWVy0tMWJqcktJQ0oxWTRGNmFxT3VkNlpSdENORlRwWUpaTEZZS3JKUml3OWVVQW5aQ0l2SGRDZHdrMEZXOC1ZLW9ycDR6RUh3emkyWGV3d1plZUNCLUwyUlA3RXlRNGhYUXJ1LXJHTzU2NjFzbVR1X1dT?oc=5",
+     "date": 1798347060000
     },
     {
-     "title": "Why Was India Women’s Team Felicitated at India House in Johannesburg?",
-     "source": "Female Cricket",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFBPUXFGUldXZlpOMlMxdTZUM1hxaTlnaVJxekIzQThLbE1McFNWUW0zdVpBU0E1c0xjelNUYVBSWmI5Z2l1YlhpZ2NveTFncjlBUVp6M2c5VGFHZjYwSHozSlhqaGxZdXNKQWNyY2ttZUZqMmQza2hER0MyalNpSkNiR3c1a2xYUkJaX2UtOWRNY0pXWlJRSlJES3hXR1o3M3pTaXlySWgxUG5pSHNPZ3hJOFBLb1JfVlA5YUo1aGRoTEU?oc=5",
-     "date": 1798303892000
+     "title": "Aakash Chopra picks India's probable playing XI for IND vs SL 2026 3rd T20I; makes multiple changes",
+     "source": "Sportskeeda",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY1d1VE5EWTZleWJ3QjM5OTM4NjZHb0lVZHJiaVlkMWotajBjVUR3ZXdMYUYzZUt1d29sclNPcmcybzkwOURVbFUtc1pMZkxheUF4ZUttWVUzRWJ0em5HRnFCVjA2VkZkT0tFYXlFLXdYQ1ljR2lRNEdwaEsyVzdveUg0YThwV1ZySHFOYTMyZDdiakRPMnJUUUpqY1c5ekctQWxPTE9BOFNRY2hfS2xxRDV5YzMzVm5iekdvc2ZBRjNCVEFMRTVEYVc2WWxZUFV4?oc=5",
+     "date": 1798345093000
     }
    ],
    "error": ""
@@ -266,25 +266,25 @@
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798303808000
+     "date": 1798336422000
     },
     {
      "title": "New Hindi series releasing on OTT from December 28, 2026 to January 3, 2027",
      "source": "Lifestyle Asia Hong Kong",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWDBoUGhNXzcxbDNIbDYzbUJieHFiRkdpdTl2VjZUaHlUdTl3c3RUaFRIa0pURnp3Rm9vYk41ZWUxOTJQYXVreVRKX1RPdUo5SDN6RDNYQ3VYeDNsbU96SFRScUl1Z2pKZjhubXVkREZ4WUJSS1o2X1lnRGRyWUhZMTNlVFZ1ekFRc054TnYyLXFVdUFWSlV2LVgwUXY1OEJxV294a1RidGNCRFVKWW5ueXU4OTRYZ0s2OGNPVGF0NC1VN0lhQ2pRU0NfalZqNnpUd3RPV3lZbXNNUkJjX1poeERwU1F6N1JiaDFjaHFB0gHzAUFVX3lxTE4zX1lGZFJCb2JRZFdWN2sxSlh5cUJzVlViaThHeEVfUUl1TXVzazZjWGFGWDlKYjItcnVVWVo0b243SURWWURXV05qS0RPczkzck1DNXlHeHVLdm80VmNMREV1MUttRVJLSU5NQWltNEhUMlk4ckdnNzJDWGJJTlhDZFZ1SUoxa2phWkhYc015WlcxcDh1LWpaeXpUWlVaX09CazUwMkJwb1kzTzBzaEJkV0ZLQU44bDJ5SC1MaGpqZ0Z6RXlBZExiU2dRdGwtc0NBeXUxMl9tSnZLdWVSN2JzNG83cTE5d2ZnaXNqU3hBWkg0OA?oc=5",
-     "date": 1798281274000
+     "date": 1798290756000
+    },
+    {
+     "title": "Netflix Shows Returning in 2027: Bridgerton, Wednesday, One Piece and More",
+     "source": "TechnoSports Media Group",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LcldfN1c4QXRGemNpZmNzbDV1c3g4TkxaUF9faEFncmN5QTdUb0x6MmVpa05rd2dILWd5SzRFS1VVc2c4R0licFNhazdlT0daRy03Vjl3WS1tOGxPTmtzcnY1R0M?oc=5",
+     "date": 1798280361000
     },
     {
      "title": "Bridgerton Season 5 Release Date India, OTT: Francesca, Michaela’s Love Story Will Unveil All At Once",
      "source": "Mashable India",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTmk2X2J2Ulltc0tvV2pZS3JZMTZOQ0RKeFhfVUtWRS15ZVcteEJWUjRsYXBmam9UcTB4YXJWb2NQbVlxQXNvSkJUV3pybWkxOTI0UE9VY0cxb1N1MXdNdEtMV1UxNjBveWVrTjBFNmhpSnN2WWhkQUpUSF9MNGw5QjU3T1l3MGhsc2ZiNDJ0aENLSjdTVUYzRUYwNFpEY0lSNXFxSXhST0FZd1RfWjZWTmdacEZoemhOcExHT210RmQtNkRLNDdxMXg0VFQ0Zmc5X29mQTJvbVBIUQ?oc=5",
      "date": 1798274563000
-    },
-    {
-     "title": "Bridgerton Season 5: Netflix Announces Release Date As Francesca And Michaela's Romance Takes Centre Stage",
-     "source": "Outlook India",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0QtVi15QVNEdXJOM2hVN1I0VnhNVDJFa2RLNktrd25DQzNRempNeEtQMUpzUUVxc0NhendCVmlEZUtBUV9TLUJraHRzczdubnRzbUZ0dVNaclNPTVI4U0Q2VGt3Ym1nSkhKdXdGeGFuMDZVMzVwVEY5MUo5dnhtMWtFZEU5T1V4dVFySU8tajBCTktNZ0Z6U1dfTjA4YjUwR3ZuRGhuQUtZMXh5Z0RnLVFNelJ3TU0wSDhjTmxJeE1TRFV3RTFPXzhxZ1ZydTVuWEh0MU9KX01wVWpEOTNaSG93dUpBaXoyejVScm5DaUVSZjDSAYACQVVfeXFMTS0xVldXaGxxX01GeHRqSVFhSkxjYXpmTHlvb0I0SXdydWJQelBPLURJSVZvT2RLV1RUZjYyZ1AxRldQbzRCZ0xvdVFvTTJUNDZQU1dFSzVFakpfQW85ZF9vdGVPSHpSZWE3RUhudC1WaVdYQjVvV29Gd2xTRjluYzVlbFl2bEZjRlYwd0NMajF1V3N4MHRMY3dCanVyQjRSa3VHTXpOclJNQlhOQUEzYWZMaXktcGF2X21PX0duQmtUUUNqTzdxb2tHczQwWDZNVXVSTUI3UTh2NG1GTUpjb2VQVmQ0b09JMUN0Vk5YRXh2Q3lMbzZTY2RJUUpwV1BCNg?oc=5",
-     "date": 1798269232000
     }
    ],
    "error": ""
@@ -297,28 +297,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Marvel Studios Has Finally Revealed Deadpool, Wolverine, & Green Goblin Gliders in New Doomsday Marketing",
+     "title": "Andrew Garfield Addresses Secret Wars Speculation & Which MCU Character He Wants to Join On Screen",
      "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOelJja0JSNW9ZTE95eS1VRWFvR2dXWWtDQlE1RFFnMWJrOUJKZFBPRWZleC0xTEdDcnJLNnVTTG5JMGNvY29nRDBKQzZuUzZydGJydmxRNHZmZXM1NEc2UE0xZGhfWkM4N1JwRnNlaDJoUzcteTcxRjlDejNuc3JZQWx1WVNlSlpaVENwbHByeUhXQlFrSlFGdmhaRGd5Y290cUl3LWV0Zk42OWJNSmtnbTJfd01Xb1NBUERzdkxtU2pSRTVEVmpidjQzb3VmdHp4MFE?oc=5",
-     "date": 1798326641000
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1VFREFHYVN2UmlhZU1tZGY0QmdvUkZZTDdQWHNrSU50bG9GLS10M0FLd2xWR21KY3pXSTExWGdEQ0JoTnR1M3hfeWFOSks5SEsxcWExMmxjZ2doTm1DSTZyN3ZHbkpzQVJVMnRxRFRuSm1YemVjSDEtYndYLUFDZ3pxVXp0RElJMkExcHcyWWQxUE45YkJWbEQ3bm9KZ2lmVlBHRVRBSzNkR2loRlFBd0hGSEhzcHBHWmV5cEQ5c21VTk13RDlPcW8yZw?oc=5",
+     "date": 1798346248000
+    },
+    {
+     "title": "From Battleworld to Valhalla: The Location of Every MCU Character After Doomsday Based On Marvel’s Own Accounts",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2NiRGc5eW5CNEhqS1dBMlR5SmZlcDFxUEtMNi1PYjJpUzBpZmI0WHQ0TFVWYThVTzN0ZDFPd09KREFweVI5YU1RTXRzUC1wbi02ejNIc3F1WE9tRDZfRXljc1VlVktjeUVIY0NrUXotd0lGVzBvbVZYNXA0TWlfbjlWX040ampBZW1hMTNlR2hmZ3c5dmhrQ1dkYU10NUJOZ2duc2JpNktYeEtBM0pfeUdYanUzT3dkWFZCMjlQRW02TUZWbF9XM1ZuN0lyeHZabUdrdy16bGZBVWR4c0dycw?oc=5",
+     "date": 1798344106000
     },
     {
      "title": "Avengers: Secret Wars Must Fix the MCU's Biggest Problem After Doomsday",
      "source": "Comic Book Resources",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRlRmlMZUloeFFNeGFuZDVpa1diTlNNQ2JQaHBpNVV2aG1URHpZQk9QZF9qcms3OGo4VHB1WnY0VzZONUxIRUpmMnNrUVA2S3Etcl9FN1VTMlh1WnY2YlI1ZUVkOGdxUWEtS1d3WWd0VGdROFhnSGUzMkpiRldlV2xtaWI?oc=5",
-     "date": 1798326511000
+     "date": 1798344012000
     },
     {
-     "title": "6 X-Men Heroes Who Can Get Their First Live-Action Appearance In The MCU",
-     "source": "ScreenRant",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdkEzaDJqOTNXNndRMDVrWm1OcVFQdXNQN0w0eFJVRXJfWEo0M3VFb3l0UWNJX1Z4ZHVUT0ozMk5UQVFWbDBRaUdpWGdSVEItUWNlUXg1TjFUMS1qMEYxbzBlSDNHWlBlOWFjeVpkTXNUcW1OS3dJN2Rn?oc=5",
-     "date": 1798318517000
-    },
-    {
-     "title": "5 Most Expensive Marvel Villain Costumes Of All Time - From Green Goblin To Doctor Doom!",
-     "source": "Koimoi",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNFIyQjRBdVBlYUJiUHJiSWpfSWVVRE44dUREUWdGM21DOU44WXhuczlrZF9QemhxTUdtekhNZ0FJSXp2cTN0ekZ5RGFIdGNZUE9vaUxDTkhGZENEVEdRMVVnbTZLSlpBQWpJTjBNQkY5YnE0cXduSEdWeUZEcXdySllleU15Sk9oVFRKUERBQVo4MWxvLVM5MW1VQzJMUXdnUzd5UlBWaWs5Yi04R095dGZ2b1RqWV9ZdGx6cGdsSk16R0xrOVE?oc=5",
-     "date": 1798315890000
+     "title": "Vincent D’Onofrio’s Latest Kingpin Update Paints a Grim Picture If You’re Hoping to See Fisk In A MCU Movie",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc29HY29FSW1CazVsTEdOekt5MFRaQjRNME1LWlBWb21mR3BtR1RlNVhZZFo0VFhyY1JjVjlsZjBvamZyUzVBT1g1aGhPaEIzS1ZERlp2MGhFdW9ZRXVQVWZ2LU02SzlRbGtKNkE1OW9CaGhoNUpES21Kc2NzR1NTLUU1ZlJ0QTU5RGVzVlM4amJ3ekJpMEt1Y1pwNF81NTVSYlRfZXF0WVhaU1pDQm9TWFZHMEdTekdKOW9kOF9aYjI0SkllZGpKel95UVVNbWxGSDNoZEtURmM?oc=5",
+     "date": 1798340831000
     }
    ],
    "error": ""
