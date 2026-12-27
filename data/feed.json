@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798372770715,
+ "updatedAt": 1798394363204,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Lucknow Super Giants Squad - Auction Tracker IPL 2027",
+     "title": "Delhi Capitals Squad - Auction Tracker IPL 2027",
      "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XS2J2VEpaNWJLSEljR2lybEhnNTBKcFJJNWpZcW5KWHlES0ttQzU3Um1wM2dQMzBfNU5yMWVYRi1LQ2dyanQxRVNYX2M3M3c1bk5sem9Ob0ZxdU5SejZPQjZYMWFicjNTX1ByVU10RkF3c3Vy?oc=5",
-     "date": 1798368290000
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CYXM4RU15YzBRSzY1N081dU1haWoyWEJNTUFvUVRaT3lSOVFOOTlqaFdZZmxmX3BsVmFiVU5fMUJOZ3RsSzFCVndudXR0QmJybU9xQWlxbVBlNG5IY2dIQTBGM1JDNlZBR1JiOEJYWjhWbVk?oc=5",
+     "date": 1798385426000
     },
     {
      "title": "Royal Challengers Bengaluru Squad - Auction Tracker IPL 2027",
      "source": "Cricbuzz",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvRDg4azBTWmE3cEhEUXlrRzFhOGtnelN5cjl0N3I5aUhfdmxiN0JBQzI4M3JYOTNXM3NMQkVlamFCSHJNTUQ5c2lFekVXVnlKR0xwU21sMkFiaF9xMFo4R1RKV3pNdEt0aDQwUFJ1ZFdya1U?oc=5",
-     "date": 1798368047000
+     "date": 1798385013000
     }
    ],
    "error": ""
@@ -29,6 +29,54 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401879195",
+     "date": 1798389000000,
+     "state": "in",
+     "status": "71'",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Manchester United",
+       "short": "MAN",
+       "score": "2",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Nottingham Forest",
+       "short": "NFO",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401878736",
+     "date": 1798380000000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Coventry City",
+       "short": "COV",
+       "score": "1",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Chelsea",
+       "short": "CHE",
+       "score": "3",
+       "winner": true,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401878732",
      "date": 1798315200000,
@@ -102,47 +150,23 @@
      ]
     },
     {
-     "id": "401878734",
-     "date": 1798297200000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Fulham",
-       "short": "FUL",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Brighton & Hove Albion",
-       "short": "BHA",
-       "score": "4",
-       "winner": true,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401878736",
-     "date": 1798380000000,
+     "id": "401878735",
+     "date": 1798398000000,
      "state": "pre",
      "status": "Scheduled",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Coventry City",
-       "short": "COV",
+       "name": "Crystal Palace",
+       "short": "CRY",
        "score": "0",
        "winner": false,
        "home": true
       },
       {
-       "name": "Chelsea",
-       "short": "CHE",
+       "name": "Arsenal",
+       "short": "ARS",
        "score": "0",
        "winner": false,
        "home": false
@@ -150,23 +174,23 @@
      ]
     },
     {
-     "id": "401879195",
-     "date": 1798389000000,
+     "id": "401879190",
+     "date": 1798572600000,
      "state": "pre",
      "status": "Scheduled",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Manchester United",
-       "short": "MAN",
+       "name": "Hull City",
+       "short": "HUL",
        "score": "0",
        "winner": false,
        "home": true
       },
       {
-       "name": "Nottingham Forest",
-       "short": "NFO",
+       "name": "Leeds United",
+       "short": "LEE",
        "score": "0",
        "winner": false,
        "home": false
@@ -186,15 +210,15 @@
     {
      "id": "1529240",
      "date": 1798378200000,
-     "state": "pre",
-     "status": "Scheduled",
+     "state": "in",
+     "status": "Live",
      "title": "3rd T20I (N), Sri Lanka tour of India at Pune, Dec 27 2026 · Sri Lanka tour of India 2026/27",
      "league": "Sri Lanka tour of India 2026/27",
      "teams": [
       {
        "name": "India",
        "short": "IND",
-       "score": "",
+       "score": "168/3 (12.1/20 ov)",
        "winner": false,
        "home": true
       },
@@ -210,16 +234,16 @@
    ],
    "items": [
     {
-     "title": "'He Does Everything For The Team': Hazlewood Lauds Carey For Braving Broken Finger To Take Stunner",
-     "source": "Cricketnmore",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVDZsNXYxQ3dRdEFoNUlEQm0wQ0xaQ1o5Z1l5WmdpdVVjYzdSbjFkaS1xNjE2bnZWOEJib181Ml94ZEJIenYtUWFYa2JhQ25QeFVnUy1NRDA1MHcyMTVWU081eDYzQTBPTVRsOWNncENuejMtYlZ6aGd3bTI1Smx0YTRXSjlFQTB4VlJlZkhWR21sMG45WkV2MGFUbnJycWF6YmNhQWtQWFZIS1g2a2xBZlk3Ny1nUUlOUnVmS2NGV1YzdXVpUTUzWmh5TGhhRlhYR2NYTkNqY1llMDZk0gHiAUFVX3lxTE9XT1NjTkhhVGliQmFOWmVjZmFBQjYwNnU2LWpvSmZIYm9QLXdfNndLb0tyNW12RWZWVmFXQmhqNGVnSkFSRjlhNGdiTjNwbDI1Q3UzV3Q0MlkwOWQ1SzFXVkdsSDg5eVQ4TS10T0xGX3ltdlNBN1Etbk5TbFRYMmY0d3NnLVpLSG5LVkRSQXROY3A0LTNrYzdxcTFjUi1GZXhGZ1NXMlZuN3R4ejBTcFhZc1VSVGc2M0p6TVBKN2hBRkRNaFJsd05qaTdDR1VxRkpxTnhVTzFkbGJubXhOTEJwZlE?oc=5",
-     "date": 1798358424000
+     "title": "India End 2026 with a Bang: 3-0 T20I Sweep over Sri Lanka",
+     "source": "Pragativadi",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnNCWWJsVXpQNno4YlA0dHdieXc0ZG4tS1hyYTEtVklVVF8tdU8wSG4zNF94ZXI0UkhjQW5YZ1hlZHJYZjF0bFpfbzlZa2ZxcVl3QVRoaWVNeEhjbFBOOXRrd3B2VGdQMmhvVkRFbUtFNDNwcURPOHNJcnRBN0ZOaEZlMWlRM2NR?oc=5",
+     "date": 1798393243000
     },
     {
-     "title": "Top 10 Biggest Cricket Moments of 2026, ft. MS Dhoni, Gautam Gambhir & IPL-PSL drama",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQekdBeEdTalpSLVQ4a0lZOG9idHg0bk9ZUzJFQmJYZ3FpdGNudVZuSGxGTXJLLTVUOVcxM1ZsNDQ4VWJqNEx3MDdyaUhsd2plMWxIT1NyOXZVNExETlJ2YnI3NGMwMmJpV1YtU1ZRMGY0Y05MREVkaXJwSmkwdkZWSjR6TF9XRTk5LXBmdXNHT2JVLWx1amlQZlBSczJYalNDbmFNWENvS0dfc2JhUGx6T1IxN05YTzJjQWlTakk5VnpjTEprV0pJ?oc=5",
-     "date": 1798353864000
+     "title": "When Will Vaibhav Suryavanshi Play for Team India Next? Here's What We Know",
+     "source": "Sportsdunia",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEJKc213RTFjSTBhY195Y01SbXN2LTB2Vi1tTlVqbElabzZxV0FrTHBMNmxxTkh1WWVwWFk3ZHZCS2ZwTXl4TDExSmxyaVhxc29GR1oxT2RxaXF0NW16RUo1dks5VVZGRFpnd3dfMlJ3ZjFDZWNsNTFTa2kwT1p3TEhtMTZBNGNmZVh2UnVYdnJNUG5idmFKbUJOMmJ5am15WjNIMlcyWmZyMmM?oc=5",
+     "date": 1798390294000
     }
    ],
    "error": ""
@@ -263,28 +287,28 @@
    "matches": [],
    "items": [
     {
+     "title": "Netflix battlefront: How the India-Pakistan rivalry turned streaming into a cultural warzone",
+     "source": "IOL",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0NtRjd6SndrM3h5Y1hqMmxlN3kwTFdscmVkVDM2aFhHSDlUcGtWYnZGXzdzMzNlZ1A1V3VORUxmVTJMeFlnQnVqVV9UREZRdXRoMkZTcHVlMHBLS09acWtYZUYzOHpFU1FMczJUSjJmVlJSNWVYZ05YSWN0czk1a1JuLW5YRng0VXJ5S2Itdy1GT04tWjViNzJ4bGtYVW1EWWpjVzE4Zm9KaGRidzRKa1hkaXVOb3o5NGV5dTh3dzR2YkVZUkVjWk5mY2lDWXFr?oc=5",
+     "date": 1798380205000
+    },
+    {
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798368963000
+     "date": 1798379805000
     },
     {
-     "title": "Sheikh Hasina's Return To Bangladesh: West Bengal Govt To Provide Security Up To Border",
-     "source": "TimelineDaily",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWhiSHFEOEo0cFJLT0NScUlrbmxuR1NXc3plZmNhRG1YaHNhSHItWVUtcjFwNzJkQ3hCalZlRU51LW1VSjhZNzBkbi1ueTZBLVZjNlVWZHA2SlpHM1ZZYVhXM00zM2dyNWh6Zkt5VjRaQUpCRS11OUo5UEZHMVR5NDdIeXZwVGp5b0dSTzFBOHRMRXhBRDloOU1FdGlrVW9uMzJGb3hIbkliQUp2UXE0aWRndFU5bjRT?oc=5",
-     "date": 1798363013000
+     "title": "Dragon Ball Super: Beerus Episode 12 Global Streaming Times, Episode 11 Recap",
+     "source": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoMHZBbXBjNTAxUVhlaGNZYWpWMV9lVTFYbldzZEIyNVBocUlGOEF2U3dGdkJ4dHRwbjk0?oc=5",
+     "date": 1798376495000
     },
     {
-     "title": "Mamitha Baiju Movies Streaming on Netflix, Zee 5 and JioHotstar as Irandu Vaanam Awaits OTT Release",
-     "source": "Kerala TV",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zV3Vmb1VwWmszZHFOQ2V1Nkd5SE92aFhBWlhnOGpCZEE0bEZldmFjUXpPYXB5dkxFNzl6d1lVMDliejV3bTRzQlZoVkxQYi1yUTNDdVhWRUtPZEZfZEM0Unk3cVBLU25haHZRUGJDWDR2ODAxM3pkVtIBfkFVX3lxTFBYc0t6VWhSNU9qcEMwRXBoYTFPSG5IM2F3WXVFWnB4VzNtVHo3LVpmOEItN3BVSWdDWjduTEJUSFVQUmhpNmRxd2o2Q1V2Vmh5WWxBVVNRWEd5VnY5eTYtcDRHT0ZIaExGMlNzX2c1dGEtQ2hSdzg5ak04SlFHQQ?oc=5",
-     "date": 1798342635000
-    },
-    {
-     "title": "Emily in Paris Season 7: Has Netflix series ended, and what have Lily Collins and Ashley Park said?",
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdDM3Q25oQ00zZV8xVWJ3Ti1qYkxqUTdMZDZrQnE0cTZtdDAwLWFDNUxadEV4VEZITTN5UUtkZ1pxaVJjTEJ5SUQzZVVrYk9nWTJuc09UVUM4OXZ2M2RCVVRIUlF3b016UWlfNnZpTFZmSzNLWENyN2I0VGpNVU9CdC1KMlNnZjhnLVYtWGpUYnd2Rkhydi1IV0RoQkNmVzg4STM0cXlQTGRqNXhUWjlYRHJnaVYzSjZjSENCVGtudUcyVDluaGVvc3AycHZWRFljcXFObnN0NTlFTXpzYkZ0ZUk2UHBwTlZCMVdCejkwQ0dzOGRRWjZiRGtIVGZ1MkJTQXfSAYICQVVfeXFMTXQzN0NuaENNM2VfMVVid04tamJMalE3TGQ2a0JxNHE2bXQwMC1hQzVMWnRFeFRGSE0zeVFLZGdacWlSY0xCeUlEM2VVa2JPZ1kybnNPVFVDODl2djNkQlVUSFJRd29NelFpXzZ2aUxWZkszS1hDcjdiNFRqTVVPQnQtSjJTZ2Y4Zy1WLVhqVGJ3dkZIcnYtSFdEaEJDZlc4OEkzNHF5UExkajV4VFo5WERyZ2lWM0o2Y0hDQlRrbnVHMlQ5bmhlb3NwMnB2VkRZY3FxTm5zdDU5RU16c2JGdGVJNlBwcE5WQjFXQno5MENHczhkUVo2YkRrSFRmdTJCU0F3?oc=5",
-     "date": 1798307100000
+     "title": "Blue Box Season 2 Episode 12: Release Time, Netflix, Recap",
+     "source": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBT3pscThNd0tWcTJfd0FYaDFLNE1BZDFBOTM0QVZsekEyYmFYRzNEa3J5NTZZM2dVc1BR?oc=5",
+     "date": 1798376310000
     }
    ],
    "error": ""
@@ -297,28 +321,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Every MCU Post-Credits Scene Killed By Avengers: Doomsday",
+     "title": "Infinity War Broke The MCU's Avengers Movies, And Phase 7 Might Not Be Able To Fix Them",
      "source": "ScreenRant",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uOEZZbVlUMkFyUlFSNzlRVThLVTlJS1NSVkRuWEp6eHhNaDVoMkUyR1N1RTdKVnhFeXJ5TUZHN2tadi1IUlZqSC1XdFpldTBLX1BCSHlpd0pjaE1QaU55ejNTenB4VExHQWtmUGxORlJKRW5peXJTYXlYaHE?oc=5",
-     "date": 1798369218000
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2NicTFEYVhUcHhMdlJ0Y2xqaXlVc3JNQms2QzFXU2JjUnNwRjgzdkJOSjRuVFY3RDVMRmMwWlg1MXdCRXJ3VlVrVjRKNEtxQWZBeDFJSEMzamdYXzdoSjFMa2ZzcmRfWERucnpuaC1LV2NiOW9UMFU4U3ZpZFdtX0pMclZ0dE0?oc=5",
+     "date": 1798393518000
     },
     {
-     "title": "Marvel's Next Superhero Team-Up Could Secretly Be a Sequel to One of Its Most Divisive Movies",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSVBlQ3htYklmaUY3UnRwNHgwX3JlSTE1TnlzbE5pdHNYay11R0pkSWFzdzMxblV4N25WbUxTY0NNeTVVcE15RlVabVVtR1hlVjFhZmdLdWVSQ19OTWtKNnFDZUlCMl83SEtVdE93RFFielFLNmRvNktfRXp2dUU2Z0ZTaEpDSkZmLWoyYzFtSVh3ZmpUcGZrenNHbXNXMnZXeW9uaGdUTk5wUkZlRkFVbTFUeXNTMFNabkNJUGdWUWtWWHRUTjktMnRR?oc=5",
-     "date": 1798365540000
+     "title": "Marvel Studios Officially Addresses Bringing Back James Gunn to the MCU After DC Firing",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZG5yY2ZnN05OWFRvWlJNRnZFSnczRW12azNSOXpOQTU3YU5zT0pXTElLWThUeTlYSXNEelZQR01jTWhyOWJ1Vy1CZ3RNcTl2TWZ3MXRvTUFzaU1pYndRUi1JNUY5UTg?oc=5",
+     "date": 1798392719000
     },
     {
-     "title": "Emulating The Fairchild F8 Processor With An AVR",
-     "source": "Hackaday",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKd0lDRnZxWXREekJmQVBieXBjcC1TUkg3elp6c3hUb1BjdDFQNk5BamNuUWMxRUlJalpBY1RFeUxqMnIwZXJN?oc=5",
-     "date": 1798362724000
+     "title": "Avengers Doomsday May Have Exposed the MCU’s Real Problem",
+     "source": "Sada Elbalad English",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiR3hZTDc4c0pFSGtuMG1mUmxacGVNdVFTMkhfZ0RwZlFDNWg2R0lLclFQSXJIcDVlaEl1Q0NvaFdwSFRfVDJ4OW5pN01pYlhvVzg0NElVT2dfX19vaGJPdS1XZ2dwRDVGcnlVTFlHaEtrTk5XbmswSzlPbk1Qdw?oc=5",
+     "date": 1798391312000
     },
     {
-     "title": "Marvel May Have Just Created a Huge Problem for the MCU After Avengers: Secret Wars",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFJ2djRlaVZKQ3FUQ25ueVY0c2VFcWxGQjNQb0VHNzdzbjdVMUowcVYzdzQ2eVFiSW9QN19QUVlMYUlBMkUweGZ4TTM4dVFGNm04Q2VNTUduY3dXemRwS2I1ajg0ZXVYWGhxTVIzZXRGWW9tdXVlazVpdjdyUnI0bG1DVF9nWkFtWGlWMjlUT3AwNU5YS2U3QW1WbGlGTzJEaXRmOXZjbERmd2JhWFhrUldwaXVEUW5CcVQzWA?oc=5",
-     "date": 1798360680000
+     "title": "From Longneck to Ugly John: 6 Mutants With Ridiculous Powers We Don't Want in MCU, Ranked",
+     "source": "FandomWire",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEVsUEd1OS1oT0I2SDJpQnlra2ZnRDV6OGc1clU2NzgwX3NXUENJU0NVUUNXQ3JLS0lJS1hYLV9Pb3JvMGNBTmdsNUxCbDFvNlktTjRiV2NPUzdDQTNxM05PT2pXVmRsckNhVjJWT0d0ZlJkWGRIQ3MtazdNOHJZSlM4LWc3TVZzZlVveER2UXFkdkhCd084ZGpuR2tGYVg2Y3c?oc=5",
+     "date": 1798389507000
     }
    ],
    "error": ""
