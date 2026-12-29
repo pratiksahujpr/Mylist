@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798546688590,
+ "updatedAt": 1798575776264,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Delhi Capitals Squad - Auction Tracker IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CYXM4RU15YzBRSzY1N081dU1haWoyWEJNTUFvUVRaT3lSOVFOOTlqaFdZZmxmX3BsVmFiVU5fMUJOZ3RsSzFCVndudXR0QmJybU9xQWlxbVBlNG5IY2dIQTBGM1JDNlZBR1JiOEJYWjhWbVk?oc=5",
-     "date": 1798542694000
+     "title": "IPL Team Owners 2027: Who Owns RCB, RR, KKR and All 10 Teams",
+     "source": "BMI",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcS10Vk9BY2d0VUJkZ0VKNjJSWkx2b0tpNGJwOFhzb3lqQlRKNS1Kdm0xdGZZUnhBdFdMOVRFQ0ZfbWpiNV9DNElGeUh0bEFXcV9ZZm15REpRQ01md1J5bnFQendnd1c5ejFWSkc1bDFGMEMxLUFwZWh5NEg1V1ppbVFwMV82TGRjdGpnSl92R3pnT1ZOclgxVUg0NktVZ2V0VmRUR2U0RnhFZUlseVhZTnp3NzZiejZyZEpoeWpqdWpFQXRPclNtR3BrV3jSAcwBQVVfeXFMTnEtdFZPQWNndFVCZGdFSjYyUlpMdm9LaTRicDhYc295akJUSjUtSnZtMXRmWVJ4QXRXTDlURUNGX21qYjVfQzRJRnlIdGxBV3FfWWZteURKUUNNZndSeW5xUHp3Z3dXOXoxVkpHNWwxRjBDMS1BcGVoeTRINVdaaW1RcDFfNkxkY3RqZ0pfdkd6Z09WTnJYMVVINDZLVWdldFZkVEdlNEZ4RWVJbHlYWU56dzc2Yno2cmRKaHlqanVqRUF0T3JTbUdwa1d4?oc=5",
+     "date": 1798573276000
     },
     {
-     "title": "Chennai Super Kings Squad - Auction Tracker IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZclppQ2w3aG9nWTl5VGhmaHBrbmkwdFN3RlpvUUJiVURUQVFpWDRUUTNudVRmOS03T0RmeXlCV0R4MU50OWpQS2QwUlhDcUoydDhNckJFLUM3aGRYRmZ6UWxEdm5XdnJIUWp5RkJwYk1xV1k?oc=5",
-     "date": 1798541562000
+     "title": "Top Run-Scorer, Rs 1.1 Crore Salary: Harsha Bhogle Wants IPL To Fix Vaibhav Sooryavanshi's Pay Gap",
+     "source": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQk9FeURINXZHQms3WUJoTm93bDFnYkJ1Nmg0YjJIeXl5VTRYNFN2MHptSkk2NnlsREhDY2MtbkxTVHFGZ1ozY2REbWpsakgyYWtWdmN5Z3ItWjlEM0tUaVJ6QVlaU1pDbEZ1WmpLOTdoVE1Ba0dXV1N6U3dzZjZPUWJ3LTFjTHZZMXVtel9GTm1LSXB5UTZuQkJUQzFpcTByV0JyWDV4TG5yQWV2d3A3bXpXdG1wWW9VUjVZZGZGTmtHR0dwVW1Cck9HRDBZN19tWE5CYg?oc=5",
+     "date": 1798560171000
     }
    ],
    "error": ""
@@ -29,6 +29,78 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401879190",
+     "date": 1798572600000,
+     "state": "in",
+     "status": "HT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Hull City",
+       "short": "HUL",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Leeds United",
+       "short": "LEE",
+       "score": "3",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879186",
+     "date": 1798572600000,
+     "state": "in",
+     "status": "HT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Tottenham Hotspur",
+       "short": "TOT",
+       "score": "1",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Brighton & Hove Albion",
+       "short": "BHA",
+       "score": "1",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879192",
+     "date": 1798575300000,
+     "state": "in",
+     "status": "7'",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Everton",
+       "short": "EVE",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Manchester City",
+       "short": "MNC",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401878735",
      "date": 1798398000000,
@@ -126,23 +198,23 @@
      ]
     },
     {
-     "id": "401879190",
-     "date": 1798572600000,
+     "id": "401878730",
+     "date": 1798659000000,
      "state": "pre",
      "status": "Scheduled",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Hull City",
-       "short": "HUL",
+       "name": "Coventry City",
+       "short": "COV",
        "score": "0",
        "winner": false,
        "home": true
       },
       {
-       "name": "Leeds United",
-       "short": "LEE",
+       "name": "Brentford",
+       "short": "BRE",
        "score": "0",
        "winner": false,
        "home": false
@@ -150,23 +222,23 @@
      ]
     },
     {
-     "id": "401879186",
-     "date": 1798572600000,
+     "id": "401879193",
+     "date": 1798659000000,
      "state": "pre",
      "status": "Scheduled",
      "title": "",
      "league": "English Premier League",
      "teams": [
       {
-       "name": "Tottenham Hotspur",
-       "short": "TOT",
+       "name": "Crystal Palace",
+       "short": "CRY",
        "score": "0",
        "winner": false,
        "home": true
       },
       {
-       "name": "Brighton & Hove Albion",
-       "short": "BHA",
+       "name": "AFC Bournemouth",
+       "short": "BOU",
        "score": "0",
        "winner": false,
        "home": false
@@ -210,16 +282,16 @@
    ],
    "items": [
     {
-     "title": "Gautam Gambhir Praises Team India Character After 3-0 T20I Sweep Against Sri Lanka",
-     "source": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVOYjg3eGhGSGY5aHpGT0J3SlVXT25zSVJkSElXZHdBam81V1VsSmIzUGdLd2F5N1JSUTJCeFNlLXZKT21MWVFVTy00c05rZGtmSkZONmhVSHNUMmp1aVE5eGJlTk4tUlc3SGlOajlGLUVFSThqTkRoUVRSOTBHNkVtV0lfSzRiZGxZ?oc=5",
-     "date": 1798537440000
+     "title": "IN PHOTOS: Here's a look at Team India sensation Vaibhav Sooryavanshi's breakout 2026 year",
+     "source": "Mid-Day",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTUZiWWZxLWw4b2NlTW5jSFRZSTBneUhYd1JYakM4cEQ5RUFVUnIxMmVNLXI3d29OdHdmU1UzWlRFZEl1aXVSdEFMOENaUkpJWmJBRHAycVIyeUFiZjBsc3g2LXhsTmYzT2trcW9wSGpTb2dHZ3VUWDNMZ3JRdzg3SzNuMXluQ096UGhlSVJubkpFRG9zUlF0YVlsamY5enV2M2tuSldJYTlkazkzcGlPLW9mNmFNX0VRMDZLV09kZHlWWWI5M3QwLTln?oc=5",
+     "date": 1798567421000
     },
     {
-     "title": "Smriti Mandhana reclaims top spot in ODI rankings after India's dominant series win over South Africa",
-     "source": "Cricket Addictor",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR2ZtRU9FT2lyUDBBQzR2TTBYYTFDbV9qcWlXeGM3RTNiMmFNaTVHNmo4c2hsYnRpaWRoWU5uUEFNcWJkcjFGV0R3Y3hDUWIxVzloX1dhNk9uMGFpX1o4ODhTWDFUdjNYaW1LVUNRa2Z6TjR4aDQ1QnNrejI2N3hoQWE4clRFak9mZjJzN256M21IWEhaWGx2UVZ4Q3pWSlFqRHM3QzQ3OFQyOHhGdnFnSld1R2ktemktc3RZcndldng5amNOZmpwWUpCOFp6SGdyTHNTUWtnaldSa3NWamJhNTRXNA?oc=5",
-     "date": 1798532899000
+     "title": "Verstappen Voted Driver Of Year By F1 Team Principals Despite Antonelli's Title Win",
+     "source": "Cricketnmore",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTGN2RUFBemlDSW9IOHRJc2M2TlZmNjJSOGxlWVZIeDZvdkxxUlY4ZGluSVpxZ2V5ZWlSaDEtN3M2NmVmUWdQNml3Q0Q4c1FieHpJazRzSXRZNWpnZEZWRDNQSTVkaUZyOGdMYkk4RmdmbFVsS1JGX0k2SUJpU09Zam1KVzRQTTctaW1QODVDOFp1WEFZNXZjNW5mMHFOck9GVjVSSTlZS0ZsYkZ3Zl9MSC02eEd3c0s0R3hSaG85RGthb1FQODNxc9IBzgFBVV95cUxOVkdwcmM5SGs3clBDS01Qc21Ub3RkZXhRR0JqRUJ5NVlQVE4zd2hyNGRPWTB3cnR1TmJ2R3l3eXRSbGc5ME5SRTczbzhfTkFMRXA5Ny1TeUhBelpDZ0V3SFg0c1FHeEpfQzJUU0VGa2RiZWlCTlU2NVBzbnVQaktEdzU5b0NlSHBJRmpfQWxTeU50T3NuMTlDREFBeFJuelJ2UEszVWs1VXRkUWlzQ2ZROFBWYmg1Nm4wYW9ZeTIwbjgyUVdYcU43dVVJQ2FvUQ?oc=5",
+     "date": 1798561820000
     }
    ],
    "error": ""
@@ -232,16 +304,16 @@
    "matches": [],
    "items": [
     {
+     "title": "India Rules Out OCI, PIO Exemption for National Football Team",
+     "source": "IndiaWest",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHN4TXpIb1EySUQzekI5eVFVbHo5SUdIa1NZVG5LLXdEYl8wdzdWdVpNSm9NanItQUNkaUFvM2o5RGo0bDJiTFpjTXg4ZTRMRDdGZkpSLWExZmZDSGZJSmNjNWZzQ0lFT2JzdUc5SXlOMXhOanBIZUtWSnpuSkd6Ri12RHltRVdodmxncnBvRlJYMTg?oc=5",
+     "date": 1798567231000
+    },
+    {
      "title": "Government retains Indian citizens-only policy; AIFF's push for OCI, PIO footballers hits roadblock",
      "source": "The Times of India",
      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMGJkdVY5N1JVd2RLbVhKSVpkdUVGQk16b0FGaVVkSU1tUVlNdEliMEhjTDE5X21OVF9NNi13aVhBVnBMbXVHdDBvUldnX0xXN2pGVWlJam15Rm00U2JiU3lYRV9HaHVVMmQ1dVlVbmVvelFqMEFNbEtOdXNnU25CQ2V5ZHUtdFVkYkxkZ0xIM3FLUW5HWkFTZDFNRnBkc3JoRFdPSFRXcEVCSEVQYnJ6cC1jOWNiRE9uOTJEaFE1cEo0cWdBeWhNaUU0bmNvVTJMVGhLZDlob1NmbGpLQ3d0bVY3Uk5TeVJrdTJPQ2JfOGNac3FXczNlQVUzTnFvdDZyaDlwUWxaSEI1ak9sRHRRZFdR0gGXAkFVX3lxTE1iVVpWNmZ4Wk9kcXluQ1B5cUlkTEFjYldTTlc3endmOUIwVGkzVFNsV2FtWWxfaFpfNE9qVWhFRnNmWXlYOFA1ZGhDQUptbzhBSDBKMUt0Zm42c1F2WU9HQ1NKU01rcy0weXhMMFJYLU1QQ2s1SkdpRExOdGltb0pXWUhQeVdHRlpENUlYTGsyVlZGeTZTTDE0cjRxczdib1dfQ3hFZUpXbUFmWElhWllQMGRpbXlGajVRVHFlVkltMDFxQmRFQ3pBZGhSREVtZWs5Ni1FOFRLeVZDRTA0clJUdDVHLUpvMkk1S040dWV5dXR6YjM1TkN5NWlQWWpxUWk4ZDhLMHhGYWRnOUdOcHFGZU5ZU3NOaw?oc=5",
      "date": 1798535460000
-    },
-    {
-     "title": "Ministry rules out Sports passport for OCI and PIO card-holders despite AIFF proposal",
-     "source": "ET Government",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZmdWS0RnSm1XTjBUdTRBdDVNdkE1c2ZJM0xUakk2SmRIckgyREtIaUNTc0dXT0VlUWZZRVBBRThhY2l2SWx3QVNzNGk0aDlVRGZwOHRMb2h3M0VTV3VhSFZMSWVTNFZSTExSdVpiRkxWbzM0S1c2VXlNYkVsLU5XbTJkVmxkeVc4QmpvamN1NC1ndWxjeThxU0Z2Sl9oal9VTV9QM191YzdFdFhSbHAwemI1TjFVdlZyMTNsSmhVSU9hbl9zVHI2Y1N4WkFBd3ZiSUpwbDRMdjFEZzZrVTVDZ29kNmJiQkdUdndKVk9JUU7SAfABQVVfeXFMUGZnVktEZ0ptV04wVHU0QXQ1TXZBNXNmSTNMVGpJNkpkSHJIMkRLSGlDU3NHV09FZVFmWUVQQUU4YWNpdklsd0FTczRpNGg5VURmcDh0TG9odzNFU1d1YUhWTEllUzRWUkxMUnVaYkZMVm8zNEtXNlV5TWJFbC1OV20yZFZsZHlXOEJqb2pjdTQtZ3VsY3k4cVNGdkpfaGpfVU1fUDNfdWM3RXRYUmxwMHpiNU4xVXZWcjEzbEpoVUlPYW5fc1RyNmNTeFpBQXd2YklKcGw0THYxRGc2a1U1Q2dvZDZiYkJHVHZ3SlZPSVFO?oc=5",
-     "date": 1798529426000
     }
    ],
    "error": ""
@@ -263,28 +335,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Irandu Vaanam OTT Release: Massive Netflix Deal Reported",
-     "source": "Flickonclick",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zaHVSR28tdmtZb1FVT1FjVnR3STB5dlNGYnlYYl83RDFWdUxYa3Q0ZHFNeTRaZm4xNDlrSGkzR1pqYzNqNUdaakJXWDd4b0NtbERqQUpSa1ZzN2R4X2RtNVMxNmFPQQ?oc=5",
-     "date": 1798543800000
-    },
-    {
-     "title": "Is Harry Potter on Netflix in 2026? Where It Streams Now",
-     "source": "Gizmodo",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdmZFQU5DNkNoZTlNeGVGV2daWmJSV2pMdlRDM2s1ajZDX0h5QWMxNVNxaWVTOGRqdC1Md2xQZDdDRUpnbkRmM3ZBZmtqVk5DVGtnbDdkcmFLWVVnbDFUMTRxemFncHc?oc=5",
-     "date": 1798539953000
+     "title": "New OTT Release Movies In Malayalam This Week",
+     "source": "Filmibeat",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
+     "date": 1798564436000
     },
     {
      "title": "Spider-Man: Brand New Day Extended Cut Is Now on Netflix",
      "source": "Techloy",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DQmJsZS13T2pFRTJBdkVIclNUVnNwM2hacGRhTTM0end6VjJlZldwNXFFSmJOVFhGUjdJTWlBejhxa1hORllvZkJzOUZwektmZUtmdWJ5YTRTMUY2bzFJVWkzWkl4Y1V6?oc=5",
-     "date": 1798538469000
+     "date": 1798558869000
     },
     {
-     "title": "Irandu Vaanam OTT Release Rights Reportedly Acquired by Netflix Amid Strong Box Office Run",
-     "source": "Sacnilk",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzVMUlg2MWZySG51REZKUDQxVTJkRjNTQXlqR0lSMWZTZUFGX3N6TXRRRmhsVEVYN3RSakFPZjM1U2dPN3VReG91SnJCT2V2clJtLTBwcEl1bWRTNVhaNEEwOU10SG11SGtJLXdOX2hyOWFwYWxYVDlTNjBQQlN3enh3WHVGUUtEUm96cmZaX08tRERveFhXaUJoWmQ3aXcwcUdIUFZVeWtCSkFjSDJ4LXVVSFFsbk5qbW1r?oc=5",
-     "date": 1798537754000
+     "title": "India’s Best Dancer Season 2 Winner, Runner-up and Prize Money",
+     "source": "www.readersfusion.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGMxNVpzUi1udVUtQ05Ud0tBUU4xMlktR0tJUHpZdzh0b0xKQlJJZFBlNnloRENPY0FFOHFvMVVtNG1OZUEwcTcxY3VLNWRQSy1kZjNocmxUdUluSVZsUi0xNjM3dE10RmxHYXQwYjZoUkVLQXk5QnhPc1VpMDBlbWZsc01qeHExOHJQZDg1b1lUUklCVnY0a0FXZTFMOE50ZmJj?oc=5",
+     "date": 1798552068000
+    },
+    {
+     "title": "Creta & Seltos With Hybrid Engines Upgrade: Should You Wait?",
+     "source": "Flickonclick",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJOUFERXR4S0hSeUl1RXRkaGxWYzZuRy1fcVlYdXN6Z1NJc1RPdmlVdFJMUUZFNVV0ZWtRaU1kQktNcno3SUxNU3lwckFpZUVYNXV0TVBUdnNyNzhpWHFEXy1QVU5wWkE5eHhkRUl5bWpBWENOcTdVeXpR?oc=5",
+     "date": 1798547400000
     }
    ],
    "error": ""
@@ -297,28 +369,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Marvel Ruled Out Miles Morales for Secret Wars, But His MCU Debut Could Be Much Bigger",
+     "title": "Marvel Releases Avengers: Doomsday’s Most Touching Scene Online With a Major Change Added",
+     "source": "SuperHeroHype",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1V0OTlsQnItbjVhMkdSTkg2NTJVZmZTbUt0eXpZN0ZkSmY3ZWUyRmhqdmIybVY4TDA5VG93X1g4ZlBYWjU2NXIyS01TTVEzUFBkbmNGcFpfWGhwS1Z2RDhseVFZQmdpeFJOeUtiZm9fUVB1SVVQY3ZyTktnREZVNHRBTVdIWFhTTTA5UVN3VmkyYmE4MWlnbGtfeFhmYTZEdFJNRURHQXBRaGdCc3U2VDhwb1AtN2tteXfSAb8BQVVfeXFMTjVJeVZDcFpEU1VsXzZkY0k5aS1LODVnaVJxOU9pMk4xTUc3dGlrOFFpZFlvNlM3VEd0LTB3ZUJoMHlydG4wVnhMSWxFU2U3X3ozWjdNcWstcklPQjZjZnNHR1VKdGc0TDllWkpWa29jV08wRDYzSm53RlF0c1laU3pZN0NtaV81bGFiODJ5NU14VU45bkZyZVJBd09BUU1jS3NvUV9waS1RWWQtQzhwR3h1RFJac1pTRHFrZjl5d2M?oc=5",
+     "date": 1798572839000
+    },
+    {
+     "title": "InnoPhase IoT claims ‘world’s smallest’ tri-band WiFi 7 connected MCU",
+     "source": "Adafruit",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUE9OcHpuTTYyRU82Yjl5YjRhdURPWmxyRWZoQzNiXzc3UldUN2tuUGRVMmNIRlozSlNvc3NjYy1hS3ZBSm1IQnVrdk8zVlZOazNfZkhIcWZUQVQ3TkUwcjdXLTMzOU5lTmljWW1rbDZMeDFOZk0zM2xTSllCQlQ5V2kxeF9udVppV2RSTGhWUFNWTFNXUl80OWxVdERpZzZlT1l0eGJ1dw?oc=5",
+     "date": 1798572396000
+    },
+    {
+     "title": "Avengers: Doomsday Brings Doctor Doom’s Latveria Straight to MCU Fans’ Homes",
+     "source": "SuperHeroHype",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnE2eGktUHRONVVxcklNbHF1cTlwVlhVRTcwLURENTZpYllOOVR5WWtnNWxPbjRpRkh3WFpBTXdiczVfcDRMdm10N1VoRGQ4dVl3a25VNnlZbHd3QjJTeWg0RUk4WjJGc2dfRWdXMkdDc1BYdUdjTG00VkdxSF9tTzJHdWltaHBaYVNtNzJjZTJDdzRKVWJKY18xRDAtX1HSAaQBQVVfeXFMUDFGWXFWSk1hZjJtaUVEbzE2ZVF1aVBGRk5pZzlJOXNaT0t5RUVaLWhYcDlZM3ZyRmRXUGRlckRLclExeVRLWGFLLWplemVhQmxiVDgtMHc2bEpBX1k0YXFoZmJmdF9KQzM4RnpLQmdWMDJ2VkVaRVQ2QURmR2dfWEV6eUZfYTBTeUV4Q2huNTZiQ1g0NDFrQ0V5TDRzcHhCYV84aDk?oc=5",
+     "date": 1798571781000
+    },
+    {
+     "title": "X-Men: First Class Is the Best Mutant Movie, and the MCU Needs to Learn From It",
      "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHdfT3V5a1p6WGZVZjZ6eG1MZGdHZ1dKM20wc1BDN2JEcXhXaDRyMndha040TjJqZUVZQmNWbFdpZUNkdkNNNGFRYUIxYVdfN0RzbEhLN2tYYjhOaVlzQUI4Z2NfWEg5U1VrNnFRM0tURnJFNlN0dTRRbm1oSm95bXVtZ2FnNGZhXzlERmNyNkdHMUJodEU5ZHBOTlgxSHRONUVkUEF1S2ZNeXNOdmIzTFk3WGJoUHJGZzdyb3UwZmQ?oc=5",
-     "date": 1798545900000
-    },
-    {
-     "title": "3 Avengers: Doomsday Locations That Could Be Doctor Doom’s Biggest Blind Spots!",
-     "source": "Koimoi",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXVmOGdYazlZclVKQkxxSXFTSUw3bksxWlBqVTlVZXVSZGZwWk1iWlZyd3VGZ0JzV0tTc0p0dHJYMnJoeVFoR2pEZS1NZ2pFTHNSa2NBbVlmRWwzNUNzWGJwcmNvbDMzVGxjUVVZWG1zbUptVzNydjF5RDVZVW55SjVOOFFrcW83dVBTLXA0WmZmVlVReEVDbGE0empvcG1MS2ktV1R0VUlBZkFkWW1kSjB2Ym9odw?oc=5",
-     "date": 1798539512000
-    },
-    {
-     "title": "Favorite Thor Appearance in the MCU",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpV3IxTkFwNEZYeGpyZkpaZFQxb09oeG81QmpENURsUUl2YUxYX2NpeE5XUF81Q2ZpZXJnRXEyUWhBUGhlUkxqSzR2VFpSdlkxc1l3V3lBNk1SMmZHTHZtODZyb0dEWWc?oc=5",
-     "date": 1798536376000
-    },
-    {
-     "title": "Marvel's Blade Reboot Could Solve Two of the MCU's Biggest Problems With One X-Men Character",
-     "source": "ComicBook.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWMwODRNMC01LXdiYTFNbV9uNFVkUjBtWVY3akJhQjIyU3R0VEdYOW40X01xSXVDdE50RzdnQ29MWXg3UmFrS3BpaUdUYU9uRE1VTi05Q3d1VEZadkNvNzNKTjBsczNwbE5jTTZNS1hrNTBWek94dzdnV3RjX19TRGVPWkg4UmR4R0RiZkREeElPQWswNFFaVk5aLTRCZjVIdlYwNzNvaXZheElyLU1sRXBFYjNIUWRHWVh5WXlZdXBEdmZpUjVN?oc=5",
-     "date": 1798533600000
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSC1DaF9hTFBZQUJiTVBnR21wU0tlMmRvSUtYMy1RYnFoWWNpYllwTlAtUGtxVVhfR2J3SUdlVWRaMzBYZTdDQVdSeTlCZnVCYjBKSmJWaTY0aW5FRUFqdE5mOFVTYVVLWl9NQXd2SFJ5NGJ6ekl2ZzlCRktRSG9QaXJ6aXBWT1NDTGRybGNPQ2h5TXJvU1FFRzI3WjlBR2ptU3Q3WnNYZ25ZNVllNEFDUnhWbDRYZw?oc=5",
+     "date": 1798570860000
     }
    ],
    "error": ""
