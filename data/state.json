@@ -51,6 +51,7 @@
   "netflix": [
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DQmJsZS13T2pFRTJBdkVIclNUVnNwM2hacGRhTTM0end6VjJlZldwNXFFSmJOVFhGUjdJTWlBejhxa1hORllvZkJzOUZwektmZUtmdWJ5YTRTMUY2bzFJVWkzWkl4Y1V6?oc=5",
+   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUklnMWpPaTgzaFNJYkIzWlV2Rlg1UTRFenRRQjRfWTJtSkFac3pVVzR1Sll3ckd6RnZGQkJQLThxLW5ZMl9HZGUzSndvMVl1VjdZQ285aUlzM1k4S0hZT0pYMGdGc1VEN1pRMUtNUFczQklUNU5sLTliTS1HOTltZkYteEk3SzJfZExBZHYzczZJb2hxYWVWLXRiWFM5aDNqU0FQTkdDMUVKdXR1ZXlteXYwbEZYZkhieW0xRjJ2WkZoQWNyUXVCbTNCTGtWV0I4bmNHOGdkazhGcDdYNTMtRnJn?oc=5",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGMxNVpzUi1udVUtQ05Ud0tBUU4xMlktR0tJUHpZdzh0b0xKQlJJZFBlNnloRENPY0FFOHFvMVVtNG1OZUEwcTcxY3VLNWRQSy1kZjNocmxUdUluSVZsUi0xNjM3dE10RmxHYXQwYjZoUkVLQXk5QnhPc1VpMDBlbWZsc01qeHExOHJQZDg1b1lUUklCVnY0a0FXZTFMOE50ZmJj?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJOUFERXR4S0hSeUl1RXRkaGxWYzZuRy1fcVlYdXN6Z1NJc1RPdmlVdFJMUUZFNVV0ZWtRaU1kQktNcno3SUxNU3lwckFpZUVYNXV0TVBUdnNyNzhpWHFEXy1QVU5wWkE5eHhkRUl5bWpBWENOcTdVeXpR?oc=5",
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zaHVSR28tdmtZb1FVT1FjVnR3STB5dlNGYnlYYl83RDFWdUxYa3Q0ZHFNeTRaZm4xNDlrSGkzR1pqYzNqNUdaakJXWDd4b0NtbERqQUpSa1ZzN2R4X2RtNVMxNmFPQQ?oc=5",
@@ -150,6 +151,10 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmhtWjVhSG1vVUFIVE9nSkY1WTNJSEZRVDBUVWxPZDBMclVhNlRUZGhlWFAzbC1Icm9qLTd3N2F4cF8zSDVzNEwyTlNhZmc1aVhLU0tURmRvendpdnpuZnJ0VjI1bkVoZWV1OGtwdXJIb0czLWtMLWRHTlYzTFBlY3JCeXNuV0Ftbm1JT3F3TzRPVnhFekdfT3JfV2toamNqS0N3cldyOGpEUG9mSmtRdWk0SVU?oc=5"
   ],
   "marvel": [
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWdjQXVXVWQ2bXBRU25vTV83UnlJWWxBclg4VTJQTV9EYnFscUM2cUh4OUhfaFpYUDlKRHk4TFZ4eGstSTctRDZ4a3pWSTBRSlRtdzBBYkJNaG5wMHF1MjZDbjBsLU9EdGdHNU90V3VGVTZSZl94UWN4cE1WaVVFQVFfMA?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MeDh2dlVVY3l4WXplZHcwZ0hXdU9xbUJJbE9BTzZtVGRkNUZRV25PNWVrVk5qeDhRU0JqX3FCMEtWcm53dGlDdmxRWXE0cWFFc3hOQWlZck5pWF9iY3hBZQ?oc=5",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjZWVmFrY3JBRW1jamwya2dHNTlTbVpVdWRldXBGRHVqZWdCaU5jRGV4eXB3V3NpZEs4MnQwUE96TTBYMUxPNXlKQ3d4TmNwRm8wZE42UzRnNnJ1MndJSFVGZE9xZ1RrdnEybE81R3VjbFBnOGdYeVMxYTBGQWUwd29WNDBPRlhkUXRQS1BmdVhRc29NeWFGOTJOSlVXVlJEMGdjSzBHTnVETFdf0gGyAUFVX3lxTFBVY0lteHlVMnVBb3p1dzgzWG11dlRzX0RqWFlsU0taMEpxS1o2X3lselFoSk0xMFRMVzRsd0pXU2xySldZcFI4bU5FZTZMWkFTdFNMbkVOWENSWGMyRHFNVUtMMlppQnVGbUVtNFlUSVNfV3BtV0Y5THJoZXhRVnRtODdwd3NoQk93aUJFRUU3VUk4cUxIazFCcUZjRUlFSG9JNmZULWE5N2VHbUM3VVN3a3c?oc=5",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzFoenFRTVE5Q0xaNDdhNHMzUVhRMlZRNHh2UkhlVU1tdk9xcVhZQUo5WWVuUzVZMm9MeFZqQ3c2MFJqbUlKeTdFMUVDbzJJbHJvSklBSHhJOERuMVprbzRjQ2JVbmdVODc4ZWNPdmxVNEc0TWNwSjNYR3dTX3Q2SXJST1NCdDdDUk9uRW4tRGFjMllGc1VHVnU5aUx4M0d3b2dPMGNwb192ZEpNdTBqdDlDbGU5bG42bVZXRA?oc=5",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1V0OTlsQnItbjVhMkdSTkg2NTJVZmZTbUt0eXpZN0ZkSmY3ZWUyRmhqdmIybVY4TDA5VG93X1g4ZlBYWjU2NXIyS01TTVEzUFBkbmNGcFpfWGhwS1Z2RDhseVFZQmdpeFJOeUtiZm9fUVB1SVVQY3ZyTktnREZVNHRBTVdIWFhTTTA5UVN3VmkyYmE4MWlnbGtfeFhmYTZEdFJNRURHQXBRaGdCc3U2VDhwb1AtN2tteXfSAb8BQVVfeXFMTjVJeVZDcFpEU1VsXzZkY0k5aS1LODVnaVJxOU9pMk4xTUc3dGlrOFFpZFlvNlM3VEd0LTB3ZUJoMHlydG4wVnhMSWxFU2U3X3ozWjdNcWstcklPQjZjZnNHR1VKdGc0TDllWkpWa29jV08wRDYzSm53RlF0c1laU3pZN0NtaV81bGFiODJ5NU14VU45bkZyZVJBd09BUU1jS3NvUV9waS1RWWQtQzhwR3h1RFJac1pTRHFrZjl5d2M?oc=5",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUE9OcHpuTTYyRU82Yjl5YjRhdURPWmxyRWZoQzNiXzc3UldUN2tuUGRVMmNIRlozSlNvc3NjYy1hS3ZBSm1IQnVrdk8zVlZOazNfZkhIcWZUQVQ3TkUwcjdXLTMzOU5lTmljWW1rbDZMeDFOZk0zM2xTSllCQlQ5V2kxeF9udVppV2RSTGhWUFNWTFNXUl80OWxVdERpZzZlT1l0eGJ1dw?oc=5",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnE2eGktUHRONVVxcklNbHF1cTlwVlhVRTcwLURENTZpYllOOVR5WWtnNWxPbjRpRkh3WFpBTXdiczVfcDRMdm10N1VoRGQ4dVl3a25VNnlZbHd3QjJTeWg0RUk4WjJGc2dfRWdXMkdDc1BYdUdjTG00VkdxSF9tTzJHdWltaHBaYVNtNzJjZTJDdzRKVWJKY18xRDAtX1HSAaQBQVVfeXFMUDFGWXFWSk1hZjJtaUVEbzE2ZVF1aVBGRk5pZzlJOXNaT0t5RUVaLWhYcDlZM3ZyRmRXUGRlckRLclExeVRLWGFLLWplemVhQmxiVDgtMHc2bEpBX1k0YXFoZmJmdF9KQzM4RnpLQmdWMDJ2VkVaRVQ2QURmR2dfWEV6eUZfYTBTeUV4Q2huNTZiQ1g0NDFrQ0V5TDRzcHhCYV84aDk?oc=5",
@@ -348,6 +353,38 @@
  },
  "pending": [
   {
+   "topic": "Premier League",
+   "title": "Result: Everton 0 – 0 Manchester City"
+  },
+  {
+   "topic": "Premier League",
+   "title": "Result: Hull City 0 – 5 Leeds United"
+  },
+  {
+   "topic": "Premier League",
+   "title": "Result: Tottenham Hotspur 1 – 1 Brighton & Hove Albion"
+  },
+  {
+   "topic": "Netflix new series",
+   "title": "India's Best Dancer Season 3 Grand Premiere: Meet the Top 13 Contestants and their Choreographers in IBD3"
+  },
+  {
+   "topic": "Marvel",
+   "title": "Avengers Directors Call Wanda “Pivotal” to the MCU’s Future Ahead of ‘Secret Wars’ Return"
+  },
+  {
+   "topic": "Marvel",
+   "title": "Kevin Feige Explains The MCU’s New “Canon Map” Ahead Of Franchise Reset"
+  },
+  {
+   "topic": "Marvel",
+   "title": "Spider-Man 4 Gives MCU Fans New Way to Experience Movie After It Hits Netflix Streaming"
+  },
+  {
+   "topic": "Marvel",
+   "title": "A Seventies TV Super-Hero Spin-Off Helped Inspire This MCU Heroine’s Comic Debut"
+  },
+  {
    "topic": "Netflix new series",
    "title": "India’s Best Dancer Season 2 Winner, Runner-up and Prize Money"
   },
@@ -434,38 +471,6 @@
   {
    "topic": "Netflix new series",
    "title": "Comicstaan Returns With a Special Edition on Prime Video in 2027"
-  },
-  {
-   "topic": "Marvel",
-   "title": "CJ 4DPLEX UNLEASHES \"4DX DOOM MODE,\" A SPECIAL EDITION 4DX EXPERIENCE OF MARVEL STUDIOS' AVENGERS: DOOMSDAY"
-  },
-  {
-   "topic": "Marvel",
-   "title": "How the MCU’s biggest innovation became its biggest liability"
-  },
-  {
-   "topic": "Marvel",
-   "title": "MCU Fan Video Proves Avengers: Doomsday Would Be So Much Better With A Few Logical Story Changes"
-  },
-  {
-   "topic": "Marvel",
-   "title": "Zodiac – Could Marvel’s new spy thriller bring the Agents of S.H.I.E.L.D. back into the MCU?"
-  },
-  {
-   "topic": "Netflix new series",
-   "title": "Latest OTT Releases This Week (December 28-January 3): Mayan-Beyond The Shadows, Alias Rukmini, The Twin & More To Stream Online"
-  },
-  {
-   "topic": "Netflix new series",
-   "title": "What To Watch On Netflix, JioHotstar, ZEE5 And SunNXT This Week: ‘Mayan’, ‘Alias Rukmini’, ‘Hello Kadhal’ and More"
-  },
-  {
-   "topic": "Netflix new series",
-   "title": "OTT Releases This Week (December 28, 2026- January 4, 2027): New Movies and Web Series on Netflix, Prime..."
-  },
-  {
-   "topic": "Marvel",
-   "title": "Lowest MCU score, 68% drop – How Avengers Doomsday still boosted a $6bn box office feat"
   }
  ],
  "notify": {
@@ -475,14 +480,13 @@
  },
  "matches": {
   "indcricket:1529240": "post",
-  "epl:401878732": "post",
-  "epl:401878736": "post",
-  "epl:401879195": "post",
   "epl:401878735": "post",
-  "epl:401879190": "in",
-  "epl:401879186": "in",
-  "epl:401879192": "in",
+  "epl:401879190": "post",
+  "epl:401879186": "post",
+  "epl:401879192": "post",
   "epl:401878730": "pre",
-  "epl:401879193": "pre"
+  "epl:401879193": "pre",
+  "isl:401925377": "pre",
+  "isl:401925376": "pre"
  }
 }
