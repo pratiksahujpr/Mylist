@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798718797509,
+ "updatedAt": 1798747696503,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "IPL Franchise Challenges Sunrisers Hyderabad In Race To Acquire Big Bash League Team",
-     "source": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmstYnFONnRqRlRTZldIVEcxNnNEVjhmREFlWlUyTkc5U3ZaOVNrNDRCMUdHaG5sM2liRklySGlnWmR4bDFVMVpvN19DckJLZlRzZlZmT0lieWlqcXd6bHJfSzJPYS1rOWhFc1pSc2dFZGllbUgwNU1qSXpNT3lTQXFRZWMzUjc2SDZuMGdsRDZ6c2pETEF1UXNKc0xzOUlWUHVUY1FFcUR2cjl5VFFNWDh1T21aS1pmeUR2NGYydlVHbHc?oc=5",
-     "date": 1798718467000
+     "title": "Pratyush Singh Stats",
+     "source": "IPL",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzRWSXNXNHl4SXp3NjhBWVJWbERtaXdyYW5SZGZLNnlFWVBBanI2aTdDRlBxaGEtcEp4VTl2SFJIeVNPeEl5dkktM2ItM29SN251RFBmamNZY0FNSW5jX3NNVnZzbkNpSnpPOWt3Ni1EdTlLMWVFcVZoNVBLLVBNOW0xb01jc2NkWTNSc2NEQ0twdw?oc=5",
+     "date": 1798739705000
     },
     {
-     "title": "Melbourne Renegades Sale Heats Up: Second IPL Franchise Enters Race Alongside Sunrisers Hyderabad",
-     "source": "Outlook India",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSHlNb0hSLTdsOHRDMHhQa3RycWFTWDVwd2tXQS1Nak4yczN2SE9xNVZJVW9YOGtBbG1uamZGTXN5M2V1N0pJQXBxak9OLVFLdzFuWlpZQ2IwWkVNZmp4Nl9PZnRFQ0FzeGJYd0tvS3FfSlY3UnYzd1dBLXdzbWxubmlITlhkR0JCUUVmUFE5X2h3YVdMbXFxeEs4QjJNNTVId2xoZ09BaDVORlJueS0wZ01IS1JJT1I4RUdwcWREQU5IZ2c2UXN2azVxbHM3OG5CQXFxcdIB4gFBVV95cUxPTGNHOVJGdzZOamlTWnY4ZUViY01UNnZ1UEgxUDlZTkF4WXdFUGxJYUhBOHVaQXk5UjYtLVV4MzZkQTlsMUVKVXhuaHFVV0h6VXV1YWdKcGFNT0ExUTI1TXBlbTZQVjJSVFhjN3U4bDNTVloxVkw1TElyR2lnc1VpTGQxYVR0VUhCRGtLQjhtOEtLekxtNjRUME4yS0k4UVkwb0JuR01KLWxvODl3QkR2VXlLbkRDcjJGdkpfQk9PTzY4djZTdnY1YmgycWRHNExCNUgxVm1vTnlrV0dJSzVpUkZn?oc=5",
-     "date": 1798717527000
+     "title": "Kyle Jamieson Stats",
+     "source": "IPL",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVRJUVdKLTBNZ29WOUo1cEJDWkN1SFp3UWtjQktBbUd0ZGdHZ05WLVhuUnkyeVVVbW9RVlJuNFRBdDJTdDFKaFRuYzhrNFhZRVowWnlLNTJBUWYzRUZzRlh1LVBnT1JKODduTVZtQmU5ZUdGZDVCWDdXSGFWTXBIUGRKc0RUZTZFN2FKbFFJUUM?oc=5",
+     "date": 1798735720000
     }
    ],
    "error": ""
@@ -182,44 +182,19 @@
    "name": "India cricket",
    "color": "#2f6bff",
    "hasScores": true,
-   "matches": [
-    {
-     "id": "1529240",
-     "date": 1798378200000,
-     "state": "post",
-     "status": "Final",
-     "title": "3rd T20I (N), Sri Lanka tour of India at Pune, Dec 27 2026 · Sri Lanka tour of India 2026/27",
-     "league": "Sri Lanka tour of India 2026/27",
-     "teams": [
-      {
-       "name": "India",
-       "short": "IND",
-       "score": "259/6",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Sri Lanka",
-       "short": "SL",
-       "score": "242 (19.4/20 ov, target 260)",
-       "winner": false,
-       "home": false
-      }
-     ]
-    }
-   ],
+   "matches": [],
    "items": [
     {
-     "title": "Can Naman Dhir solve Team India's Hardik Pandya dilemma ahead of 2027 World Cup?",
-     "source": "myKhel",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDNWcU14NjlzZlA3YS1HVkloNnJLeGw1MFdPTHJXcjlCdlVzbDlhN0ZYUlYzVUJsV28zZjVDdExZZkdVdGdhVlBxVXRjTVdRRnBMVlBLa3Y0TkVGSV9RbExTWkFYR0VrU09KTVU5R1dKR3JxWVFQRDNYRDBTMmdrWFpNcHc0TE5CWnh4SjFiWi1GeFNNeEhRODNEY3JwWG9WSHNKUWFoZENwZVFZTzl2bA?oc=5",
-     "date": 1798717864000
+     "title": "Alex Ross To Join Pakistan Men's Team As A Fielding Coach",
+     "source": "Cricketnmore",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc0txemEtS0pyV0duVUtodTNGRnpsMk5oVWpZRmkzeU90YjRKLU1pdXhQMGw0UHZOVzJhd3JoMUVpOGpvX3cwMUhQWkNuWXhyX2NPUWJqSzdOcXZ4bzFCejN1N1pkSGg1VUFnTFRiVDZlLTE4YmFvWW1XX19LdGdJQ1Ayb1VGaWtXbUVZVWxyYWcxQnd6TFljNG0tUGhIbS1tRktIRWdRZFrSAa4BQVVfeXFMTjZBUEVZSksyY05nRmtvN0o1MHRqdUpjRjh0SHI4QUhJM2tMNmQyUE1tREkydDMwS01KQU80emF6cEtQM19RWExFaERzcWliQ1NkVmliVXRKVEZaeWp4bVBIRVJTSzdWX1ZJZ1o4cG1WT0g4SThSUHFMTGxDd25LOTBOa2hlRW5rS19PT3VtalRsSnplaUk3dWpzeHN0QXB2dkhSX0lleElXdkhmdGtR?oc=5",
+     "date": 1798742234000
     },
     {
-     "title": "India Cricket Schedule 2027: From Border-Gavaskar Trophy and Asia Cup to ODI World Cup, full list of matches & series",
-     "source": "SportsTak",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZTg4WnctY25KWkNUZDdPOW9adUpyekstbjBJUkkyTlk2dmJQOTdnNUdVRWM5M1BNbEtUZWp2S25JanNwZnAwSDRNbG5sR2wtbnZheXZnVlNxb0N3UzV6T0ZPQ001QVU1VHNYSnhqdTBaTHNac0xQbTMyR1hkTlIxN3lMN0I5TVZmMm9SY2RTT1hQaUx0dzgyOTU1NXNXTno3WndHd1pBajlQZThLNzhHelRZM0xJeWczcUNCTkxFVlI3QWVDQmZ6THFGLTNUOFNpczJkRFhfQ01BeEFZb3d6Y1o2eXVwNVlTeTAtczl6cllpSXp6UmI3aXFzX3ZPc0l3Y18tWWhiMVlRLTZCdWfSAY4CQVVfeXFMT2U4OFp3LWNuSlpDVGQ3TzlvWnVKcnpLLW4wSVJJMk5ZNnZiUDk3ZzVHVUVjOTNQTWxLVGVqdktuSWpzcGZwMEg0TWxubEdsLW52YXl2Z1ZTcW9Dd1M1ek9GT0NNNUFVNVRzWEp4anUwWkxzWnNMUG0zMkdYZE5SMTd5TDdCOU1WZjJvUmNkU09YUGlMdHc4Mjk1NTVzV056N1p3R3daQWo5UGU4Szc4R3pUWTNMSXlnM3FDQk5MRVZSN0FlQ0JmekxxRi0zVDhTaXMyZERYX0NNQXhBWW93emNaNnl1cDVZU3kwLXM5enJZaUl6elJiN2lxc192T3NJd2NfLVloYjFZUS02QnVn?oc=5",
-     "date": 1798713996000
+     "title": "\"Australia are not winning the series\": Aakash Chopra declares India as winners of BGT 2027",
+     "source": "Cricket Addictor",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVlRlMmZ3al9nWGl1d1VkQXA3WTNCenRmbFRQaW1WcGJ6Y2Q5cXo5TGJQbTVMYzJ5WEJSbm9ZQUpfNS14RWUyOUlnZnA5c21GU0k2WWhWTEVCaHhEa1FCWjdubjlqUUQyRURrSF9wbU9yZkJDNkhVYnZLaWdULTV1X1dXUm9QN3A1TUtUcktKdXA0VHhDams4RkkzdW5RQlZ4TG03ajljU3cwaEpHRFVEa0pNNGhWNWpVMlB4dVowTU9CVWRyRzZob2gtMVU2T2pDN240?oc=5",
+     "date": 1798740245000
     }
    ],
    "error": ""
@@ -232,16 +207,16 @@
    "matches": [],
    "items": [
     {
+     "title": "Sportstar Wrap 2026: Your Toxic Relationship — Indian football team and its fandom",
+     "source": "Sportstar",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcV93X3R2YmdSOWJSbjR6dXNrNTBfRmNzLTFDQUN4T19tQ0QxaHBnNW83MjFYUVgzOEl2RGhQVHZ6S0g5TTNfN0NEaTQ3aW5INTFHTk12Mkw2V3l3SVZOS05TYkY0TlQ3TGZDa0Jaa19wZVYyNk54cUpQSmlPNDh6Vk5iYUg0UmRiTjFrREdCb2tEU29ZOEZXU3VzdG94a1BLdGFrSXdXSXZPM3YxcG5POF9VWVlBVTg0U1lGUEhqeWtZTUpKVHFPT2lmZ1laUFUzQzhYMDNuM3BBWFppWVlObzhEUUhyRThLZHlz0gHyAUFVX3lxTFBIZ2pIaUw2Rkd3UUtycFRYRFBzRlFQcFpIMzlXVlFOQU92QUVPNWstaElmVUNTbWp1UWpPSEZvSG96U01PUGFRcm4tbmZsQjBwR25LR3RDUHZST1c4dTNQMmhjSjBjamFVaXA5NkRzSG1PME41M2tiaDllV2daWU42SmoxQ0pLNFdFcnNHX2xkOGQ4RXJpNTBBR0QwQUJ5T1FCZTNzX2xFalp2bWpFa2F0VGJLeVZSbTRHSXZpOWROanRiV0VHSHpWUGY1cWdnU2MzS3FIYUxrVkY1Q2wtd05xcVJSUmRnTG1oazlfVTN2NmlB?oc=5",
+     "date": 1798718637000
+    },
+    {
      "title": "No OCI, PIO players for Indian football team as Sports Ministry rejects AIFF proposal for special exemption",
      "source": "Livemint",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONHVfMGFJbEoyNEZJa1ZvSmxCNUh6d052bG41OVczQXUzTV9LYTl6WGZuQ3E3T1RVMFIzc1Rqcm9ORmhyajNpNV9fSXRsTW0zVTlTNnRGVDdYbGc5WTd3QURmdnpoYnRkSzV5STlhdXVEUXRBRDVLUGlzMjlfN0J6SzhCNlBzdzZNRnJsQk1XcXRnVkZLdWFGNjF2TGpsOE0yQkJyVEh5cEwyS1Z2R01BTGRSMnhLaWV6QXBISnk4TGQ3RHpIOS1OM01lRmFqTy12OFM2Z19NR29vRDNHSkJlNnc5cFRhb2Y0VUl6a1FfMERmTmlqZnk0YXVBTUc1SFJldGfSAYcCQVVfeXFMUHRwOFJaT0dNZGFEMjBmXzRxSkRtNnQ4dmxkNVN0dDFMTXRIUW5rNVBRV0NhTmJQUXlORU53TTVSTjRJQjZBS2dxNGpMMWZXb1FPN2VsbUdQUnp3Qk9jYnlNZmw3T1paSGVWODVWTkF4SjBOSjJGblk3NHg0V3NWUDc1a3RhLXpBSzJtNG53SmlqTzh6QkZsWTh5OTJpaXFURnU3dW1zS0dkRXZNcUxUQ3RWV1o3YnV1Z0FQbm1qQUh6V3djalk1TXBFMFU5QmtVM25GVW5oVlhVYWxrcWxISHJsYW5MMW1MU0lWLTFoaTFPdm1GSmpUcWdoLWpkQllHTUdzVDZ4VVE?oc=5",
      "date": 1798639048000
-    },
-    {
-     "title": "India: OCI, PIO Players Cannot Be Included In National Football Team",
-     "source": "IndiaWest",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHN4TXpIb1EySUQzekI5eVFVbHo5SUdIa1NZVG5LLXdEYl8wdzdWdVpNSm9NanItQUNkaUFvM2o5RGo0bDJiTFpjTXg4ZTRMRDdGZkpSLWExZmZDSGZJSmNjNWZzQ0lFT2JzdUc5SXlOMXhOanBIZUtWSnpuSkd6Ri12RHltRVdodmxncnBvRlJYMTg?oc=5",
-     "date": 1798567231000
     }
    ],
    "error": ""
@@ -312,28 +287,28 @@
    "matches": [],
    "items": [
     {
+     "title": "Latest OTT releases of the week (December 28 - January 3, 2027): 10 new movies and shows to watch on Netfl",
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOTFByMXM5TGtzZmxpLUd1MG13Z1daeVY2OHd6WTBJWVNoWlFGb0dKQ1VSaDVYaUZJd2tHLUx4R0pFVjlValZiUFI3eEtndUNLY3hXdHVfWk9DT0JVSS1KekM1U1RXQ2xidU5WMUI4engxUU5iYjQyV0FBWVF2QTVsb29fMGh5UUowb0JGLWtQM3VtTmIzR0cwSTQ5MmpPRFdKNFZrdmhPQkpYVTFaZDJtcFNWbUI3TGczS0RtdTU2Vy1MZ21tYVRhdWNhSk0yLXlwWDdTSWNPT1BmbGZjZlRxUW9kVDBpZnZ5bkVGZ2JQbU45V1p5WFFTeVVWREwyenBIMlpQcFBGaEdjNm5kcDZDWHQ1aW1OQ21ZWDlTWmdfMGs4WV9JSDV0enV1WXVuNWfSAbQCQVVfeXFMTzZQWGJmUGlnYnFWZlFGRFRjODVzeUktWlBNN1VXQlRrT3FxYXI2X3FQbl9zekpCSUNIT3B3bnhSdk16NXlBM2RlZmV4U3QzY0lLcnloZFVEVUpPUXFaNHZMNGl4R29hY1MtbEZYUm5maHVzOUlvdlhhd1V5bzU5MkFFQktqbHhXNFl0SHhwOVJjdE04MktRQ3ZzcmFWbUJfSzJCTW1NRE1MX04tSlRxbVBOTG42c0FlT2NsazhETUZPSnpDcnZLUXJ4S0E5MFdzTE5vMkhydDR3THVNV0hBY0dXMERhcm1ISGdPX2FjekpHSlBhcXdiNWx1S0Y5VmJ1eVM1a1RQeTVFZ19JMHhmMFd5dTFsQ2gwa1FybEVfNXhWN1lIVjBrYmU5LWRTQmxmVVhwcFU?oc=5",
+     "date": 1798743065000
+    },
+    {
      "title": "New OTT Release Movies In Malayalam This Week",
      "source": "Filmibeat",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
-     "date": 1798673193000
+     "date": 1798738448000
     },
     {
-     "title": "Stranger Things Season 5 Finale: Release Date, Time in India and US, and What Fans Should Know",
-     "source": "TechnoSports Media Group",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMmtvckx6djBMb1hlUHNONmVrbkVIek5LR2JrampKNUlVX1kybG9ocVc3dDRpTVpUVmlUUEZGazNDRnBaN3dqY2s0X2FIT0EyNUo3ekNmcnpnMURuWW9pdWRJNkZxNUh6cWZ0SjRB?oc=5",
-     "date": 1798644451000
+     "title": "SuperStar Singer 2 Winner is Mohammad Faiz - Wins Prize Money of Rs. 15 Lakh in the 2022 Singing Reality Show",
+     "source": "Readers Fusion",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRDBkR2Zvc3hnUmpjR2NvNXRmV1d0d2c2SWI0dVBOSHdBVG9qdHlJWHRaZWI3RXdFaWJuUENld3QzOE5sMHhBa2QxSmxod2lNRTgzZ00tN1VkdG1vWEJqX2hZc0lsSkg3NzFiRHlTZzZaRzdKei1TMlFHZ0F2SG1QdjZONmU0dWJ4NFFaNXJUUTYyRWpEWWxPblFZSmZOUG5hNDYyQTZDQjRmSzdPUVI4Nk03dklOUDZreGUtNS1MZFdSM2lNQnhWMWUtMk93dUJuQVpyQ0tNSzBhYW1EY0ZFSmJlRVB4UQ?oc=5",
+     "date": 1798733441000
     },
     {
-     "title": "Dulquer Salmaan’s Aakasamlo Oka Tara Takes Netflix by Storm with 4.3 Million Views in Its First Weekend",
-     "source": "Kerala TV",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52M1h0RHdxWE5LVU1xNFBGcnB2b0dWWEJyZ3NwNWVRRDdwVXZIb1A3QlEzNmVnLUNfcG02RnMtMnNUYmU0dmQ0cHRiLVRZVTBtWDVYV3BabTc0RmlZSGtuTVFaTnhkNE1MR2JpZjFwMmdDZ0VyUk5PY0h2RGbSAYIBQVVfeXFMUHg3eFpqWTZMcnZWYzhpMDJxSncxMHAyamQ4dmNqcmJTVnN5UjZoYXQxeHEteTlFcmpCb25MdXJXQjFQYVBwV28tMHYtUmJYWEFoU09kbmRLYmxqeVFuekFqb2FmdzFrbkZJOXF2cWFOV2tYLWtUbTBkS05lVmJGeU1DQQ?oc=5",
-     "date": 1798643346000
-    },
-    {
-     "title": "New Indian OTT releases of 2026 win audience praise despite lack of big stars",
-     "source": "informalnewz",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQjNZd3lSQmFnOG5fbjlONlQ5aFBmR2JiYlZsbDFEaFBieDJUVm5Uc3B1S3dJbk5DQllTRGxfYXE1MnI1RWJYU1FRQWdBdExRNWk4WmpYQy1ra1oyZTNmQmllS2hjQzBJVWJ3cGc1eFpkX1VfenZPcFZxT1hnUlVma1AtbDFTSWZuWXZWeFBqYlVOZ1dxVUZnYXVNY0E0TXE3WjhqcFRONnp0SXc?oc=5",
-     "date": 1798631125000
+     "title": "Friday OTT Releases: Movies and Shows Arriving on Netflix, Prime Video and More",
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR0pISm5UQzlFOWFUbFlCTjRYV0xZREs4NFVGN2hHTWZMTmgxb1JSMGpBOENyZHZpV3BCSkUyS3F1RnlkT0RqV3JsbHc3ZDdNbWJKd0hkeTZ3dkROcXd1MDZ6X28yZmkyVHdqS29MQ242YzlDZGpYRFFxMExjSTM5cG1wZFMtSlA2NUZTWGFHRjRvTzFadTY0eXQ0U1ZDX3RNdkZtWWlYRm1DZzJ1RE1YMWpndnF3OEttM2VsV2tyMzFtc3o1Q0xPLUdZWE9qSUk3TWtRMXlub0d0S29y0gHiAUFVX3lxTE16TFN0Q2x5cE5OU3pzYm1DYmluZlFuTmlKUDVRYUpRZlBrbXBDMFFWeHI2RUZoWko3N2hfZC0tWDJWZzZKdFM1WWxyel9HVGVKZFV5b2VWZmhXdlZiZThJQzAwN3owU3czbHVPRjZERDdPSW9PU3NEZGVKRnBUSXVXekFQV3laR2Flb2dnbHZ1YzlNc1U4SkRwbnl4ZWJUSVk3X3B0RlFmX3dHbDdocTYwSVdCWWZFQjFTdmNBY3d2RHlXemxJS2FLaXlDV2FjcGRvcERoSVJvRzZ2VmlEMjhlZ0E?oc=5",
+     "date": 1798726208000
     }
    ],
    "error": ""
@@ -346,28 +321,28 @@
    "matches": [],
    "items": [
     {
-     "title": "The MCU's Beast and Gambit Still Yet to Be Cast",
-     "source": "Gizmodo",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUhZRHBKNktZN2NwS0VlQjdMb01WNVJoaVA0STU2LVlaTzJ1WXIzREEzQ2Y3NWQzcno2X09udTRjZ1V2NGNHZGlfZVg4dmY1Z0tvcDZXcUUzY2RSLWJZYm5memJEVW9zZ25JSW5Ub0EwWmR0U3RsRkdyZjROTTlYc0ZXZw?oc=5",
-     "date": 1798718424000
+     "title": "Avengers: Doomsday offers a complex take on Steve Rogers that the MCU has yet to explore",
+     "source": "Bam Smack Pow",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkUyR2tyanZXWUpmMzM0TjBISzNLZTlFd2x6NEJVODZ0UHF3NnY5ckpnS08za1h3RmpPaDRmaDdfc0VTQUdFN3ZNazR5R00wbk9PVDdmN0labmphdDcyMm9zUi0wUGRUd2dUTk1kekMxMk5VdE8za3h4bldyWXAtTS1DRXU1UVBSSWtEbHRKZTU0RFc4?oc=5",
+     "date": 1798747200000
     },
     {
-     "title": "Book Review: Marvel Studios: The Infinity Saga - The Art of Ant-Man and the Wasp by Eleni Roussos",
-     "source": "Cinema Sentries",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDJMdGk0ZjYzbmdhV0Fwak9RVUpIZHpYcVlDSkJLSks3T1k3Y2JQeVdTbmxvOU1aWVFUSWdNNE9aMjBTdS1qNTNPaDdzcl9pRndZQUZGM2Q2MXJsaGN6RzZockJCUE9IdU9iNGd0MGcycm40SUNITE9qWC1aRXdvZXQ3dnFhb250bVNoWjE0eDl1aUFELU1HZUk4ZE5qZGFFM2pLUkY0SG03WlNheGVmM3JidGM2NFp6eW9tWGdR?oc=5",
-     "date": 1798714068000
+     "title": "5 Marvel Characters Who Benefited From Their Avengers: Doomsday Roles",
+     "source": "BGR",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckVBNmdJWUEtYWFRTUFpZzdhS2JoaThlU29yd0tpazdaazhTdHc3R0xwYW84SVZTdmJQSFJxenhJUS1lYThpRl85dExlZE8wT2JvSlhXX1FxcUtMXzI2bExpTWYyU3hmcVQzWm53UFp0OWw3MHdLaFh1OHYtZU12TGtOMA?oc=5",
+     "date": 1798744620000
     },
     {
-     "title": "Marvel's Black Widow tribute sparks calls for her return",
-     "source": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONnFKd0xPWjdGMXBNemFkWkx1UHJoLWtiWWJsUktCWFMyRlNveHJGcWpZNldzN214eW12NUVBdnR3QUVQSlJlaEh4T2FfY1BTWWhpZzNtNmlqY0JZYlU5SE1Rcld1d1p5Z1dVS2FBSlJrY0M1T3YtaHBkZzBhQVRFWHVzbjhIeTU3T1kxU01kZjRUVldwYmdUN3FXZm93NjhiVktFbjV5dlk0UzlL?oc=5",
-     "date": 1798713835000
+     "title": "5 MCU Movies That Are Not for Kids",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lNHY2UHRJdUhEWmhuT2pXQ3UwQUE2Q19TakJHR296aHc2OXBjQXMwSHpmck5CVEMzaDlERGQ4Nllhem51ZHp5RUV1VDhhN21sQ3lRUG9GQm50WnNxSkE?oc=5",
+     "date": 1798742257000
     },
     {
-     "title": "Franklin Richards Theory: Child Could Restore MCU After Secret Wars",
-     "source": "www.mcgoo.com.au",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmUtWHJQQ3pEUk5aS1hHMC05Q0N3bjJBRjJzTEpqRXBpeUI3MllCdDdVRERzSVZDdm8yRzExay1Qd0t6c0NXdVNXMGw3REl0SFVlY0ZZVHl6NXlNZXo0RkhhSWZ3ZjVBVHpST0pXRzQ2ZWVCNFpXeVJIeUZYTXNaUUlWcGV1V2RGVlozbWE3ZXRKbG5LbW5F?oc=5",
-     "date": 1798710635000
+     "title": "Black Panther 3 Eyes New Villain Ahead of Marvel's MCU Reset",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN25VT0JzWi1BX0dzNHdJdkVZZXJBVW11VU5FTDFCZ2dmS0YzRkpRTUtTUWJTZktRVGNvOU5yT2JEU2VPSTRLalowZEl2b2NHY2dSQUI1VDZWWWJGb0VoY2lHQTZTcUwzUVpaUm9NUGRiQ1Zna2dIZTJOMTY0MUxuX3J4RjdWdw?oc=5",
+     "date": 1798742138000
     }
    ],
    "error": ""
