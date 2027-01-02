@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798826632079,
+ "updatedAt": 1798848015257,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Punjab Kings Squad - Auction Tracker IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NWGZVYllaZndqcmV6Ny1LWDFpZWFMT3EwYTlQVVNDU2ZHOUpQNGJseHVtclBHT0dZTGllcjNvNWFGNFNrZzVWdnctQ2JDLTNUaXBPVWQ0U01od2F1RjVMd2Q1THRtY0JvT2dOMFd0bThDNkU?oc=5",
-     "date": 1798818914000
+     "title": "Vivrant Sharma Stats",
+     "source": "IPL",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMENSTXlWWEJpOGJlcGd4Z0RtQk5aMU1weG95RXZ2U1VnZC1UZDBKUm80Q0F3ZFNBWnYzVFc2TDlQUHEwM3MwNWlrQ3YtLXQ4UktLUDM3UEZJSERvVnZXaGR3ZXdNS0RzeG5mQ0Y4bU1EeXpNNFpHbkF3LTJvQ2lLZWFGVUwwR0RuOEt3UlNBdld4UQ?oc=5",
+     "date": 1798821856000
     },
     {
-     "title": "Sunrisers Hyderabad Squad - Auction Tracker IPL 2027",
-     "source": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SRVVKWWxPM19tU0FBY0ZBbzg4MnBQelp4U2F1Tk1fM09zcjM2ZFJ0UWZTX05jN2ZsOWplSXo2UnpLSk1DZTZEOVlfUGhZY3VxNzdPcTJNbUtTam4xNC1zREN6VTdjcnFrNTE5Nm5lSXZhaXZj?oc=5",
-     "date": 1798818672000
+     "title": "Daren Sammy Stats",
+     "source": "IPL",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnVjQXNTc1RHNTZYNVVSSnZDM19uOGtPQkJlVVdtZFVwN0FycVE0MkxoSkFXQlo2dFRXV0dTZmFqcWl4NmNDdVV6UVBwRTdkQWl0eFVrOU5pekFnVkNxLTk4aUNnM1hYV0t1akNLYmliMTZ4WTRFNkh6dE1udkVpcS1xWmFHZFRiem1uTFhn?oc=5",
+     "date": 1798819974000
     }
    ],
    "error": ""
@@ -29,6 +29,30 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401879182",
+     "date": 1798833600000,
+     "state": "post",
+     "status": "FT",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Leeds United",
+       "short": "LEE",
+       "score": "3",
+       "winner": true,
+       "home": true
+      },
+      {
+       "name": "Everton",
+       "short": "EVE",
+       "score": "1",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401879194",
      "date": 1798661700000,
@@ -102,54 +126,6 @@
      ]
     },
     {
-     "id": "401879193",
-     "date": 1798659000000,
-     "state": "post",
-     "status": "FT",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Crystal Palace",
-       "short": "CRY",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "AFC Bournemouth",
-       "short": "BOU",
-       "score": "2",
-       "winner": true,
-       "home": false
-      }
-     ]
-    },
-    {
-     "id": "401879182",
-     "date": 1798833600000,
-     "state": "pre",
-     "status": "Scheduled",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Leeds United",
-       "short": "LEE",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Everton",
-       "short": "EVE",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
      "id": "401878728",
      "date": 1798893000000,
      "state": "pre",
@@ -167,6 +143,30 @@
       {
        "name": "Manchester United",
        "short": "MAN",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
+    {
+     "id": "401879185",
+     "date": 1798902000000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Arsenal",
+       "short": "ARS",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Ipswich Town",
+       "short": "IPS",
        "score": "0",
        "winner": false,
        "home": false
@@ -191,10 +191,10 @@
      "date": 1798812904000
     },
     {
-     "title": "India Cricket Schedule 2027: IND vs PAK World Cup Date, 5-Test Australia BGT & Zimbabwe ODI Fixtures",
-     "source": "Newstrack English",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0JrbTlJS3RQU2RZbXVZbUh0ZjViUjBoNkRRRkstN3FKSktpNUtWc2tsYml0azF0dWcxM0pUUFFEUGlfZkhldTVOb1N5ZWxkTDh2V25kSEhPZUo5eXZlNlZxLThnVU1uRHNLWFlKcDVJcHh3WFpqdTlYUmhWMjVEYU16RGNVQk1OR0pOMF9jb0NidVhseUs1STBsU2wwekZZUkdoeEJTcnNhZ3fSAbABQVVfeXFMT2ltVFVndHBRR09KUUttTzFGaFhpTGQ0NWpYRHNVTl9PWDFRR1VlV0JEd3lHVDFNY0RrbjFXdHVueUZiZEpaMlp3N1AwamNVWXZlQVV4MS1fZS1ETk9kYkw1UndDTkVGVUIwNkwyNnNsejc2YVBEcWdqUy1kdS15TVlhZ3ZacXVoclROREpYLWpVQ2cwOElfRFJwSlFaRGxNVEFNZ2VxblRBZEtCajBWLTc?oc=5",
-     "date": 1798805884000
+     "title": "India dressing room 'fractured' as growing tensions between Gautam Gambhir and Rohit-Kohli taking a toll on Shubman Gill - Reports",
+     "source": "Sportskeeda",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVk0xTzQ2d3hZSk9yYzFnREZpOVBPTk9KMVJWakZjWFJNbEN0cW9UVmlfbTBDRDR4RHkwVmotaG45bG5ZRVdpWEt1aXA4NjdtQmFhcGNoT2txeGlCYk9MZGxKQTlzWlN4XzJLRzRrZWVjRVRva1VHWFVaNm5WRTU5Zm0wbHozZ1ZueEprbXZrdU9VbTcyNjFBVWtVZGNrYkJwNnd3QUVjZ21iUExkVTRIaWFzcVUwbU5zVmNJQTB6SkNQTkhxR3loMDB5Vi04VldPUUFRbDNKdTk?oc=5",
+     "date": 1798808611000
     }
    ],
    "error": ""
@@ -287,10 +287,10 @@
    "matches": [],
    "items": [
     {
-     "title": "New OTT Releases This Week (December 28, 2026 - January 3, 2027): Alias Rukmini, Hello Kadhal, Modern...",
-     "source": "Lokmat Times",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVS1ac2xMVEJ1QmZVWXFoaDU5MkhmMmFMZ3lyNlZOcWNxU2JaSEh0RDlBTFZzS2VQaUY0SzlSeWEwT3dsTmpzal9SeWJ0MFR6NDFaQV8zaHBXZTVsN0JaeU5SU3B5ODcxUTVIZTFFT0pfUm1iNTVobkJpVXJjMlY0ci03MGJJZzVySGxyaTJCUDFVX0J5MHBYUS1Cb05WbVY5REEwUVZscFBUdW5EZlpNdHluSTYyRlNMLU1OSjRIcFNVUXdsMV96OUVBaTUwTDhVZTEzTzhqMDI0b2hYc2EtZ2h3bUxhdDJVRnFTeWJxbG9qQnc0RzFB0gH8AUFVX3lxTE54cjdzbWhtWHl4OXhleFFoajd5ZEgza1kzd3FxTkdEWkVPSG1zeDJOMkpzVzk2R19RREw5a2ZXektQLTBCYmkwMzNPVGRrYUNQZ3loNk9nSXpXaW9xQzVscXViWURWOUxybWcwNm5WTmlhQ2pJb0pfbVlxcVVBZy1EZ3R4V081RGw2TkZMRGJPenFUYzRGaXVrQURCWFNQNzdUdDNRZlpWX2RVcjVJOGlkRU5naExFM0YyNVBmNWFneTkySzd3ZTFPMEFoTVpMMXZrbm9hV1RJdDlwNzRnZ3IyeWhvUnY4TUdlOUk4Y3E1SHJkYjZpd3FKM0VsTA?oc=5",
-     "date": 1798806918000
+     "title": "OTT Releases This Weekend: Picks Across Platforms",
+     "source": "TechnoSports Media Group",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZRHFCY19wcHh4U0NlcGdRdHhlbXljTkw2Q2toRWJlOTh2MXVJbHZoNUZfQUJiTi1DOHZOY1ZBWFdzcHlHVDhsYWFwVWQ2TVFlc1ZKUkExaGZIZXpjczAtdm02MHA?oc=5",
+     "date": 1798806309000
     },
     {
      "title": "Top 13 new titles arrive on Netflix in January 2027, check the list",
@@ -321,28 +321,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Every MCU Character Replaced By A Variant, Including Doomsday's Shocking Twist",
-     "source": "ScreenRant",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEJxdFpiMVgwVVlkQWpGdVRuSTNmakpGNzdKLVhwZXExNUI1bmM5dnl4d09NeTV4cHRzaHBYeFYtOUZiQVVRbm9MdzdjNTNXUUlOUmcwQmFkSmRtNXdvbm9VSjh0YmQxUXpDNDdnbjZTYk16azJoMkk2RUQyVF8wWXpmM1huQlZEV25SN1BPaw?oc=5",
-     "date": 1798826182000
-    },
-    {
-     "title": "Avengers: Doomsday OTT release: When and where will Robert Downey Jr's MCU movie stream online after theat",
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeGprei15OEZkbVRDVUQ0NzE4ZkpsSS0zc3N6MFRPd0FzWS05RTQwOWdtVXBpZGJ4OUlGcV9ZRVp6Y0tZNk9VUTYyTnJ4ZTRGbDUwWkt5ZlhYeTZNNFllTGhmN2lGaVc2VXBRM0RMYzNMRklzSVEwSS1sRkVZMEZkT0c4aHdQUXdWZWkxYU1yak1qcjBreHhIVWE4d2otemxlZjVwczlkTTdaVVdMdkhuRFhueV9WMWxMbWNQTTRXTUJjTUVvNWxiUzNRTHBOS0F4dkRybVNxY3piTGh6NWF5SFlGUVotYlBUcW9jYU5GM09tOC1XS0ZLWmt1V214d01YOW5lMmM4ZzBfdmhhZDZYaDdfZzlkM0ZFUFHSAZ8CQVVfeXFMT0hoUXEyTXhyQlVzYkhBSllRYkNfWlYza0lUdHdmU0JvWGRjQkNOd2pGa0ZZTHNSTEFVcHFHcTJXeHZTQjZ2eDZ4Xzc1QUVaV0cwOE9tTUFXdjhsUjN0VTZyc0hYSE9rdzNOMVNoMF9mWFFjXzFVMkYyOWs5ZEVTcjR2NlhyLWVDTXRpU1Vxd3ZtTWVHamY5Z0dPcXB2dDhqUVROaDFFYVNBaDBCMHFRanpCTnkteFVUR2xYcVFRR1lVSTFLUFlmS0o0Q3hGaU4yWFcwLTB5VnR6X3YxSGVseGZCZmFnM1JpWGpIMlFMYlYwZWFQa1c4cVM0MFFCdVFtdUlnS1pWdjB5cmphX19DNDdWZmVPSVRpbzNZUEJDUEk?oc=5",
-     "date": 1798825861000
-    },
-    {
-     "title": "Has Armor Wars Really Been Scrapped? Charting The Troubled MCU Movie's Chaotic Production",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bVplVnFaTHd1blFjZThGa2cwc1F3ZXR5U3pXTDNBVGtOclpEbVRxOEJjQnRtbXlxenduLWFrQUYtalpuY1lyOU1YNTE2ZHhUV2g5QWtsR2lCZkxHOGlVbjRn?oc=5",
-     "date": 1798823572000
-    },
-    {
-     "title": "5 Biggest Lessons the MCU Can Learn From Spider-Man: Brand New Day",
+     "title": "Marvel's $4.4B Box Office Comeback Officially Ends a 7-Year Streak for the MCU",
      "source": "Comic Book Resources",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRWw2V1pnNXZucG5VbnRtbzExYkdPT2tuRlZGZ2Z6T0xiT3NSM3cwbEFfV0tVU2VCNUxPMjFabUtQdl9uem5mQmNUaE5hUzVwVVJFYW40d0VSbHY3cWt2cko0S2dQVVhrZmR4cWdYSGU1dU1nQ2c?oc=5",
-     "date": 1798822819000
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWRua19rVVhjdTBtUlM0S0EtRTlQaHRIN05XTFZrNWw1NDR2WTNDOVVuUzExN0l1ejZ5UkdSV2diWGs2QS1JOEVjQ05HZ0FIdTVKVXdvS3R1VEVxOU9kbGpUV3lUd2pNVURzbzZYS1RfMTR1bmxxZ29lRU9VYkszWQ?oc=5",
+     "date": 1798845918000
+    },
+    {
+     "title": "The Marvel Cinematic Universe racked up $4.4 billion from 'Avengers: Doomsday', 'Spider-Man: Brand New Day' in 2026, its best year since 2019 and more than annual take of many studios. \n\nRead more below.",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEdERFVWUlpPZnNVNGk3bjV6c1dTUGtjTmxKU0lpenBqNXRpQmNqZ2xaM3RqTXVNOGtjLU0ySTFhVjNaXzJtbTltdFlGTnlxZlBHNTVTMExmMEF0S1pTNFI2Z1FUX1B3aVVfc2xpa3RFUFlKcEhYdC1ZRGhoT3lMZnJSUGIxUEtzZ2lyVzZNaFlhUWI4bk9mLUVveFZ0cG5MckhfVXNzOFplUmxoNzU0LVVhYlk5RWU4dTZwbEROV1ZmWFVZOHItRS1waTJ3VWd0alFLOQ?oc=5",
+     "date": 1798840887000
+    },
+    {
+     "title": "Ms. Marvel Star Reveals the MCU Team Kamala Khan Should Meet in Phase 7",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1JwTU15UThxT081S2U3azVZak5JYkp2S2xQY1I5M25pSm1QZF85b1dNbVI2ODBtMXB6LU50Q3V5X2R6T0NzT2l2Mmp4b3c3UkdXd2szZkl1YTE5aUZmdjVod3gzeXpQc2pwbHoxakJKX2ViR3BDMVYxSVVDWUt5ekVrRTlTMlVURV81MU1NWkhUWHZWOU9TOGV2YU5QWGJyZHlGakE5Q2M?oc=5",
+     "date": 1798840497000
+    },
+    {
+     "title": "Marvel’s Failure to Make ARMOR WARS Is a Frustrating Example of Wasted MCU Potential",
+     "source": "GeekTyrant",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWpRRmNhN1dVc2tBdk56Q0M1UGhwX2Y1TUVJQkM5ZEJHbFR2SnF4R2R5TlhUOWEzM09JR1h5bGlla1h1aHFldUFSTnVybnBha0NEWmUtcVR5ZlNYWG1VTlVubVlFUU1XNEo0YURDMUYxYWtmRjljNndaX1FFTVJpckhTRzVuNjNTczZROW8yMHB6U3lYNGNsenQxdm5LdFUxQUp6VFdCZHBXWUZtS0J6Vg?oc=5",
+     "date": 1798836960000
     }
    ],
    "error": ""
