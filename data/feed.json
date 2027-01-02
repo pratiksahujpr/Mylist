@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798873090611,
+ "updatedAt": 1798899854293,
  "topics": [
   {
    "id": "ipl",
@@ -9,16 +9,16 @@
    "matches": [],
    "items": [
     {
-     "title": "Charith Asalanka Stats",
+     "title": "Harishankar Reddy Stats",
      "source": "IPL",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzFLay1Jd1RueUZxWlNBTzd0QkFBay1JMDloNFg3TWtLS2xrbnBBYndBQk5mc2dVM3FoTFpEY3MxQncyb3gtVmdWSVBZUlRVeHItSFNUR0xEbXlZT3RLcjE5dUFnS0VxcjYyMzVfTElWQjBHVTlmelAyeE44NkdVb21Md1lvaUpSd1Q2WUViSnNLb3l2?oc=5",
-     "date": 1798851111000
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXZXTkhjSEVZYWwwUGVXM0YtNzJrRU9sMWdoREZVbkVDUnkwY1BMZERWZVNXMkZQYnp6WFJQOFVvWEMxbHhtbnhSYzV0Y2Q2MHNuUXpoN3BvcVFzdDQ0dGZiYmNqajFKalp6OUw1aUdGbl9iUWY1Vl9XaE40T0ZrOXNacjVaekFrY0laQjBjaXlaUWZ1TlE?oc=5",
+     "date": 1798895772000
     },
     {
-     "title": "JP Duminy Stats",
+     "title": "Litton Kumer Das Stats",
      "source": "IPL",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUJyT1o2bjJCOXJadjk3SmJqaVJBNVZoRmdOUmhQOXc5TDBfcUlFWjdpUHIwVm12V0RlS2hjSk56NkgzYjZHRlVHVDdIYk9tN0o1YVB2dW5Cbm5jb2lGMVp4Yi1TYXZWRlhJcWlQR0FwS1YzYmVoOXJkR0o1dmhzMnNxdHFJYW5MWDNz?oc=5",
-     "date": 1798847707000
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2RPbVdROGV0eFRxNC1LMWZyNWNQYlNUMVdMUEpyYzhYTkF3MEpnLTNCM0p4Z2tlRFhPVE51TnZWNUlDUWRiRml3TnlKS1Qwal9GeDNZWTZLWThWTnhLUm9IUmM3dlA0MDhrNHYyQnNNdjd4WHlNV0lud0VMZmN6WWUzMDhPY1BMNXF4X0hzT3daRXB3?oc=5",
+     "date": 1798895765000
     }
    ],
    "error": ""
@@ -29,6 +29,30 @@
    "color": "#b04dff",
    "hasScores": true,
    "matches": [
+    {
+     "id": "401878728",
+     "date": 1798893000000,
+     "state": "in",
+     "status": "90'+7'",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Brighton & Hove Albion",
+       "short": "BHA",
+       "score": "4",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Manchester United",
+       "short": "MAN",
+       "score": "2",
+       "winner": false,
+       "home": false
+      }
+     ]
+    },
     {
      "id": "401879182",
      "date": 1798833600000,
@@ -126,30 +150,6 @@
      ]
     },
     {
-     "id": "401878728",
-     "date": 1798893000000,
-     "state": "pre",
-     "status": "Scheduled",
-     "title": "",
-     "league": "English Premier League",
-     "teams": [
-      {
-       "name": "Brighton & Hove Albion",
-       "short": "BHA",
-       "score": "0",
-       "winner": false,
-       "home": true
-      },
-      {
-       "name": "Manchester United",
-       "short": "MAN",
-       "score": "0",
-       "winner": false,
-       "home": false
-      }
-     ]
-    },
-    {
      "id": "401879185",
      "date": 1798902000000,
      "state": "pre",
@@ -172,6 +172,30 @@
        "home": false
       }
      ]
+    },
+    {
+     "id": "401879184",
+     "date": 1798902000000,
+     "state": "pre",
+     "status": "Scheduled",
+     "title": "",
+     "league": "English Premier League",
+     "teams": [
+      {
+       "name": "Brentford",
+       "short": "BRE",
+       "score": "0",
+       "winner": false,
+       "home": true
+      },
+      {
+       "name": "Crystal Palace",
+       "short": "CRY",
+       "score": "0",
+       "winner": false,
+       "home": false
+      }
+     ]
     }
    ],
    "items": [],
@@ -185,16 +209,16 @@
    "matches": [],
    "items": [
     {
-     "title": "BCCI considers including Rohit, Kohli in Team India leadership group",
-     "source": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzlLQk5hZU1DTS1JVjFDQkZIY3c1Qjh0QnplV3V2N21aYUNJRC1GVV9TVmZzVWU1RDVhVXB5WF81WGNGZmRqWmZncWNyOFBPQ0l1OHl5WFBQRGxRcnVGckdYMjF3X3d6RzBSN19DVHVIOGh2TWJnYkMtZFdyckRpMUpiemtIbDhsQ1VzZ0lDV0ZSRXR1bE5wSnA2b0piQ2xWRWNnaQ?oc=5",
-     "date": 1798870416000
+     "title": "Border Gavaskar Trophy: India seek to make Australia sweat with black soil tracks",
+     "source": "Rediff.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlZtU3lXMzh3anExMlFpX3ZQV0pBaGpwUkpCVFlTc2QyVUZONUh3QWp0NzBsR29zangtcWZFQ3E2VGFPR0JXOTljdjAzNmExUTJEMk1kM3Q2bVRIZ1U2N2VWX05DZllQcFRSUmZsd2V2ZU5HSW1jTFJ2dExKUFdDT2c3OW1McWluMWZLUGcwMUs0VjdVdFNFSzFZWFAzckV2SS1iZXMtaFFBbU3SAa4BQVVfeXFMUG5qYUUtOGdlMmdOODQ4ME9JNlBLdVpBa0RkenQyY0Q4X0ZWR2dnVVpxMFdkNlhPS2Q2dVJKeTBiSGxVbmxvdTFIUlYteGl2c3hsZUNOY1hDSzFTWFlMeERrWWU1MzlJQklDZm90S3hIYkJpeDBWZHc2THZ3Tlg2V0NBNTh2YVJJdnp3Vk5ZNWNBVWFfOWVZSnZEZnZNSkRsdFhvNzJvQXFkY2NTeXFn?oc=5",
+     "date": 1798897175000
     },
     {
-     "title": "IND vs ZIM: India's Likely Playing XI for 1st ODI Against Zimbabwe",
-     "source": "Lokmat Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXhSbUIyTmxaX2FKeVlCem5iVXJsMHJkaksxNjU5QlViYmU0OHFhTEQyU09HUDFaV0JuNlYxdWhDejN3cVNQT2lSaWlMTUFLREpTOGhmSi1wRERkVVJEemV0OVkzeDlJanphZGZCN2NZX05aUTR1djdteGNpR3Jqd18xQlNodS1aVHRnMW9Ub3VtSVVCQTBiekx1bFRBQ0ZDdmlDa0JJbFg3MTA3cXh1bdIBtgFBVV95cUxOa3BXV09neGEwRkhwVkNrS2MyR3phNHBkMzgxN1lQc3pLR3FXcExoQW5XZ0ZKX093RmhOZG56elQyX1ZxVkhqSFE4Z2NhRUJmbUI1d0lGbXZKNVFKcmc2VnBkMlRQTWxBaWRjS2tTZ2NvaklCQXc0c29PMmUyRmNMcEZFZm1fSzFaYUxOS0dwbWJKcnNZaEtod25EcEo1TlJwcUNUM3Nic0xLLUd2TXM0dVFNUzd0QQ?oc=5",
-     "date": 1798869785000
+     "title": "Former India cricketer calls out 'fractured' dressing room reports ahead of IND vs ZIM 2027 series",
+     "source": "Sportskeeda",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOG8zR2JVb21faDVDNi1ya081TGV1VXhWaWJyblh2M05SQ3ZIeVhlalYwWEdkU0VsVkhMVnRqajUxc0EwRlItX210NnVxVEZKOUZGWm1lX1VyOG82SE5MR3RZMk9aQ2hGZTlVeEpkcm9IM0hzVF9NbGdVQVFUWVBqODJPaHJhd1NWeVNRbkNURy05YkQ0cGRqbVVLRi1TQllvNjhzQU5FOUJYUm1GbjJISXZTM004bXU1WTBnTFZISFRtdVJvSzdKMW53?oc=5",
+     "date": 1798893135000
     }
    ],
    "error": ""
@@ -287,28 +311,28 @@
    "matches": [],
    "items": [
     {
-     "title": "Manichitrathazhu to Pinnale: Best OTT Releases This Week",
-     "source": "TelecomTalk",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUFLcnpnMkhuYUs5N2pWb3Z3Y05iTGlIVjlLTGZZRUo4UlVhUnJRVURSZUJZeEFJd0hYQ25CODE2bmRHdnZBeUN6S0ZtZS1LcU45aWQ4RElHZktzdHdqM0NzQ2RYY3FnR1B1NnZJeHpwcUdreVhrQjRkMkU0TW04aTQwUDVwR1hFMFpwdg?oc=5",
-     "date": 1798867517000
+     "title": "OTT Binge Alert! 2027 Is Bringing Back The Family Man 4, Bridgerton 5 and More Fan-Favourite Shows!",
+     "source": "The Sentinel - of this Land, for its People",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdnBMZlJ0MW1iX1gzRUtLaVZpLURNMUZORjZIWmxuLVB2cU5FVk9oVkNuQWg0eHU2Smg4Unh6SnRrTldmSUtNOFQtYnBRSDNRcTJIUUF0eVAxc1BVNUpPTlJ4ZUNFczVIVzRfZ2M1akVhY1Q5RjI5U0g2YWpIREpHdUQxamQ1QXZmd1M0QVdPVm5BNjVOYzYxYjRERVYtdnp0QjBOVE5uRFpCMVlfdFVzZ3VwcmVudHdHanRmMmVTZUU5dFhOQUNBRlplZDY2MGxfd2hjVTZMRE1LTnoySGNrZjZfTXFqX0tZMk1FcDJVdErSAf4BQVVfeXFMUFlmdkZ3dWhvRjJEWk9Ed2wtSE5aUXg3R2REdjZXYmh4TmFVMXAwMXpwcEFMQzcxelhQUnRrMXg1emhMclpCNGxxVUhtaF9aMjRydVM1SElDLVEtSUpWSENWb1Jtblo5UHk3Qk5mblRJLTUyMDYyRXhka2JBbmJYQm5oOVlGeGk2cVkwbFZNVTlrczdsdEtselRJQ0U5bVFrWWtYR0FKbHRoeTcwT1REV2h0MFhPd3ROM05GcjU1OHVjYXM2eVEyRmRVMFVnc2VjRXpMTWp2Q3V3d1pvaTNNeGxVUWEzVHNjQXVheXQwOE9xR21OYWFlUUwzLU1RWmc?oc=5",
+     "date": 1798896332000
     },
     {
-     "title": "Friday OTT Releases: Movies and Shows Arriving on Netflix, Prime Video and More",
-     "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR0pISm5UQzlFOWFUbFlCTjRYV0xZREs4NFVGN2hHTWZMTmgxb1JSMGpBOENyZHZpV3BCSkUyS3F1RnlkT0RqV3JsbHc3ZDdNbWJKd0hkeTZ3dkROcXd1MDZ6X28yZmkyVHdqS29MQ242YzlDZGpYRFFxMExjSTM5cG1wZFMtSlA2NUZTWGFHRjRvTzFadTY0eXQ0U1ZDX3RNdkZtWWlYRm1DZzJ1RE1YMWpndnF3OEttM2VsV2tyMzFtc3o1Q0xPLUdZWE9qSUk3TWtRMXlub0d0S29y0gHiAUFVX3lxTE16TFN0Q2x5cE5OU3pzYm1DYmluZlFuTmlKUDVRYUpRZlBrbXBDMFFWeHI2RUZoWko3N2hfZC0tWDJWZzZKdFM1WWxyel9HVGVKZFV5b2VWZmhXdlZiZThJQzAwN3owU3czbHVPRjZERDdPSW9PU3NEZGVKRnBUSXVXekFQV3laR2Flb2dnbHZ1YzlNc1U4SkRwbnl4ZWJUSVk3X3B0RlFmX3dHbDdocTYwSVdCWWZFQjFTdmNBY3d2RHlXemxJS2FLaXlDV2FjcGRvcERoSVJvRzZ2VmlEMjhlZ0E?oc=5",
-     "date": 1798858083000
+     "title": "New OTT Releases (January 1, 2027–January 3, 2027): What To Watch This week?",
+     "source": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1FXUF9xcW9yaFdNc2tzM1FIeGNLTHNWRE9VMEg4bzRJQXIxVDRsMVV1MFRyZ01mbTdSU1J1cUJ1emZqdXZzQkRxcjlERUIxOWJhMmh4enFkemZoYS1VU1BtZkdLTWhURDk1cTk5ZWVJTnBlVWtKU0M1Tnlld01qVUwxdlpqMzNBUWxBWHlETkY2dmJNeklvVGw2WVJnNnctUHVBeTRGalB2MmdVNlZRSXlKbDBTZ3JOZ2JkTm5hUjNsdVBjbkFPSFV3cjhMajJ4ZWh4a3hocFJ3anPSAeABQVVfeXFMUFVMdFlyb2t5SUVvT3o5eEY1RHB1Q3NtVGhaVjBWYV82VUY3Ymd6SW5IZktzWmFDTXVPTEpLeUlheUxDVEVOem1YUUF5TWJEX0xacDRwVnVvcVBKRF9PcUFGekxseEZUNGNpVzJiMS1TRWRibFVyNm1LQ3RCOHVKSTlBaUFHVlp4S08zNlVaM2FEenFqaDlNY0JIYlBPbUlzRkRFWVd0N051SUNTT0w3Mk9wQXNDWUlXMnU3TllsSVFLb2lmd2RGVTZBb2RYMVRvNkVPeVhRN3RLVkl6dHRvRmE?oc=5",
+     "date": 1798896013000
     },
     {
-     "title": "New Year, new binge-watch list: Here are January OTT releases you should check out across Netflix, Amazon Prime, JioHotstar and more",
-     "source": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTVQwMWF5YVdxc05rZGVIS0dTZjJqRDVWZ3R6MHZ6bUFvRjZUSVlpM18wdnVrWUVUTkh1OTRHUlpLOGVDZFdUcnVRZ2VZc1ZsaEFBckVwQ1lnNThwU1BlaDhRdFBYVDc0b3gzbDlSd3pPQ29SRWdYX2ExS1phSmtsazR4OHMteWJMd0lra3UwOUg1R0FaTGpTSm9UVURYX2l6T3E1RzFMY0JHSk02VUd5elpNR2cxMnJlcThzQTJ2a2x1M0JlYzRRcUJWRjZLSHlocXFCUklFSnI2ZUZKZWdrc2s4aVhKZDFrWWdVaWFDMEtwMG51OEl4T3VIeVVGbEdDLVNDZ21mVWprY1pLbURWTlVGT2JYS25oRUs1c1kyb3cwVll6NUJaMmwzQ0VKZml0eHQ2ZTRWWEExZw?oc=5",
-     "date": 1798829201000
+     "title": "3 new Hindi movies and OTT series releasing from January 4 to 10, 2027",
+     "source": "Lifestyle Asia Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVHl2S29HQkJ4Z1pOVk5CTUdwc0RXWVhUMVNuYW5TeXJVUmNfMVZxZGRBenV5emVrSDJma2x0RGRNZngzNmx0bkpCb083YjRZS3Vab01XWWRKcVFabWQydFl0SHR6V19JcGVzangxSERkekV4QVdvM1l4X0NZMWNYaWZRMU8xMGJhbmJybXZDRW1oWkJFTWxmaXNORWpzOHRxcl8wOTZJZThGRElEQWRWUlNJbHN5S29uTkJ0UjZSM2h4Nmd6REZYVWl1UUhYbmVJMGNpdm9QenRVMHfSAeABQVVfeXFMTUhYUWU4Z1Y4eWI3UjBGcThGZThWLUc5MDBPNllPYlVQV2JIUVV4OTJTMmxIVzhOS1lGeTNYSG1TWnRVODlYLVdEQ2d0cDVJZl9NdkZhS3pUYUIzOC1EZ20xTm1NNDRjdC16WFBfVlN0NEdtTklteW1YVzg4TTA3LXpGVmcxd3BJSEg0ME4yOUd2d3ZJWFo5eS1KX1pVd0xWR1JvaGdJQnlfQnBiUi1RZ00zanZpTm11SlpEVHhTY1FhRzVuUnZlOFRWMHh1UWtrd2R6UHRGaHBJMzRPT3JncUk?oc=5",
+     "date": 1798891128000
     },
     {
-     "title": "New OTT Releases This Weekend: Haiwaan, Aakasam Lo Oka Tara, Spa Weekend and More on Netflix, Prime Video and JioHotstar",
+     "title": "Blackmere Release Date: Charlie Brooker’s Netflix Comedy Arrives February 11",
      "source": "TechnoSports Media Group",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZRHFCY19wcHh4U0NlcGdRdHhlbXljTkw2Q2toRWJlOTh2MXVJbHZoNUZfQUJiTi1DOHZOY1ZBWFdzcHlHVDhsYWFwVWQ2TVFlc1ZKUkExaGZIZXpjczAtdm02MHA?oc=5",
-     "date": 1798806309000
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43WUlwdFV5V2w1VjFRMFFUQl9wOWdiUEJfM1EtNjJuaTVwenBsR3RVRlpKY3dvdnJNbXNQMTJyRzhncXBLbWRoWGtydnBiYURqZ1Rya3FkTThFcTZSWmdN?oc=5",
+     "date": 1798883593000
     }
    ],
    "error": ""
@@ -321,28 +345,28 @@
    "matches": [],
    "items": [
     {
-     "title": "MCU Spoilers Reddit: Doomsday Leak Spread and How to Avoid It Now",
-     "source": "www.mcgoo.com.au",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlpYV00zYl9DM1dvV25KQ2Juc2laU3B2cDVFbHRyZ3ljMlh3Wm50bU9iNVhscHRieUhPcjduMERnV0g3bGZUTDFYTUJHcmRHR3l0WVNDd3BLbnN6Y3RlM25zbk9sWTBiOWRJUWVsamx6Vm1lZE53NGJGTk9FdTNrcjZMYXhoTGUxSW9Kc3F1cGFHSGE5?oc=5",
-     "date": 1798872349000
+     "title": "Avengers: Doomsday Scripts Box Office Record Beating This MCU Film Grossing Rs 600 Crore",
+     "source": "Mashable India",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWhTRDZvNHVwTGpoR0dBaGpBUkpzMzlab0NaYkx3dnJuQ2YyaXBwclVyakdOZzlwZVRxc2tWWWlqQkNzSUlaRHJvd3A0alU5VFR6aWpDUXFlUG5QYjNUd2stSVZxUmU1Tk1TWUlfdDhRX2Nrd1hYMW1tU1BlUzlocnJBY21ZZnBSNVd3a0NzWjM3MThkSm1PbnlGTVM3b1JPaFRZVno4UnhNWkQzYnROeHZxS0t2cGt2Y1JaTG1GQXRmWnVvMU5ONU1Vdk4?oc=5",
+     "date": 1798899362000
     },
     {
-     "title": "Ouroboros Secret Wars Theory: O.B. Could Fix the MCU Reset After Doom",
-     "source": "www.mcgoo.com.au",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT09yUzBkRzFTaFphcnFndHhLUk9obDJwalJYMEMzQjROQXJuVmtpWUtYdExtT1dkQ1N2blRwNWgzanV3bzl6VTl2bU5GWDNIQXFtR3hkZ2tFdTRaMjVjbC1pelR0RzhfM1BUMTlIcDVPSmdJeHducDlxbmVDd0Y3alE2SzNjQkN3a2s2ODhaMXg5X3EzU0RQNg?oc=5",
-     "date": 1798872281000
+     "title": "MCU vs Dcu 2026 Box Office: Marvel Dominates With $4B+ Worldwide While Dcu Struggles To Cross $300M",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ueENSZXY3eHNPVzVwLTVnZm5ZZ1JJWnB3c1hCYldnNGpKMHVESnQ5U20wbEtCMHJtNjRkTk1GWmw0NS10T3JacnQxTElrNjljTTE3TnotLWNYWkVBMllLNklFX1NtYTQ?oc=5",
+     "date": 1798896344000
     },
     {
-     "title": "Avengers: Doomsday Box Office Collection: MCU Epic Becomes Highest Grossing Hollywood Film In India",
-     "source": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdS1kUUNFQkFmTW0xTWRmYTRiQjdIS3lsOU5BUGtYQ2loQmNFRWZIeXZHMGtrX0pLTmxNcEhBWk5SLU1ueTRfWGVrdVFPaUtUYTBadGRodHBGS1RyaWFRYXp1a05lcXlwOGRySUg1WTlvZEt2eHJFNU5ZU2JxeXd1eTBuSUpSSm5rb240Y2VkSG1SWllVaS13Z1VWd3FIajR1MGJwZE84ODNXQU5NaVZGV2RDM2VGcy1zMnd1Y0tBQXdXMko3aWlPU2lLMmpGSVZELS1zQWZORWUxSDlxUzYxVDhrcUNFUWFjbHFGNkxLZ3lhT2E0Umo3aDRmbEVtOEh1WVZMYV92NERoYzM2NlJCcmFGR0NwQQ?oc=5",
-     "date": 1798863737000
+     "title": "Marvel's Next Avengers Movie Confirms Historic Genre Shift for the Franchise",
+     "source": "Comic Book Resources",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83ampDblVwOFU2clNLb3NrNFk4R0VlVEl3elFzZHZJODItSVg4dWlidEo1OXZIeGRJUnlNblJ3T1RLZjhxNXFlcUNYTm9iQXJ6WHFYMmRQRGhDRmh5ZllFX3p3dno3ZFk1cng1TG5lWXhJcmRTYlNUd29n?oc=5",
+     "date": 1798895088000
     },
     {
-     "title": "‘Avengers: Doomsday’ Commentary Confirms Doctor Doom Killed Kang Off-Screen & Spent a Decade Planning His Revenge",
-     "source": "Murphy's Multiverse",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNkI4OE8xdW5uVEdmaG1CYld0ZktVSGF2cWhIdjhoUjZ4b291RTFOWDBKZWV2cDhIUjM5c2l5WUVPcU03aFNneVhFbm1zVlFCdWZoQlpTb1puYUtDRENuREZsa3VEQ1AwU2RtZko1R2lwUEY5a0E4UGR4NjhiUFlkalZJb1A3Sjhpb2JXUURNU1JTNE1sZE9CMllicXFNUVRBZzZTWk0zS1FUU2pBaW1Pa2NMdmc4eTlCb1MydVkzRF9mMTlrbXVuWjN2VjZnOFJwZWtvT2I5ZHVNVTg?oc=5",
-     "date": 1798863563000
+     "title": "Thor Had One of the MCU’s Best Arcs; Avengers: Doomsday Trashed It for a Cheap Twist",
+     "source": "ComicBook.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3p0WFRhWmRrZTAzRHNBQlpaQlNQV1pIeGtFdFhvMENfM2paOU1lX0FEb3ktcm9vTUFBS1ZYU08wM2NRNGhUTXJXVFVrcnhaRFF4NzU5RFczTWRkYlJISENvOGJTalZqZk9nX01YYlNUUmxzSWR2RWRmQ2xST2tuNzJYcGVxTEN0RnZjUFJQc3BuaXF0aGllS18tX1J3TS1uQVlsZTNVWXhQN0lkUno3aVhORkNQMTlWNjJR?oc=5",
+     "date": 1798883700000
     }
    ],
    "error": ""
